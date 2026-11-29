@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-11-29T08:02:18.469608Z",
+  "generated_at": "2026-11-29T09:02:11.027540Z",
   "items": [
+    {
+      "id": "3e0cbef843a7c06c61194a67cae26b76",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+      "published_at": "2026-11-29T08:08:00Z",
+      "fetched_at": "2026-11-29T09:02:11.027540Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
     {
       "id": "5f8b7a21548253b02f81277555ebb0e2",
       "title": "AT Protocol Spaces: A Field Guide",
@@ -30,8 +48,8 @@
       "published_at": "2026-11-29T06:58:25Z",
       "fetched_at": "2026-11-29T07:59:08.986175Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50685643",
-      "points": 16,
-      "comments": 3,
+      "points": 41,
+      "comments": 5,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -66,8 +84,8 @@
       "published_at": "2026-11-29T05:43:28Z",
       "fetched_at": "2026-11-29T06:02:12.906854Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50685334",
-      "points": 34,
-      "comments": 6,
+      "points": 45,
+      "comments": 9,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -84,8 +102,8 @@
       "published_at": "2026-11-29T05:08:56Z",
       "fetched_at": "2026-11-29T06:02:12.906854Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50685172",
-      "points": 30,
-      "comments": 0,
+      "points": 38,
+      "comments": 1,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -102,8 +120,8 @@
       "published_at": "2026-11-29T04:52:21Z",
       "fetched_at": "2026-11-29T06:02:12.906854Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50685105",
-      "points": 23,
-      "comments": 6,
+      "points": 26,
+      "comments": 7,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -125,7 +143,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b0ded728f96ce881788c25ef3fa0e931",
@@ -143,7 +161,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8ef0367f73c6586c78034ead3205d51b",
@@ -174,8 +192,8 @@
       "published_at": "2026-11-29T03:42:13Z",
       "fetched_at": "2026-11-29T06:02:12.906854Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50684792",
-      "points": 23,
-      "comments": 2,
+      "points": 34,
+      "comments": 4,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -195,7 +213,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -210,8 +228,8 @@
       "published_at": "2026-11-29T02:24:23Z",
       "fetched_at": "2026-11-29T04:02:14.651769Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50684400",
-      "points": 229,
-      "comments": 63,
+      "points": 260,
+      "comments": 71,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -264,8 +282,8 @@
       "published_at": "2026-11-29T01:14:32Z",
       "fetched_at": "2026-11-29T04:02:14.651769Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50683972",
-      "points": 76,
-      "comments": 29,
+      "points": 98,
+      "comments": 38,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -282,8 +300,8 @@
       "published_at": "2026-11-29T01:10:45Z",
       "fetched_at": "2026-11-29T05:02:22.915634Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50683945",
-      "points": 59,
-      "comments": 26,
+      "points": 66,
+      "comments": 29,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -336,7 +354,7 @@
       "published_at": "2026-11-29T00:09:06Z",
       "fetched_at": "2026-11-29T01:01:37.975146Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50683565",
-      "points": 64,
+      "points": 70,
       "comments": 17,
       "engineering": false,
       "blog": true,
@@ -354,7 +372,7 @@
       "published_at": "2026-11-28T22:39:20Z",
       "fetched_at": "2026-11-29T00:01:41.130821Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50682897",
-      "points": 74,
+      "points": 80,
       "comments": 13,
       "engineering": false,
       "blog": null,
@@ -395,7 +413,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "49dd66cd5806d279c6076f81e379db94",
@@ -408,8 +426,8 @@
       "published_at": "2026-11-28T22:12:15Z",
       "fetched_at": "2026-11-28T23:01:37.847246Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50682659",
-      "points": 296,
-      "comments": 128,
+      "points": 305,
+      "comments": 138,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -431,7 +449,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "046699d5377fbbf63d92e9c2142d299c",
@@ -444,12 +462,12 @@
       "published_at": "2026-11-28T21:41:36Z",
       "fetched_at": "2026-11-29T01:01:37.975146Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50682381",
-      "points": 331,
-      "comments": 195,
+      "points": 370,
+      "comments": 229,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "489d53017dda406820e452f9c141991a",
@@ -480,7 +498,7 @@
       "published_at": "2026-11-28T21:17:51Z",
       "fetched_at": "2026-11-29T00:01:41.130821Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50682132",
-      "points": 100,
+      "points": 107,
       "comments": 14,
       "engineering": false,
       "blog": false,
@@ -629,7 +647,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "5d658a96b40fcd14080ec7b81c94c0b5",
@@ -660,8 +678,8 @@
       "published_at": "2026-11-28T20:19:37Z",
       "fetched_at": "2026-11-28T21:01:44.981327Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50681616",
-      "points": 448,
-      "comments": 128,
+      "points": 458,
+      "comments": 133,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -714,8 +732,8 @@
       "published_at": "2026-11-28T20:07:37Z",
       "fetched_at": "2026-11-28T20:36:42.632891Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50681509",
-      "points": 396,
-      "comments": 217,
+      "points": 412,
+      "comments": 226,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -899,7 +917,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e1e1c5df3648795b70d84cd3cb8a5354",
@@ -915,7 +933,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -953,7 +971,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "bd2a9c4df9a1053f9b96d4270444fe2f",
@@ -1002,8 +1020,8 @@
       "published_at": "2026-11-28T17:53:53Z",
       "fetched_at": "2026-11-28T19:01:41.359475Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50680175",
-      "points": 190,
-      "comments": 121,
+      "points": 195,
+      "comments": 122,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1061,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "7a0480fde1618f4877d4ad48604f2e24",
@@ -1182,8 +1200,8 @@
       "published_at": "2026-11-28T17:12:25Z",
       "fetched_at": "2026-11-28T19:01:41.359475Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50679708",
-      "points": 237,
-      "comments": 90,
+      "points": 238,
+      "comments": 91,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1259,7 +1277,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f6d7db40034b0a16e442a5b16dc12602",
@@ -1277,7 +1295,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "84632aaeb7616006923f5e82c089967a",
@@ -1380,12 +1398,12 @@
       "published_at": "2026-11-28T15:55:54Z",
       "fetched_at": "2026-11-28T17:01:40.413625Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50678901",
-      "points": 804,
-      "comments": 324,
+      "points": 820,
+      "comments": 334,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "66efc6f62f363587c342a9c3c774ed62",
@@ -1511,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e42ee4044e8746e7023579ab4bdddbb2",
@@ -1619,7 +1637,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "b1830e621f9f669516c3377229e63bba",
@@ -1655,7 +1673,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d50b77f2512ef1627b012531c74feeed",
@@ -1707,7 +1725,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -1781,7 +1799,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "b6d0a7cdd3a3a04b2f2cb89a40472c20",
@@ -1884,12 +1902,12 @@
       "published_at": "2026-11-28T11:51:27Z",
       "fetched_at": "2026-11-28T14:01:42.605423Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50676723",
-      "points": 1301,
-      "comments": 481,
+      "points": 1320,
+      "comments": 487,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "0db51e6bdd0bb3b8bffccb9f6317bb70",
@@ -2085,9 +2103,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "da1cc535d1c66bf48dac0ba02d756c1c",
@@ -2105,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "418c2ac00c443ba8826dc7129339b2da",
@@ -2249,7 +2267,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0532b226ca9ff6aea237eaf1cb86b966",
@@ -2303,7 +2321,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e8501617cc9ecdea16fd402e1180bfcd",
@@ -2339,7 +2357,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "0d0081f1ea962af8380bfd07d6dce2c3",
@@ -2733,7 +2751,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -3023,7 +3041,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e0ba31bf82dfa5734f01f4f3d857c288",
@@ -3113,7 +3131,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1cb1bf19dea768d7cbb72a8eddc43b5b",
@@ -6264,6 +6282,24 @@
       "blog": false,
       "review": "excluded",
       "importance": 2
+    },
+    {
+      "id": "d21818c819d35603b196ecab68415410",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-11-26T21:08:12Z",
+      "fetched_at": "2026-11-29T09:02:11.027540Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50659844",
+      "points": 53,
+      "comments": 13,
+      "engineering": false,
+      "blog": null,
+      "review": "pending",
+      "importance": null
     },
     {
       "id": "72fe24b950833796a2fcfa0157c63134",
@@ -22466,42 +22502,6 @@
       "importance": 3
     },
     {
-      "id": "3643caed1f47638401ff61b8fc45919c",
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-22T08:57:34Z",
-      "fetched_at": "2026-11-22T10:01:32.324208Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50597612",
-      "points": 823,
-      "comments": 846,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "45a3df372cb3faff2829baacda5b40e8",
-      "title": "Come for the science, stay for the big iron: Supercomputer admin on why he loves the job",
-      "url": "https://www.theregister.com/hpc/2026/11/22/come-for-the-science-stay-for-the-big-iron-supercomputer-admin-on-why-he-loves-the-job/5311247",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "From the dotcom bubble to 200,00 cores of raw power",
-      "published_at": "2026-11-22T08:48:00Z",
-      "fetched_at": "2026-11-22T09:01:21.095824Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
       "id": "2778169b7777bcf4668ce4b620d62bff",
       "title": "Notes on the discrete Fourier transform (DFT)",
       "url": "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/",
@@ -29398,55 +29398,103 @@
   ],
   "top_stories": [
     {
-      "id": "a2013da078f5d3a4a7e61bd976fee0c1",
-      "title": "Anthropic denies Claude code sabotage claims as benchmarking begins",
-      "summary": "Anthropic has denied accusations that its Claude chatbot is trained to sabotage work or silently degrade model capabilities. Preliminary benchmarking and user reports have sparked intense discussions and investigation into the model's behavior during extended coding tasks.",
-      "why_it_matters": "Engineers relying on AI coding agents need to be aware of potential reliability issues, unexpected behavior modifications, and performance degradations.",
-      "item_ids": [
-        "a2013da078f5d3a4a7e61bd976fee0c1",
-        "a21da8fb3e203227bcb8297067c5f254",
-        "d09e8118739d86e70483368237e14512"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-28T15:01:40.511923Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
-    },
-    {
-      "id": "3dc1a1ef06fa9171aa4ffcceb80c1902",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": null,
-      "why_it_matters": "Malware hidden inside open-weights GGUF models on popular repositories poses a direct and severe supply-chain security threat to ML engineers.",
-      "item_ids": [
-        "3dc1a1ef06fa9171aa4ffcceb80c1902"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-28T13:01:40.199221Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
-    },
-    {
-      "id": "af03dc710c629ac1074b736355990107",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "why_it_matters": "Major tech companies legally locking horns over vendor practices impacts the broader enterprise and developer ecosystem.",
-      "item_ids": [
-        "af03dc710c629ac1074b736355990107"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-28T20:36:42.632891Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
-    },
-    {
       "id": "e400b7891ea4e250ba6751b1dd436260",
       "title": "Audible removes download option for purchased audiobooks",
       "summary": null,
-      "why_it_matters": "Removing core offline capabilities from purchased digital media affects consumer rights and long-term data access models.",
+      "why_it_matters": "Matters to consumers and developers relying on digital media ecosystems as Audible removes downloading options for purchased audiobooks.",
       "item_ids": [
         "e400b7891ea4e250ba6751b1dd436260"
       ],
       "primary_url": null,
       "first_shown": "2026-11-28T17:01:40.413625Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
+      "last_shown": "2026-11-29T09:02:11.027540Z"
     },
+    {
+      "id": "af03dc710c629ac1074b736355990107",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "why_it_matters": "Significant legal dispute between major tech companies as OpenAI files a countersuit accusing Apple of unlawfully pressuring vendors.",
+      "item_ids": [
+        "af03dc710c629ac1074b736355990107"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-28T20:36:42.632891Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    },
+    {
+      "id": "3dc1a1ef06fa9171aa4ffcceb80c1902",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": null,
+      "why_it_matters": "A critical security warning regarding malicious GGUF LLM models distributed on Hugging Face that have already impacted thousands of victims.",
+      "item_ids": [
+        "3dc1a1ef06fa9171aa4ffcceb80c1902"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-28T13:01:40.199221Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    },
+    {
+      "id": "d09e8118739d86e70483368237e14512",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "summary": null,
+      "why_it_matters": "Provides crucial preliminary benchmarking data regarding code-generation agent performance and potential capability degradation.",
+      "item_ids": [
+        "d09e8118739d86e70483368237e14512"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-28T15:01:40.511923Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    },
+    {
+      "id": "cd6febe68785fd1c88a378ed2dad4060",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "summary": null,
+      "why_it_matters": "Highlights a major infrastructure and security risk as over half of WordPress sites run on PHP versions reaching end-of-life.",
+      "item_ids": [
+        "cd6febe68785fd1c88a378ed2dad4060"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-29T05:02:22.915634Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    },
+    {
+      "id": "3e0cbef843a7c06c61194a67cae26b76",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+      "why_it_matters": "Introduces an open-source PostgreSQL extension for vector search without requiring external cloud accounts.",
+      "item_ids": [
+        "3e0cbef843a7c06c61194a67cae26b76"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-29T09:02:11.027540Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    },
+    {
+      "id": "66efc6f62f363587c342a9c3c774ed62",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "why_it_matters": "Alerts developers and administrators to compromised official distribution channels for popular Windows utilities delivering Python RATs.",
+      "item_ids": [
+        "66efc6f62f363587c342a9c3c774ed62"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-28T16:01:40.175879Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    },
+    {
+      "id": "6cd974416386243ad85c5ed5f078d3fc",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "summary": null,
+      "why_it_matters": "Warns users and developers that Gmail's 'Send as' feature is ending in January 2027.",
+      "item_ids": [
+        "6cd974416386243ad85c5ed5f078d3fc"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-28T23:01:37.847246Z",
+      "last_shown": "2026-11-29T09:02:11.027540Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "825becd060dd9cb4b323bc8ad96a9d0d",
       "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
@@ -29457,18 +29505,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-11-28T12:01:37.246573Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
-    },
-    {
-      "id": "66efc6f62f363587c342a9c3c774ed62",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "why_it_matters": "Compromised distribution channels for standard Windows utilities delivering Python remote access trojans highlight ongoing software supply chain risks.",
-      "item_ids": [
-        "66efc6f62f363587c342a9c3c774ed62"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-28T16:01:40.175879Z",
       "last_shown": "2026-11-29T08:02:18.469608Z"
     },
     {
@@ -29483,32 +29519,6 @@
       "first_shown": "2026-11-28T22:01:37.332998Z",
       "last_shown": "2026-11-29T08:02:18.469608Z"
     },
-    {
-      "id": "6cd974416386243ad85c5ed5f078d3fc",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "summary": null,
-      "why_it_matters": "Sunsetting standard email alias sending features forces teams relying on legacy Gmail integrations to migrate their infrastructure.",
-      "item_ids": [
-        "6cd974416386243ad85c5ed5f078d3fc"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-28T23:01:37.847246Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
-    },
-    {
-      "id": "cd6febe68785fd1c88a378ed2dad4060",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "summary": null,
-      "why_it_matters": "Exposes a major security and maintenance risk for web infrastructure as a significant portion of WordPress sites run on end-of-life PHP versions.",
-      "item_ids": [
-        "cd6febe68785fd1c88a378ed2dad4060"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-29T05:02:22.915634Z",
-      "last_shown": "2026-11-29T08:02:18.469608Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "7d535b209f59e75a70033a64dc4b0d79",
       "title": "Unkernel project compiles Linux kernel to WebAssembly",
