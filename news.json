@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:02:15.851100Z",
+  "generated_at": "2026-11-30T09:06:22.209533Z",
   "items": [
     {
       "id": "a9eafcec0e53e871b8071ae8f4ec2fec",
@@ -143,7 +143,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c37e4cf35edbaaf5c01709eac94dfb1f",
@@ -287,7 +287,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "807efe3218feade404973d2bd5bba60b",
@@ -395,7 +395,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3555d7bfd11920bde17b268f4343a608",
@@ -413,7 +413,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "877d0b2ff4a98b6db3f3d89a4dfcdf4c",
@@ -449,7 +449,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "871e87ff5fea09fa0d9c0909aa90ed39",
@@ -645,7 +645,7 @@
       "points": 169,
       "comments": 72,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -953,7 +953,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5b08caee4316caa311de61826a9231fe",
@@ -989,7 +989,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a640df61b0d8f27a280210a090684000",
@@ -1115,7 +1115,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "905448f25b4b9dedd1a5416bad43a628",
@@ -1241,7 +1241,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "52ebb969773cfb41b629203bdc24965c",
@@ -1527,7 +1527,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1689,7 +1689,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2103,7 +2103,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2213,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "72de37074eedbe863b7caa9640a53dba",
@@ -2517,9 +2517,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b2b0d1c40d36a9e6dfbec02e80fcc799",
@@ -2789,7 +2789,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c177801d88d4d1f4d326a70732cdd9a9",
@@ -2823,7 +2823,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -23096,24 +23096,6 @@
       "importance": 3
     },
     {
-      "id": "c72e0e6689b080c084a5abbbca5a5ab1",
-      "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "tech",
-      "summary": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today. The company identified and fixed the flaw on Friday and blocked the access the attacker used, so devices can no longer be infected through this route.",
-      "published_at": "2026-11-23T09:04:08Z",
-      "fetched_at": "2026-11-23T11:01:47.695842Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "4fbcbdcd5ca129c3bed0d4cb7769acde",
       "title": "Testing Terraform with AWS Emulator",
       "url": "https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/",
@@ -30048,65 +30030,126 @@
     {
       "id": "ef81322a35f6f019551934fc784d6494",
       "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "summary": "According to reports, Iran used Starlink satellites to aid in strikes on American military bases during the early days of the conflict with the US. SpaceX subsequently denied that Starlink was used by the military against the U.S.",
-      "why_it_matters": "This incident highlights geopolitical and security risks surrounding commercial satellite communication networks deployed in active conflict zones.",
+      "summary": "Iran allegedly utilized Starlink satellites to support strikes on American military bases in the Middle East during the early days of the conflict with the US. SpaceX CEO Elon Musk expressed displeasure upon discovering the usage.",
+      "why_it_matters": "This highlights critical geopolitical vulnerabilities and policy questions regarding the unauthorized military use of commercial satellite networks.",
       "item_ids": [
         "ef81322a35f6f019551934fc784d6494",
-        "e0df696f2399c903385467e48e63c881",
-        "62bd782de5165b38d1da44a1b4051e4c"
+        "e0df696f2399c903385467e48e63c881"
       ],
       "primary_url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us",
       "first_shown": "2026-11-29T13:02:14.992748Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
+      "last_shown": "2026-11-30T09:06:22.209533Z"
     },
     {
       "id": "46f4a8a1bb1e495e5930a93ec2f2e098",
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "summary": null,
-      "why_it_matters": "Anthropic announced a major breakthrough in theoretical cryptanalysis.",
+      "why_it_matters": "A major theoretical cryptanalysis breakthrough from Anthropic could have significant implications for cryptographic security.",
       "item_ids": [
         "46f4a8a1bb1e495e5930a93ec2f2e098"
       ],
       "primary_url": null,
       "first_shown": "2026-11-30T02:02:15.866500Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
+      "last_shown": "2026-11-30T09:06:22.209533Z"
+    },
+    {
+      "id": "6ade43b17fc6a948ba11fb5306ebd618",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "summary": null,
+      "why_it_matters": "Allegations that Nvidia seeded pirated books for AI training raise major legal and ethical concerns regarding data acquisition.",
+      "item_ids": [
+        "6ade43b17fc6a948ba11fb5306ebd618"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-29T18:02:16.199980Z",
+      "last_shown": "2026-11-30T09:06:22.209533Z"
+    },
+    {
+      "id": "648ac0e95385574d1d2a46d781a56b42",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "summary": null,
+      "why_it_matters": "Federal cases tracing nearly a billion dollars in restricted Nvidia chips and servers to China highlight ongoing export control enforcement challenges.",
+      "item_ids": [
+        "648ac0e95385574d1d2a46d781a56b42"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T01:02:16.329584Z",
+      "last_shown": "2026-11-30T09:06:22.209533Z"
+    },
+    {
+      "id": "652fb420404e27fe57f217a23bcc59ef",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary": null,
+      "why_it_matters": "Nvidia cutting gaming GPU supply further could tighten hardware availability and affect pricing in the consumer and development markets.",
+      "item_ids": [
+        "652fb420404e27fe57f217a23bcc59ef"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T05:02:16.725871Z",
+      "last_shown": "2026-11-30T09:06:22.209533Z"
+    },
+    {
+      "id": "3f44aef14997cbf3469c950d01d4607c",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "summary": null,
+      "why_it_matters": "The exposure of nearly two billion credentials in a public database highlights ongoing credential stuffing and account takeover risks.",
+      "item_ids": [
+        "3f44aef14997cbf3469c950d01d4607c"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-29T19:02:16.791991Z",
+      "last_shown": "2026-11-30T09:06:22.209533Z"
     },
     {
       "id": "cdd4fd28484f9def27000126a382a76e",
       "title": "RuneScape breached, dev says change your password ASAP",
       "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
-      "why_it_matters": "RuneScape developer Jagex confirmed a breach exposing millions of user email addresses after a system compromise.",
+      "why_it_matters": "A security breach at Jagex exposing player email addresses requires immediate password rotation for affected users.",
       "item_ids": [
         "cdd4fd28484f9def27000126a382a76e"
       ],
       "primary_url": null,
       "first_shown": "2026-11-29T13:02:14.992748Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
+      "last_shown": "2026-11-30T09:06:22.209533Z"
     },
     {
       "id": "a9eafcec0e53e871b8071ae8f4ec2fec",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
       "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "why_it_matters": "Canadian domain registrar easyDNS experienced a security breach where attackers stole customer personal data and AWS keys.",
+      "why_it_matters": "A data breach at domain registrar easyDNS exposing personal info and AWS keys compromises cloud infrastructure security.",
       "item_ids": [
         "a9eafcec0e53e871b8071ae8f4ec2fec"
       ],
       "primary_url": null,
       "first_shown": "2026-11-30T09:02:15.851100Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
+      "last_shown": "2026-11-30T09:06:22.209533Z"
     },
     {
       "id": "4067a117bcc963160b794b6e1688cd75",
       "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
       "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2",
-      "why_it_matters": "A critical TLS vulnerability in Erlang/OTP SSH implementation could allow attackers to impersonate servers and intercept traffic.",
+      "why_it_matters": "A critical Erlang/OTP TLS flaw allows attackers to impersonate servers and intercept encrypted network traffic.",
       "item_ids": [
         "4067a117bcc963160b794b6e1688cd75"
       ],
       "primary_url": null,
       "first_shown": "2026-11-30T07:02:28.572477Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
+      "last_shown": "2026-11-30T09:06:22.209533Z"
     },
+    {
+      "id": "b913c2c591b51bd37c1f2b23040cf088",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
+      "why_it_matters": "Next.js 16.4 introduces Cache Components as the recommended default for applications ahead of the Next.js 17 release.",
+      "item_ids": [
+        "b913c2c591b51bd37c1f2b23040cf088"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T09:02:15.851100Z",
+      "last_shown": "2026-11-30T09:06:22.209533Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "5f64b40546583d9a43d58ccb3e503e74",
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -30120,42 +30163,6 @@
       "last_shown": "2026-11-30T09:02:15.851100Z"
     },
     {
-      "id": "3f44aef14997cbf3469c950d01d4607c",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "summary": null,
-      "why_it_matters": "A publicly accessible database exposure leaked nearly two billion credentials, posing widespread security risks.",
-      "item_ids": [
-        "3f44aef14997cbf3469c950d01d4607c"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-29T19:02:16.791991Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
-    },
-    {
-      "id": "6ade43b17fc6a948ba11fb5306ebd618",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "summary": null,
-      "why_it_matters": "Authors have filed allegations claiming that Nvidia seeded pirated books and shared them with Adobe.",
-      "item_ids": [
-        "6ade43b17fc6a948ba11fb5306ebd618"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-29T18:02:16.199980Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
-    },
-    {
-      "id": "b913c2c591b51bd37c1f2b23040cf088",
-      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
-      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
-      "why_it_matters": "Next.js 16.4 introduces Cache Components as the recommended default for applications ahead of the Next.js 17 release.",
-      "item_ids": [
-        "b913c2c591b51bd37c1f2b23040cf088"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-30T09:02:15.851100Z",
-      "last_shown": "2026-11-30T09:02:15.851100Z"
-    },
-    {
       "id": "5f750378a3634820c00baf31e7c5345a",
       "title": "Your family should have a shared two-factor authentication code",
       "summary": null,
@@ -30166,20 +30173,6 @@
       "primary_url": null,
       "first_shown": "2026-11-30T07:02:28.572477Z",
       "last_shown": "2026-11-30T09:02:15.851100Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "648ac0e95385574d1d2a46d781a56b42",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "summary": null,
-      "why_it_matters": "Federal cases tracing nearly a billion dollars in Nvidia hardware to China highlight ongoing enforcement actions and supply chain vulnerabilities.",
-      "item_ids": [
-        "648ac0e95385574d1d2a46d781a56b42"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-30T01:02:16.329584Z",
-      "last_shown": "2026-11-30T08:02:19.595188Z"
     },
     {
       "id": "3e0cbef843a7c06c61194a67cae26b76",
@@ -30215,18 +30208,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-11-30T06:02:16.769102Z",
-      "last_shown": "2026-11-30T06:02:16.769102Z"
-    },
-    {
-      "id": "652fb420404e27fe57f217a23bcc59ef",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "summary": null,
-      "why_it_matters": "Nvidia is reportedly cutting gaming GPU supply by another 20-30% for the fourth quarter.",
-      "item_ids": [
-        "652fb420404e27fe57f217a23bcc59ef"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-30T05:02:16.725871Z",
       "last_shown": "2026-11-30T06:02:16.769102Z"
     },
     {
