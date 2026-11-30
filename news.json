@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:02:13.999839Z",
+  "generated_at": "2026-11-30T01:02:16.329584Z",
   "items": [
     {
       "id": "871e87ff5fea09fa0d9c0909aa90ed39",
@@ -35,6 +35,24 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "ca80745da00ada1fa37420a7fda13595",
+      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+      "url": "https://ache.one/notes/the-us-lock-of-the-web",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-11-29T23:54:57Z",
+      "fetched_at": "2026-11-30T01:02:16.329584Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693812",
+      "points": 11,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
       "importance": 3
     },
     {
@@ -66,12 +84,12 @@
       "published_at": "2026-11-29T23:39:37Z",
       "fetched_at": "2026-11-30T00:02:13.999839Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50693649",
-      "points": 3,
-      "comments": 1,
+      "points": 52,
+      "comments": 31,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8ab102fde99e2e6ce607c5b30450f052",
@@ -86,6 +104,24 @@
       "discussion_url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
       "points": null,
       "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "1b48fc360fe866f8e59db16c1699a836",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-11-29T23:37:49Z",
+      "fetched_at": "2026-11-30T01:02:16.329584Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693631",
+      "points": 11,
+      "comments": 1,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -120,8 +156,8 @@
       "published_at": "2026-11-29T23:36:54Z",
       "fetched_at": "2026-11-30T00:02:13.999839Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50693623",
-      "points": 7,
-      "comments": 0,
+      "points": 29,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -138,12 +174,12 @@
       "published_at": "2026-11-29T23:36:19Z",
       "fetched_at": "2026-11-30T00:02:13.999839Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50693617",
-      "points": 3,
-      "comments": 0,
+      "points": 26,
+      "comments": 14,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "73990fee19e789af9dd38d8526564e44",
@@ -156,12 +192,48 @@
       "published_at": "2026-11-29T23:32:07Z",
       "fetched_at": "2026-11-30T00:02:13.999839Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50693574",
-      "points": 5,
-      "comments": 0,
+      "points": 14,
+      "comments": 7,
       "engineering": false,
       "blog": false,
       "review": "kept",
       "importance": 2
+    },
+    {
+      "id": "04048d64bc691229a90ffa743a5b22c5",
+      "title": "Post-Quantum Encryption Adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-11-29T23:31:48Z",
+      "fetched_at": "2026-11-30T01:02:16.329584Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+      "points": 19,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "227bd7005185913fd880296b1e1f5c20",
+      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+      "url": "https://github.com/oxydizer/rediwm",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure.rediwm.redios.org if you want a visual tour.Thanks!",
+      "published_at": "2026-11-29T23:12:16Z",
+      "fetched_at": "2026-11-30T01:02:16.329584Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693390",
+      "points": 19,
+      "comments": 3,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
+      "importance": null
     },
     {
       "id": "b597146348c592b7d23763f610ad7d81",
@@ -174,8 +246,8 @@
       "published_at": "2026-11-29T23:03:10Z",
       "fetched_at": "2026-11-30T00:02:13.999839Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50693326",
-      "points": 14,
-      "comments": 0,
+      "points": 75,
+      "comments": 37,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -192,12 +264,12 @@
       "published_at": "2026-11-29T23:02:27Z",
       "fetched_at": "2026-11-30T00:02:13.999839Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50693315",
-      "points": 75,
-      "comments": 34,
+      "points": 175,
+      "comments": 81,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ea3714f2cb1eb1ddd95748866d93d113",
@@ -233,7 +305,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "dfc89af15e1feb8ad69ae0ff4037a6d8",
@@ -282,8 +354,8 @@
       "published_at": "2026-11-29T21:48:10Z",
       "fetched_at": "2026-11-29T23:02:11.536925Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50692592",
-      "points": 23,
-      "comments": 11,
+      "points": 33,
+      "comments": 17,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -377,7 +449,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c3654885ff14f1607113831b0907abc4",
@@ -394,8 +466,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "08c29f83f3faab57e71d6470681b4fde",
@@ -542,6 +614,24 @@
       "importance": null
     },
     {
+      "id": "46f4a8a1bb1e495e5930a93ec2f2e098",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-11-29T19:54:02Z",
+      "fetched_at": "2026-11-30T01:02:16.329584Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+      "points": 134,
+      "comments": 70,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
       "id": "62bd782de5165b38d1da44a1b4051e4c",
       "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
       "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
@@ -575,7 +665,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "853ab2ceceb8dd2dd067c87201357047",
@@ -611,7 +701,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "f06a22ffd9f39abe244bcdf072201ddb",
@@ -629,7 +719,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "7ddbaf5a78d452f557424281bb774c62",
@@ -732,8 +822,8 @@
       "published_at": "2026-11-29T18:28:11Z",
       "fetched_at": "2026-11-29T20:02:15.653623Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50690625",
-      "points": 186,
-      "comments": 80,
+      "points": 206,
+      "comments": 85,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -786,8 +876,8 @@
       "published_at": "2026-11-29T18:03:47Z",
       "fetched_at": "2026-11-29T20:02:15.653623Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50690404",
-      "points": 108,
-      "comments": 37,
+      "points": 131,
+      "comments": 40,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -822,8 +912,8 @@
       "published_at": "2026-11-29T17:48:42Z",
       "fetched_at": "2026-11-29T19:02:16.791991Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50690267",
-      "points": 118,
-      "comments": 135,
+      "points": 129,
+      "comments": 145,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -858,12 +948,12 @@
       "published_at": "2026-11-29T17:26:09Z",
       "fetched_at": "2026-11-29T19:02:16.791991Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50690043",
-      "points": 174,
-      "comments": 82,
+      "points": 183,
+      "comments": 90,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "bd997845588873319466a254a0abb341",
@@ -917,7 +1007,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "9a5961f7f12fd285eeabd70ec2094b60",
@@ -930,7 +1020,7 @@
       "published_at": "2026-11-29T17:12:02Z",
       "fetched_at": "2026-11-29T18:02:16.199980Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50689903",
-      "points": 182,
+      "points": 185,
       "comments": 67,
       "engineering": false,
       "blog": false,
@@ -1007,7 +1097,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "ce7e46da0c8e2020ceb6e622acde809c",
@@ -1074,8 +1164,8 @@
       "published_at": "2026-11-29T16:24:27Z",
       "fetched_at": "2026-11-29T18:02:16.199980Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50689389",
-      "points": 283,
-      "comments": 76,
+      "points": 303,
+      "comments": 82,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1131,7 +1221,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1223,7 +1313,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "5f64b40546583d9a43d58ccb3e503e74",
@@ -1293,9 +1383,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "178d9f0f20bdb5dfe65ede9e7dfe85eb",
@@ -1421,7 +1511,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c50c1cca03a87ca9aecfe36d0bfc23ca",
@@ -1457,7 +1547,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "14d68621aaa9a8d9c2afe3687dde5921",
@@ -1745,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b1d5d3f3b41361d7c9ac6669624041ec",
@@ -1763,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "d84c031dfd17849db183f77249240118",
@@ -1779,9 +1869,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9aeafa63a54b5fda94e1875fe6371893",
@@ -1889,7 +1979,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "885162e0d532f82e51a47e7c2143e843",
@@ -1959,9 +2049,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b2b0d1c40d36a9e6dfbec02e80fcc799",
@@ -1977,7 +2067,7 @@
       "points": 224,
       "comments": 59,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2013,7 +2103,7 @@
       "points": 82,
       "comments": 28,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2033,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "f4fcd1ca208424306d8407a115289181",
@@ -2069,7 +2159,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b0ded728f96ce881788c25ef3fa0e931",
@@ -2141,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "323e299e2a1cd4ea033547a7e577faea",
@@ -2283,7 +2373,7 @@
       "points": 86,
       "comments": 18,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2321,7 +2411,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e0df696f2399c903385467e48e63c881",
@@ -2339,7 +2429,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "49dd66cd5806d279c6076f81e379db94",
@@ -2697,7 +2787,7 @@
       "points": 88,
       "comments": 17,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2843,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e1e1c5df3648795b70d84cd3cb8a5354",
@@ -2933,7 +3023,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "0471e892b71b790a3a95c2aeebf09f6d",
@@ -3041,7 +3131,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d6727f44258b3e40d055ffafefe2c7a3",
@@ -3057,9 +3147,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ac27b45d41392beecc24f9cd8fbd351d",
@@ -3095,7 +3185,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2d6f19727786849cde1955f1142bdef8",
@@ -3221,7 +3311,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "84632aaeb7616006923f5e82c089967a",
@@ -3257,7 +3347,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4ea7312f5ae356e34932ece5899e4589",
@@ -3273,9 +3363,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a1190295bbb8bd40afebd8bfb85484f5",
@@ -3311,7 +3401,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a21da8fb3e203227bcb8297067c5f254",
@@ -3401,7 +3491,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "1bd6705b792fea481a0c3b76682636fb",
@@ -3509,7 +3599,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f31ef9b43ca80c3183eb857b5f092563",
@@ -23006,78 +23096,6 @@
       "importance": 3
     },
     {
-      "id": "23d6b855e357cafe8cfc5ebe86333adf",
-      "title": "What we learned operating auth for 1k APIs",
-      "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-23T01:01:11Z",
-      "fetched_at": "2026-11-23T02:01:21.665053Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50606072",
-      "points": 44,
-      "comments": 9,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "2d3cae1b23a0b708b0da3eb302000d52",
-      "title": "datasette-charts 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here. It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several different chart types (using vendored D3, Observable Plot, and topojson-client), each with a set of…",
-      "published_at": "2026-11-23T00:37:20Z",
-      "fetched_at": "2026-11-24T00:02:04.620614Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "ae34b6b1fd4465993d43c433f2238d4d",
-      "title": "Kernel prepatch 7.4-rc4",
-      "url": "https://lwn.net/Articles/1108900/",
-      "source_id": "lwn",
-      "source_name": "LWN.net",
-      "category": "tech",
-      "summary": "The 7.4-rc4 kernel is out for testing. Linus said: \"It's huge. What a surprise. Lots of little fixes all over, with drivers being pretty exactly half of it (gpu and networking showing up as usual, but there's usb, iio, nvme, sound.. you name it).\"",
-      "published_at": "2026-11-23T00:32:07Z",
-      "fetched_at": "2026-11-23T01:01:21.395031Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "57d358f4640609dc79e4eacd4e27db5b",
-      "title": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
-      "url": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!",
-      "published_at": "2026-11-23T00:23:31Z",
-      "fetched_at": "2026-11-23T01:01:21.395031Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "4fbcbdcd5ca129c3bed0d4cb7769acde",
       "title": "Testing Terraform with AWS Emulator",
       "url": "https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/",
@@ -30011,77 +30029,114 @@
   "top_stories": [
     {
       "id": "ef81322a35f6f019551934fc784d6494",
-      "title": "Iran reportedly used Starlink in military operations against US",
-      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. SpaceX denied that Starlink was used by the Iranian military against the U.S.",
-      "why_it_matters": "This incident highlights geopolitical vulnerabilities and unauthorized military use of commercial satellite communication networks.",
+      "title": "SpaceX denies Starlink used by Iranian military against U.S.",
+      "summary": "Iran reportedly used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. SpaceX denied that Starlink was used by the Iranian military against the U.S.",
+      "why_it_matters": "This incident involves critical infrastructure and satellite communications security in a geopolitical conflict zone.",
       "item_ids": [
         "ef81322a35f6f019551934fc784d6494",
         "62bd782de5165b38d1da44a1b4051e4c"
       ],
       "primary_url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us",
       "first_shown": "2026-11-29T13:02:14.992748Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     },
     {
       "id": "cdd4fd28484f9def27000126a382a76e",
-      "title": "Security Incidents Impact Jagex and New Balance Japan",
-      "summary": "RuneScape and Old School RuneScape went offline after developer Jagex detected unauthorized access, exposing millions of player email addresses. Meanwhile, New Balance Japan announced a third-party data breach that exposed 3.74 million customer records.",
-      "why_it_matters": "These major breaches highlight ongoing security vulnerabilities affecting large user databases and online services.",
+      "title": "Jagex and New Balance Japan report cybersecurity breaches",
+      "summary": "RuneScape developer Jagex confirmed a breach that exposed millions of player email addresses after unauthorized access to its systems. New Balance Japan announced it suffered a third-party data breach exposing 3.74 million customer records.",
+      "why_it_matters": "These security incidents highlight ongoing threats to large consumer databases and account credentials.",
       "item_ids": [
         "cdd4fd28484f9def27000126a382a76e",
         "5f64b40546583d9a43d58ccb3e503e74"
       ],
       "primary_url": null,
       "first_shown": "2026-11-29T16:02:14.710086Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     },
     {
-      "id": "3e0cbef843a7c06c61194a67cae26b76",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
-      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
-      "why_it_matters": "Pinecone's release of an open-source PostgreSQL extension for vector search provides engineers with direct database integration options.",
+      "id": "6df9fa92e382642022940a88ae263dcd",
+      "title": "Donald Knuth suspends error bounties amid AI-generated reports",
+      "summary": "Donald Knuth has suspended his error bounties due to an influx of AI-generated reports. The suspension follows a reported decades-old bug in Knuth's long division.",
+      "why_it_matters": "It shows how automated and AI-generated spam is impacting long-standing software maintenance and vulnerability reporting models.",
       "item_ids": [
-        "3e0cbef843a7c06c61194a67cae26b76"
+        "6df9fa92e382642022940a88ae263dcd",
+        "905448f25b4b9dedd1a5416bad43a628"
       ],
       "primary_url": null,
-      "first_shown": "2026-11-29T09:02:11.027540Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "first_shown": "2026-11-28T22:01:37.332998Z",
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     },
     {
       "id": "3f44aef14997cbf3469c950d01d4607c",
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "summary": null,
-      "why_it_matters": "A public database exposure leaking nearly two billion credentials is a significant security incident requiring immediate awareness.",
+      "why_it_matters": "A massive exposure of nearly 2 billion credentials in a public database represents a severe credential-stuffing and account-takeover risk.",
       "item_ids": [
         "3f44aef14997cbf3469c950d01d4607c"
       ],
       "primary_url": null,
       "first_shown": "2026-11-29T19:02:16.791991Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     },
     {
       "id": "6ade43b17fc6a948ba11fb5306ebd618",
       "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
       "summary": null,
-      "why_it_matters": "Allegations that Nvidia seeded pirated books to train AI models raise major legal and ethical questions regarding dataset collection.",
+      "why_it_matters": "Allegations that Nvidia seeded pirated books for AI training raise major legal and copyright questions for foundational model development.",
       "item_ids": [
         "6ade43b17fc6a948ba11fb5306ebd618"
       ],
       "primary_url": null,
       "first_shown": "2026-11-29T18:02:16.199980Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "last_shown": "2026-11-30T01:02:16.329584Z"
+    },
+    {
+      "id": "3e0cbef843a7c06c61194a67cae26b76",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+      "why_it_matters": "Pinecone launching an open source vector search extension for PostgreSQL gives engineers native vector capabilities without proprietary lock-in.",
+      "item_ids": [
+        "3e0cbef843a7c06c61194a67cae26b76"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-29T09:02:11.027540Z",
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     },
     {
       "id": "cd6febe68785fd1c88a378ed2dad4060",
       "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
       "summary": null,
-      "why_it_matters": "Over half of WordPress sites running on PHP versions reaching end-of-life poses a massive upcoming web security risk.",
+      "why_it_matters": "Over 50% of WordPress sites running PHP versions reaching end-of-life poses a massive web security risk.",
       "item_ids": [
         "cd6febe68785fd1c88a378ed2dad4060"
       ],
       "primary_url": null,
       "first_shown": "2026-11-29T05:02:22.915634Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "last_shown": "2026-11-30T01:02:16.329584Z"
+    },
+    {
+      "id": "726cb17a942825615a449d2ca382e9fd",
+      "title": "Banned from Google?",
+      "summary": null,
+      "why_it_matters": "Mass account bans from major cloud and software providers directly impact developer access to productivity and production tools.",
+      "item_ids": [
+        "726cb17a942825615a449d2ca382e9fd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T01:02:16.329584Z",
+      "last_shown": "2026-11-30T01:02:16.329584Z"
+    },
+    {
+      "id": "648ac0e95385574d1d2a46d781a56b42",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "summary": null,
+      "why_it_matters": "Federal cases tracing nearly $1 billion in restricted Nvidia chips and servers to China highlight ongoing export control enforcement challenges.",
+      "item_ids": [
+        "648ac0e95385574d1d2a46d781a56b42"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T01:02:16.329584Z",
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     },
     {
       "id": "36ef7cd8486ec25f76072fd0d5cf3e50",
@@ -30093,7 +30148,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-11-30T00:02:13.999839Z",
-      "last_shown": "2026-11-30T00:02:13.999839Z"
+      "last_shown": "2026-11-30T01:02:16.329584Z"
     }
   ],
   "past_top_stories": [
@@ -30159,19 +30214,6 @@
       "primary_url": null,
       "first_shown": "2026-11-29T20:02:15.653623Z",
       "last_shown": "2026-11-29T20:02:15.653623Z"
-    },
-    {
-      "id": "6df9fa92e382642022940a88ae263dcd",
-      "title": "Donald Knuth suspends error bounties due to AI-generated reports",
-      "summary": "Donald Knuth has suspended error bounties due to an influx of AI-generated reports. This follows a discovery of a decades-old bug in Knuth's long division.",
-      "why_it_matters": "Demonstrates how AI-generated spam is directly impacting software engineering maintainers and historical bug reporting channels.",
-      "item_ids": [
-        "6df9fa92e382642022940a88ae263dcd",
-        "905448f25b4b9dedd1a5416bad43a628"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-28T22:01:37.332998Z",
-      "last_shown": "2026-11-29T19:02:16.791991Z"
     },
     {
       "id": "dd8e5dd71fcb44d4b2824bfb2948224e",
