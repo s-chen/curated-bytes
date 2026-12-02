@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-02T10:01:46.164916Z",
+  "generated_at": "2026-12-02T11:01:45.134451Z",
   "items": [
+    {
+      "id": "f60a1e86341b42b7eba89db90a0165a0",
+      "title": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
+      "url": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Depop migrated approximately 10,000 unit tests from XCTest to Swift Testing with partial assistance of coding agents, modernizing its testing infrastructure and substantially reducing CI runtime. By Sergio De Simone",
+      "published_at": "2026-12-02T11:00:00Z",
+      "fetched_at": "2026-12-02T11:01:45.134451Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "158f2e0ae786ae662b9dfcd94f84dee2",
+      "title": "Presentation: Refreshing Stale Code Intelligence",
+      "url": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Jeff Smith discusses the \"intelligence gap\" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engineering leaders to extract architectural constraints, prioritize finite context budgets, and enforce durable codebase rules across the SDLC. By Jeff Smith",
+      "published_at": "2026-12-02T11:00:00Z",
+      "fetched_at": "2026-12-02T11:01:45.134451Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "be4cdcbacbbd28fa7aa251da3a6b61fb",
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-02T10:35:55Z",
+      "fetched_at": "2026-12-02T11:01:45.134451Z",
+      "discussion_url": "https://lobste.rs/s/0errbn/creating_beveled_corners_with_corner",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "c08ce62aad8ceca358cb53494c194617",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "published_at": "2026-12-02T10:16:28Z",
+      "fetched_at": "2026-12-02T11:01:45.134451Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "4bcc8a58b8e5cc1c0a7cbb27a7368eab",
+      "title": "Microsoft veteran reminds devs that version control won't number their releases",
+      "url": "https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Comic Chat shipped different code bearing identical labels – Raymond Chen blames a missed publishing step",
+      "published_at": "2026-12-02T10:15:00Z",
+      "fetched_at": "2026-12-02T11:01:45.134451Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "29571d8df6cecb683fc22dab034b6463",
       "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
@@ -69,7 +159,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 4
     },
@@ -125,7 +215,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "fede06e950779805e610b0ce1d212106",
@@ -138,8 +228,8 @@
       "published_at": "2026-12-02T08:41:23Z",
       "fetched_at": "2026-12-02T09:01:49.937680Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50726701",
-      "points": 85,
-      "comments": 12,
+      "points": 147,
+      "comments": 35,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -233,7 +323,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "2a68a4529e7950920c6f35ee180b0df4",
@@ -426,8 +516,8 @@
       "published_at": "2026-12-02T03:49:59Z",
       "fetched_at": "2026-12-02T05:02:19.930602Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50724771",
-      "points": 153,
-      "comments": 14,
+      "points": 181,
+      "comments": 16,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -462,12 +552,12 @@
       "published_at": "2026-12-02T02:50:06Z",
       "fetched_at": "2026-12-02T04:02:17.153736Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50724381",
-      "points": 174,
-      "comments": 55,
+      "points": 199,
+      "comments": 61,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "028687d902043f815a85563939b7ca2a",
@@ -480,7 +570,7 @@
       "published_at": "2026-12-02T02:30:49Z",
       "fetched_at": "2026-12-02T03:40:31.728261Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50724245",
-      "points": 158,
+      "points": 166,
       "comments": 14,
       "engineering": false,
       "blog": null,
@@ -552,8 +642,8 @@
       "published_at": "2026-12-02T00:52:21Z",
       "fetched_at": "2026-12-02T03:40:31.728261Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-      "points": 262,
-      "comments": 194,
+      "points": 275,
+      "comments": 210,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -575,7 +665,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "38cf38b4f6768711aa8b12cffe3b1e73",
@@ -588,12 +678,12 @@
       "published_at": "2026-12-02T00:08:29Z",
       "fetched_at": "2026-12-02T03:40:31.728261Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50723105",
-      "points": 120,
-      "comments": 42,
+      "points": 139,
+      "comments": 48,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "387ec04a7294f7531b9eaafe57bff28b",
@@ -665,7 +755,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3e2bbabfa65c4b79152ee4388b5a144d",
@@ -809,7 +899,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7f2ed0b99ea6d5386b0db30e87891485",
@@ -822,8 +912,8 @@
       "published_at": "2026-12-01T23:04:12Z",
       "fetched_at": "2026-12-02T00:02:12.725622Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50722317",
-      "points": 1820,
-      "comments": 679,
+      "points": 1878,
+      "comments": 709,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -984,12 +1074,12 @@
       "published_at": "2026-12-01T22:15:36Z",
       "fetched_at": "2026-12-02T00:02:12.725622Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50721809",
-      "points": 12,
-      "comments": 15,
+      "points": 111,
+      "comments": 116,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d938a956305919b26ff80904fb17b0d1",
@@ -1200,7 +1290,7 @@
       "published_at": "2026-12-01T21:20:01Z",
       "fetched_at": "2026-12-01T23:02:12.130256Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50721160",
-      "points": 124,
+      "points": 127,
       "comments": 18,
       "engineering": false,
       "blog": false,
@@ -1236,8 +1326,8 @@
       "published_at": "2026-12-01T21:14:21Z",
       "fetched_at": "2026-12-01T22:02:16.167699Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50721097",
-      "points": 119,
-      "comments": 42,
+      "points": 125,
+      "comments": 44,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1277,7 +1367,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "5b39f771eee9a856a1b4b2e095d2665a",
@@ -1470,8 +1560,8 @@
       "published_at": "2026-12-01T20:39:45Z",
       "fetched_at": "2026-12-01T22:02:16.167699Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50720734",
-      "points": 266,
-      "comments": 94,
+      "points": 277,
+      "comments": 97,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1529,7 +1619,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "bba757b95aa667f13667c0833d1bba0e",
@@ -1547,7 +1637,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8e08b440cb3db0547e40bd399a246afa",
@@ -1583,7 +1673,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "31c38b30aafda58df836b156ac1c62b0",
@@ -1689,7 +1779,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -1763,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "44208e4ea8bce22562caca9ea3d2f218",
@@ -1817,7 +1907,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a709af6f4f8559a7b9c7eb435535c90f",
@@ -2010,8 +2100,8 @@
       "published_at": "2026-12-01T18:05:55Z",
       "fetched_at": "2026-12-02T00:02:12.725622Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50718594",
-      "points": 196,
-      "comments": 135,
+      "points": 207,
+      "comments": 141,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2033,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3520bff9dab1405611056cbb41463c64",
@@ -2087,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "8d05515c5ba37a78bf573fca87b89b2a",
@@ -2100,12 +2190,12 @@
       "published_at": "2026-12-01T17:52:30Z",
       "fetched_at": "2026-12-01T20:02:23.431702Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50718402",
-      "points": 1473,
-      "comments": 594,
+      "points": 1511,
+      "comments": 603,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "109cfd4f3c8f8520f81c5dcd38866315",
@@ -2123,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "07a76cb302bcce4a1b25cd07a6b66820",
@@ -2141,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "e021b6553825e1bb859f65d4fd85381d",
@@ -2177,7 +2267,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "1ca02f1a55f7595bf18ebc1f28e94d21",
@@ -2195,7 +2285,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "b6adf46a7bab672d59cf539bbb75375b",
@@ -2213,7 +2303,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "f3db047483da0b9d03bd9e50c643454e",
@@ -2231,7 +2321,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "94a9d480b60a797c0794d8cb7836526d",
@@ -2388,12 +2478,12 @@
       "published_at": "2026-12-01T17:06:27Z",
       "fetched_at": "2026-12-01T18:02:16.998458Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50717614",
-      "points": 244,
-      "comments": 71,
+      "points": 253,
+      "comments": 72,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "de0856fcfaf504f5ccb70e964537d3b0",
@@ -2429,7 +2519,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "82935bd2bc163df9e57aff23df2dd0f1",
@@ -2465,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7fcade88521337e701f97a34eb7c8f7e",
@@ -2483,7 +2573,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "deb3af37b784818904277e75ee80156b",
@@ -2519,7 +2609,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "c9a77647dbeb8919ad394a3c5bf2827a",
@@ -2537,7 +2627,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "26a5cbea5261cd1af98780aed7f7ea6d",
@@ -2573,7 +2663,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a9a14baf8353ca1b7d49daf9f35cff08",
@@ -2604,8 +2694,8 @@
       "published_at": "2026-12-01T16:27:59Z",
       "fetched_at": "2026-12-01T18:02:16.998458Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50717029",
-      "points": 402,
-      "comments": 174,
+      "points": 406,
+      "comments": 175,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2933,7 +3023,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1c0a64ed004ee5fac482a156d94d4c86",
@@ -3000,8 +3090,8 @@
       "published_at": "2026-12-01T15:15:00Z",
       "fetched_at": "2026-12-01T16:02:14.698975Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50721509",
-      "points": 61,
-      "comments": 18,
+      "points": 69,
+      "comments": 22,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3149,7 +3239,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a40ba999d68f3803ee368925e84a021a",
@@ -3167,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "beea794c696089c5f8de6267408e9980",
@@ -3401,7 +3491,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "37a474c611c047594d0d0888790a2ab8",
@@ -3473,7 +3563,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "daf8f54cd0d36b1a98d5815b727b69f3",
@@ -3581,7 +3671,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f66433a055d7337dfdae706d2aecd9d6",
@@ -3761,7 +3851,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0f02900da370e4775bc4532dbf5e2de4",
@@ -3797,7 +3887,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4988196c13d9f7937ec1f21f088fbf5b",
@@ -4139,7 +4229,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 2
     },
     {
       "id": "ba93c11d1cb0b910392eb0d1474bdabe",
@@ -4263,7 +4353,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -4355,7 +4445,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dc5abc53545b0278bf7f9d32de673957",
@@ -4494,8 +4584,8 @@
       "published_at": "2026-12-01T06:45:25Z",
       "fetched_at": "2026-12-01T07:02:14.258089Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50721507",
-      "points": 14,
-      "comments": 2,
+      "points": 18,
+      "comments": 4,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -4823,7 +4913,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ed71805c5f42ad8dfb45bc2dccc7c23e",
@@ -4841,7 +4931,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "f24ff1a3293b284e09f69e055d3ddf3a",
@@ -4877,7 +4967,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "67acc24b495a60616098290aec31e90d",
@@ -4913,7 +5003,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "0a90ea8627c15e7a2bfdbc0d2a48f9cd",
@@ -4931,7 +5021,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "aefe287ccb501e0a95bc9504147f6adc",
@@ -4949,7 +5039,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d7c6f3e2cba1d1f5341cc3bf39b40f2c",
@@ -5039,7 +5129,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0309449e69c0002519375f5989354689",
@@ -5075,7 +5165,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d805316a8d11bd7689f09a5d25cdbc55",
@@ -5201,7 +5291,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4eff9d7b01ab771a4b844c4fb4605c1d",
@@ -5237,7 +5327,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6eed03434833293fd2794b32f14a9001",
@@ -5399,7 +5489,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b5e5f9cdf7d82eb33c656acb508a4589",
@@ -13026,8 +13116,8 @@
       "published_at": "2026-11-28T17:45:40Z",
       "fetched_at": "2026-11-28T18:01:40.367024Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50724017",
-      "points": 215,
-      "comments": 116,
+      "points": 238,
+      "comments": 129,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -23402,240 +23492,6 @@
       "importance": 4
     },
     {
-      "id": "18ea7e56c3d82200fe953dee0f0ad5af",
-      "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
-      "url": "https://www.wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Attacks linked to a network of young people obsessed with mass shooters are greatly increasing, research shared with WIRED shows, as the nihilistic group uses TikTok and AI to spread its message.",
-      "published_at": "2026-11-25T11:00:00Z",
-      "fetched_at": "2026-11-25T12:01:31.113916Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "5fbcfaf9d16242b9bc04859ef0016223",
-      "title": "A Journey Through the Absurd Hell of Trump’s Third-Country Deportations",
-      "url": "https://www.wired.com/story/journey-through-the-pathetic-absurd-hell-of-trumps-third-country-deportations/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "How a Thai-born, US-raised Cambodian refugee ended up a prisoner of Africa’s last absolute monarch.",
-      "published_at": "2026-11-25T11:00:00Z",
-      "fetched_at": "2026-11-25T12:01:31.113916Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "082677fe1369053155b67f683da63e83",
-      "title": "Presentation: Learning Out Loud (Under Near-Existential Pressure)",
-      "url": "https://www.infoq.com/presentations/ai-engineering-culture/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "Laura Savino discusses the psychological friction of AI adoption for senior engineers & architects. She explains how shifting from static expertise to learning in public lowers anxiety, accelerates tooling fluency, and prevents burnout. Leaders will discover actionable strategies to support their teams, debunk tech zealotry, and foster an adaptive engineering culture that thrives during upheaval. By Laura Savino",
-      "published_at": "2026-11-25T11:00:00Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "5390c4468d1c19d062b965d131224a32",
-      "title": "Writing a Turn Based Game Websocket Server in Haskell",
-      "url": "https://blog.gordo.life/2026/04/12/haskell-websockets.html",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-25T10:52:53Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": "https://lobste.rs/s/fxfl8u/writing_turn_based_game_websocket_server",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "3263120f202813c0ce1085802b59ce69",
-      "title": "The Best iPhone Duo Cases and Accessories (2026)",
-      "url": "https://www.wired.com/story/best-iphone-duo-cases-and-accessories/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Protect and enhance your iPhone Duo with one of our favorite cases or accessories.",
-      "published_at": "2026-11-25T10:45:00Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "5c5f5f47da51879f65bf2169584a747b",
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "tech",
-      "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
-      "published_at": "2026-11-25T10:43:07Z",
-      "fetched_at": "2026-11-25T12:01:31.113916Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "977f054cb823abeeb04833668aadf641",
-      "title": "The Riemann Hypothesis Proof as a Mediaeval Fantasy RPG Map",
-      "url": "https://marioschlosser.org/riemann/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-25T10:32:04Z",
-      "fetched_at": "2026-11-25T12:01:31.113916Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50640746",
-      "points": 21,
-      "comments": 5,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "a2cb9007598d13fba42a46aaf540b469",
-      "title": "Shop Small: Our Favorite Gifts From Independent Businesses (2026)",
-      "url": "https://www.wired.com/story/shop-small-gift-guide-2026/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Here are 11 independent stores WIRED editors love and the gifts we’d order from them on Shop.com.",
-      "published_at": "2026-11-25T10:32:00Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "pending",
-      "importance": null
-    },
-    {
-      "id": "7b1bdc5dda43a42c22c71cad8e72123f",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-25T10:22:09Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "8e406ceb260fc58e04cdd8dd6df693d3",
-      "title": "The 6 Best Latte Machines for Automatic Espresso Drinks (2026)",
-      "url": "https://www.wired.com/story/best-latte-and-cappuccino-machines/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Whether you want a cappuccino at the push of a button or an iced latte with cold foam, we found a machine that makes it easy.",
-      "published_at": "2026-11-25T10:17:00Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "pending",
-      "importance": null
-    },
-    {
-      "id": "7bf3b5a494bea2b64e9e9df9e0028412",
-      "title": "The world's fastest computers have a problem: Keeping the work running",
-      "url": "https://www.theregister.com/systems/2026/11/25/the-worlds-fastest-computers-have-a-problem-keeping-the-work-running/5311710",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "I node what you did last summer: you went down when an HPC project was relying on you",
-      "published_at": "2026-11-25T10:15:00Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "d26dc832118b69725fd3d2a805072fe6",
-      "title": "The world's fastest computers have a problem: Keeping the work running",
-      "url": "https://www.theregister.com/hpc/2026/11/25/the-worlds-fastest-computers-have-a-problem-keeping-the-work-running/5311710",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "I node what you did last summer: you went down when an HPC project was relying on you",
-      "published_at": "2026-11-25T10:15:00Z",
-      "fetched_at": "2026-11-25T19:01:29.994377Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "c3ea945db7dd2d363de1a8127ebfdf18",
-      "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
-      "published_at": "2026-11-25T10:10:20Z",
-      "fetched_at": "2026-11-25T11:01:30.923888Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "4be0e6b96270c1569627944656d4a75e",
       "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
@@ -31108,6 +30964,156 @@
   ],
   "top_stories": [
     {
+      "id": "8d05515c5ba37a78bf573fca87b89b2a",
+      "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights AI model",
+      "summary": "Amazon released Ergo, its first open-weight model, at the re:Invent conference. Ergo is a 1.1-trillion-parameter frontier-level model designed to help enterprises run AI agents and protect corporate data.",
+      "why_it_matters": "Provides engineering teams with a new homegrown open-weights model to deploy enterprise AI workloads and agents.",
+      "item_ids": [
+        "8d05515c5ba37a78bf573fca87b89b2a",
+        "48c3c6c7217c6490a9375de6e3ad49b8",
+        "c030d19eca73f4cb51dd30f49657b04a",
+        "1ca02f1a55f7595bf18ebc1f28e94d21",
+        "f3db047483da0b9d03bd9e50c643454e",
+        "109cfd4f3c8f8520f81c5dcd38866315",
+        "25626a1e6c10a098a575cb3bf9569544"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-01T18:02:16.998458Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "a36b517e34194cd0e537f854fad8a29f",
+      "title": "Anthropic cryptography research sparks widespread panic and debate",
+      "summary": "Anthropic disclosed research showing unreleased AI models can solve cryptographic math problems faster than previous methods. The disclosures drew heavy criticism and speculation regarding post-quantum standards and encryption security.",
+      "why_it_matters": "Raises critical questions about the future of asymmetric cryptography, post-quantum standards, and AI safety evaluations.",
+      "item_ids": [
+        "a36b517e34194cd0e537f854fad8a29f",
+        "2efc86aff7b26e2ae081f7196f09d46c",
+        "fe99717defa7d1164e9909164e15200a",
+        "21d574ddd171f55d11cecff3f8aab9f8",
+        "e021b6553825e1bb859f65d4fd85381d",
+        "67acc24b495a60616098290aec31e90d",
+        "0309449e69c0002519375f5989354689",
+        "b4efd43d1264070b2daab6418fa5449b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T16:02:23.388016Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "278aaf48ff7b677af540d07c0722a90e",
+      "title": "Docker Sandboxes vulnerability lets malicious agent kits steal API keys",
+      "summary": "A vulnerability in Docker Sandboxes could allow an attacker distributing malicious updates to third-party agent kits to steal developers' API keys. The tool is designed to run AI coding agents in isolated environments.",
+      "why_it_matters": "Directly impacts developer security by exposing API keys stored or used within isolated coding agent environments.",
+      "item_ids": [
+        "278aaf48ff7b677af540d07c0722a90e",
+        "04c77934206c5626c8d9bc59d166dae6"
+      ],
+      "primary_url": "https://docs.docker.com/ai/sandboxes/release-notes",
+      "first_shown": "2026-12-01T22:02:16.167699Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "4e6bf9417f8e80ae11527b595d58d3b1",
+      "title": "Google Authenticator update locks iOS users out of accounts",
+      "summary": "A faulty Google Authenticator update released for iOS causes the app to crash immediately upon launch on iPhones. The failure locks users out of their accounts and prevents them from accessing two-factor authentication codes.",
+      "why_it_matters": "Disrupts access to critical authentication services and highlights software reliability risks in mobile updates.",
+      "item_ids": [
+        "4e6bf9417f8e80ae11527b595d58d3b1",
+        "f807960ff9b6c9aaf31e01af70fe3309"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-11-30T21:02:11.368495Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "d938a956305919b26ff80904fb17b0d1",
+      "title": "Google lets users opt out of AI training without losing search history",
+      "summary": "Google is rolling out a new privacy setting that allows users to opt out of having their search activity used to train generative AI models without turning off their search history. The feature provides more granular control over personal data.",
+      "why_it_matters": "Changes privacy controls for user data handling and AI model training ingestion.",
+      "item_ids": [
+        "d938a956305919b26ff80904fb17b0d1",
+        "62e82899ac28dc51d5e875716dc91219",
+        "f24ff1a3293b284e09f69e055d3ddf3a"
+      ],
+      "primary_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "first_shown": "2026-12-01T07:02:14.258089Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "4fe371560f5c2e48b7829eed8e15ef4a",
+      "title": "Government systems in UK and Canada targeted by AI-driven cyberattacks",
+      "summary": "Government departments in the UK and Canada, including export permit and welfare systems, suffered cyberattacks and outages. Authorities suspect the attacks relied on AI-powered tools.",
+      "why_it_matters": "Demonstrates the escalating use of AI-driven capabilities in nation-state and public sector cyber intrusions.",
+      "item_ids": [
+        "4fe371560f5c2e48b7829eed8e15ef4a",
+        "3d7f2eb2dfa75ad9c1dcd1fe5404a0fa",
+        "e737fb75db1659be6e2422356c86cfe1",
+        "23c314ad4cb8bd8773ee04f4e8b569f8",
+        "a5260e01d0a984633209899759570509",
+        "266f9f66861e7cb285122025841ad562"
+      ],
+      "primary_url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "first_shown": "2026-12-01T11:02:13.358869Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "c9a77647dbeb8919ad394a3c5bf2827a",
+      "title": "AWS launches automated reasoning tools to secure and control AI agents",
+      "summary": "AWS announced new services including AWS Greenlight and Project C2 at re:Invent. The tools use automated reasoning and mathematical proofs to define and verify what AI agents can and cannot do.",
+      "why_it_matters": "Offers engineering teams new guardrails to enforce behavior boundaries and verify code correctness for autonomous agents.",
+      "item_ids": [
+        "c9a77647dbeb8919ad394a3c5bf2827a",
+        "26a5cbea5261cd1af98780aed7f7ea6d",
+        "aefe287ccb501e0a95bc9504147f6adc"
+      ],
+      "primary_url": "https://open.spotify.com/show/2nj1mpDb9jxHxi9vjZvDdk",
+      "first_shown": "2026-12-02T06:01:49.051966Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "07a76cb302bcce4a1b25cd07a6b66820",
+      "title": "AWS overhauls analytics stack for AI agents, adopting DuckDB",
+      "summary": "AWS announced a major overhaul of its analytics portfolio, adopting DuckDB as a universal analytics SQL engine. The move addresses data architecture needs for AI agents.",
+      "why_it_matters": "Shifts cloud analytics infrastructure patterns to better support high-throughput analytical workloads for agents.",
+      "item_ids": [
+        "07a76cb302bcce4a1b25cd07a6b66820",
+        "504b24b4c96feeafc4ba3cdc6e03ff46",
+        "9fa5920ce64b915976bd0ae18529f191",
+        "b6adf46a7bab672d59cf539bbb75375b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-02T00:02:12.725622Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "67351ee26db581099b5dd8112a0a47b5",
+      "title": "CISA orders agencies to patch Rejetto HTTP File Server flaw",
+      "summary": "CISA added a critical flaw impacting Rejetto HTTP File Server to its Known Exploited Vulnerabilities catalog and ordered federal agencies to patch it. Threat actors are actively exploiting the vulnerability in the wild.",
+      "why_it_matters": "Signals active exploitation of file server vulnerabilities that require immediate patching across server infrastructure.",
+      "item_ids": [
+        "67351ee26db581099b5dd8112a0a47b5",
+        "cad4d955c412cf330e44d248b0027265"
+      ],
+      "primary_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "first_shown": "2026-12-02T11:01:45.134451Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    },
+    {
+      "id": "f60a1e86341b42b7eba89db90a0165a0",
+      "title": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
+      "summary": "Depop migrated approximately 10,000 unit tests from XCTest to Swift Testing with partial assistance of coding agents, modernizing its testing infrastructure and substantially reducing CI runtime. By Sergio De Simone",
+      "why_it_matters": "Demonstrates practical enterprise scale migration from XCTest to Swift Testing with coding agent assistance.",
+      "item_ids": [
+        "f60a1e86341b42b7eba89db90a0165a0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-02T11:01:45.134451Z",
+      "last_shown": "2026-12-02T11:01:45.134451Z"
+    }
+  ],
+  "past_top_stories": [
+    {
       "id": "3e2bbabfa65c4b79152ee4388b5a144d",
       "title": "Nvidia CEO Jensen Huang Faces Congressional Scrutiny and Testimony",
       "summary": "Nvidia CEO Jensen Huang has testified before Congress regarding his relationship with a suspected Chinese intelligence asset and Nvidia's chip export strategies to China. The hearings follow his brief resignation amid an ongoing scandal.",
@@ -31125,52 +31131,6 @@
       "last_shown": "2026-12-02T10:01:46.164916Z"
     },
     {
-      "id": "2efc86aff7b26e2ae081f7196f09d46c",
-      "title": "Anthropic Discloses AI-Assisted Cryptography Research on Post-Quantum Standards",
-      "summary": "Anthropic has published research revealing that its unreleased AI models found a theoretical quantum algorithm that can solve lattice-based math problems behind post-quantum standards like ML-KEM and ML-DSA faster than previous methods. While widespread speculation sparked panic over the security of encryption, researchers and experts clarified that the algorithm is wildly impractical and current standards remain safe.",
-      "why_it_matters": "This matters to software engineers because post-quantum cryptography standards underpin modern system security, and any vulnerability in underlying lattice math could eventually force urgent protocol migrations.",
-      "item_ids": [
-        "2efc86aff7b26e2ae081f7196f09d46c",
-        "e021b6553825e1bb859f65d4fd85381d",
-        "67acc24b495a60616098290aec31e90d",
-        "0309449e69c0002519375f5989354689",
-        "b4efd43d1264070b2daab6418fa5449b",
-        "0e413828dcce1f12877dee09b7420123"
-      ],
-      "primary_url": "https://github.com/anthropics/formal-math/tree/main/lattices",
-      "first_shown": "2026-11-30T16:02:23.388016Z",
-      "last_shown": "2026-12-02T10:01:46.164916Z"
-    },
-    {
-      "id": "8d05515c5ba37a78bf573fca87b89b2a",
-      "title": "AWS Releases Open-Weights Ergo AI Model",
-      "summary": "AWS has launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model designed to compete with proprietary labs and international competitors while protecting enterprise data. Released at re:Invent, the model gives developers a powerful homegrown open-weight option.",
-      "why_it_matters": "Providing a massive open-weights frontier model gives enterprises and engineers greater flexibility for local hosting, fine-tuning, and avoiding vendor lock-in.",
-      "item_ids": [
-        "8d05515c5ba37a78bf573fca87b89b2a",
-        "c030d19eca73f4cb51dd30f49657b04a",
-        "1ca02f1a55f7595bf18ebc1f28e94d21",
-        "f3db047483da0b9d03bd9e50c643454e",
-        "48c3c6c7217c6490a9375de6e3ad49b8"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-01T18:02:16.998458Z",
-      "last_shown": "2026-12-02T10:01:46.164916Z"
-    },
-    {
-      "id": "278aaf48ff7b677af540d07c0722a90e",
-      "title": "Docker Sandboxes Vulnerability Exposes Developer API Keys",
-      "summary": "A security flaw in Docker Sandboxes, a tool designed for running AI coding agents in isolated environments, could allow malicious updates from third-party agent kits to steal developers' API keys. The vulnerability exposes credentials that the tool was intended to keep away from agents.",
-      "why_it_matters": "This is critical for software engineers using isolated environments for AI agents, as a sandbox compromise directly threatens cloud and API credentials.",
-      "item_ids": [
-        "278aaf48ff7b677af540d07c0722a90e",
-        "04c77934206c5626c8d9bc59d166dae6"
-      ],
-      "primary_url": "https://docs.docker.com/ai/sandboxes/release-notes",
-      "first_shown": "2026-12-01T22:02:16.167699Z",
-      "last_shown": "2026-12-02T10:01:46.164916Z"
-    },
-    {
       "id": "c9faace5d854673f558f6bf38a15a6f2",
       "title": "Valve Cancels Steam Next Fest and Itch.io Announces Alternative Indie Festival",
       "summary": "Valve has canceled its upcoming February 2027 Steam Next Fest event, citing difficulties keeping up with a massive surge in games and AI-generated content. In response to the cancellation, indie platform Itch.io announced it will host its own festival for unreleased games in late February.",
@@ -31182,50 +31142,6 @@
       ],
       "primary_url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392",
       "first_shown": "2026-12-01T12:02:13.755328Z",
-      "last_shown": "2026-12-02T10:01:46.164916Z"
-    },
-    {
-      "id": "d938a956305919b26ff80904fb17b0d1",
-      "title": "Google Introduces Setting to Opt Out of AI Training Without Disabling Search History",
-      "summary": "Google is rolling out a new privacy setting that allows users to block generative AI models from training on their activity without requiring them to turn off their search history entirely. This marks a policy reversal regarding user data controls.",
-      "why_it_matters": "Developers and privacy-conscious users gain more granular control over how their personal search data contributes to foundational AI training models.",
-      "item_ids": [
-        "d938a956305919b26ff80904fb17b0d1",
-        "62e82899ac28dc51d5e875716dc91219",
-        "f24ff1a3293b284e09f69e055d3ddf3a"
-      ],
-      "primary_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "first_shown": "2026-12-01T07:02:14.258089Z",
-      "last_shown": "2026-12-02T10:01:46.164916Z"
-    },
-    {
-      "id": "4fe371560f5c2e48b7829eed8e15ef4a",
-      "title": "Government Systems in UK and Canada Breached in AI-Assisted Cyberattacks",
-      "summary": "Government departments in the UK and Canada, including pension and military export permit systems, have suffered cyberattacks and data breaches carried out using AI-powered tools. Authorities have taken certain public services offline while conducting security reviews.",
-      "why_it_matters": "The rise of automated, AI-driven cyberattacks against critical government infrastructure signals an escalating threat landscape for enterprise and public-sector security teams.",
-      "item_ids": [
-        "4fe371560f5c2e48b7829eed8e15ef4a",
-        "3d7f2eb2dfa75ad9c1dcd1fe5404a0fa",
-        "e737fb75db1659be6e2422356c86cfe1",
-        "266f9f66861e7cb285122025841ad562",
-        "23c314ad4cb8bd8773ee04f4e8b569f8",
-        "a5260e01d0a984633209899759570509"
-      ],
-      "primary_url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-      "first_shown": "2026-12-01T11:02:13.358869Z",
-      "last_shown": "2026-12-02T10:01:46.164916Z"
-    },
-    {
-      "id": "4e6bf9417f8e80ae11527b595d58d3b1",
-      "title": "Google Authenticator Update Crashes App and Locks iOS Users Out",
-      "summary": "A recent Google Authenticator app update causes the application to crash immediately upon launch on specific iOS versions, locking users out of their accounts.",
-      "why_it_matters": "This highlights the severe risks of software deployment failures in critical authentication infrastructure used for two-factor security.",
-      "item_ids": [
-        "4e6bf9417f8e80ae11527b595d58d3b1",
-        "f807960ff9b6c9aaf31e01af70fe3309"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-11-30T21:02:11.368495Z",
       "last_shown": "2026-12-02T10:01:46.164916Z"
     },
     {
@@ -31253,9 +31169,7 @@
       "primary_url": null,
       "first_shown": "2026-12-02T03:40:31.728261Z",
       "last_shown": "2026-12-02T10:01:46.164916Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "54c99868f131a84ea0fded5ee77e7d2a",
       "title": "Threads adds community suggestions and voting features",
@@ -31280,20 +31194,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-01T22:02:16.167699Z",
-      "last_shown": "2026-12-02T08:01:49.379399Z"
-    },
-    {
-      "id": "a08d9dc79c0f696e16064784203d53ac",
-      "title": "AWS overhauls analytics stack around DuckDB for AI agents",
-      "summary": "AWS is restructuring its analytics portfolio and adopting DuckDB as a universal analytics SQL engine to support agentic workloads. The Strands team also open-sourced Strands Factory as a reference architecture for autonomous engineering workflows.",
-      "why_it_matters": "Changes data architecture patterns for engineers building agentic systems on cloud infrastructure.",
-      "item_ids": [
-        "a08d9dc79c0f696e16064784203d53ac",
-        "504b24b4c96feeafc4ba3cdc6e03ff46",
-        "9fa5920ce64b915976bd0ae18529f191"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-02T00:02:12.725622Z",
       "last_shown": "2026-12-02T08:01:49.379399Z"
     },
     {
@@ -31336,19 +31236,6 @@
       "last_shown": "2026-12-02T07:01:50.441548Z"
     },
     {
-      "id": "c9a77647dbeb8919ad394a3c5bf2827a",
-      "title": "AWS Launches Greenlight Service to Define and Enforce AI Agent Boundaries",
-      "summary": "AWS has launched AWS Greenlight, a new service that uses automated reasoning and other formal techniques to define and prove what AI agents can and cannot do. The tool ensures agents adhere strictly to pre-defined rules.",
-      "why_it_matters": "Provides security and compliance teams with automated reasoning methods to govern and audit autonomous agent behaviors.",
-      "item_ids": [
-        "c9a77647dbeb8919ad394a3c5bf2827a",
-        "26a5cbea5261cd1af98780aed7f7ea6d"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-02T06:01:49.051966Z",
-      "last_shown": "2026-12-02T06:01:49.051966Z"
-    },
-    {
       "id": "a40ba999d68f3803ee368925e84a021a",
       "title": "SpaceX and Nvidia partner on orbital AI data centers and Starmind constellation",
       "summary": "SpaceX and Nvidia revealed plans to co-design server setups for Elon Musk's future Starmind satellite constellation, aiming to place high-density GPU compute into orbit. The initiative involves custom hardware configurations and considerations for powering orbital data centers.",
@@ -31362,31 +31249,6 @@
       "primary_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
       "first_shown": "2026-12-01T23:02:12.130256Z",
       "last_shown": "2026-12-02T05:02:19.930602Z"
-    },
-    {
-      "id": "0923a6db0d2be91b8cbd8c8fcbcddaf4",
-      "title": "Fake Apps Disguised as Authenticator and Ad Manager Discovered on Apple and Microsoft Stores",
-      "summary": "Fake Windows and iOS applications disguised as two-factor authentication tools and ad managers have been found distributing backdoors and malware on official app stores, with some even running as top advertisements.",
-      "why_it_matters": "Compromised application stores undermine supply chain trust and put user credentials at risk of malware infection.",
-      "item_ids": [
-        "0923a6db0d2be91b8cbd8c8fcbcddaf4",
-        "ddbf490592997602750b8fb48f713270"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-02T02:02:12.308459Z",
-      "last_shown": "2026-12-02T03:02:14.362194Z"
-    },
-    {
-      "id": "e89d966708cd7e30838f760dc8a7934f",
-      "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
-      "summary": "A few Ascend 950s get out, Nvidia hardware can’t (officially) get in",
-      "why_it_matters": "Shows cloud providers renting custom accelerators as hardware constraints shift enterprise infrastructure choices.",
-      "item_ids": [
-        "e89d966708cd7e30838f760dc8a7934f"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-02T03:02:14.362194Z",
-      "last_shown": "2026-12-02T03:02:14.362194Z"
     }
   ]
 }
