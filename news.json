@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-03T18:01:52.985449Z",
+  "generated_at": "2026-12-03T19:01:50.569347Z",
   "items": [
+    {
+      "id": "ff3d6a86e8a926d4115caf00131ec32e",
+      "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+      "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Aurora previews add isolated test branches alongside managed replication into Iceberg tables for analytics",
+      "published_at": "2026-12-03T18:48:00Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "6730179085844027b65493ecfae675ed",
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-03T18:47:42Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://lobste.rs/s/0niwef/interview_with_dov_alperin_from",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "be845cc8910990a6a159e6e7c12e8874",
+      "title": "Devframe: A Framework-Neutral Foundation for Pluggable DevTools",
+      "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed. By Daniel Curtis",
+      "published_at": "2026-12-03T18:44:00Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "080932eef7bcc1ff62b055378195dfe8",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "source_id": "ars-technica",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "published_at": "2026-12-03T18:39:06Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/#comments",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "605d62e0e167dc8caa883662fb03eb7d",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-03T18:29:02Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50750276",
+      "points": 13,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "3a46a259bedc546edebdb47b3e4edf53",
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
@@ -17,7 +107,79 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "57798cb59eca6f3f650eb7c0ca0d57b8",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "summary": "Pillowfort will be available users aged 18 and above at launch",
+      "published_at": "2026-12-03T18:00:00Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "5e466db746931fdb601fe5d18e337ced",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "category": "tech",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "published_at": "2026-12-03T18:00:00Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "7981ec42fd862a250250e48940531193",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-03T17:59:50Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50749819",
+      "points": 21,
+      "comments": 4,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "1178f2d3b39b7186be184af664fba499",
+      "title": "WebGPU - Futhark on your GPU in your browser",
+      "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-03T17:57:20Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "fb92c625d0d56700ed2aed58b6f31ee3",
@@ -29,6 +191,24 @@
       "summary": "Jesse Butler has been to about 10 KubeCons, by his count. He still likes seeing how many hands go up The post “I love boring software.” An Amazon EKS veteran makes the case for Kubernetes appeared first on The New Stack.",
       "published_at": "2026-12-03T17:54:51Z",
       "fetched_at": "2026-12-03T18:01:52.985449Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "60f71aa89fdf23d618f087f04788b4f1",
+      "title": "For my next party trick, I'll prove I, Qwen, read minds",
+      "url": "https://www.theregister.com/science/2026/12/03/for-my-next-party-trick-ill-prove-i-qwen-read-minds/5314373",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Untrained AI model can pick out thoughts from brainwaves nearly half the time",
+      "published_at": "2026-12-03T17:51:35Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
       "discussion_url": null,
       "points": null,
       "comments": null,
@@ -52,8 +232,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "70b6e59aeb8d1f2f4866087fee25e368",
@@ -110,6 +290,24 @@
       "importance": null
     },
     {
+      "id": "7b45d3366b43e3fc5954c3ec00986056",
+      "title": "Rex is now publicly available",
+      "url": "https://www.superlogical.com/rex",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-03T17:37:30Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50749455",
+      "points": 12,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
       "id": "0b7da9a16f7c30667209089c1e09a733",
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
@@ -138,12 +336,12 @@
       "published_at": "2026-12-03T17:32:51Z",
       "fetched_at": "2026-12-03T18:01:52.985449Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50749376",
-      "points": 15,
-      "comments": 1,
+      "points": 211,
+      "comments": 28,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "ec1e4d2fd5899e2e27422e9d0f085349",
@@ -162,6 +360,24 @@
       "blog": false,
       "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "3d329d971e9c5f2267c37af45b37d451",
+      "title": "A Correctness Approach for Modern Systems Software",
+      "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-03T17:31:16Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://lobste.rs/s/mtfwut/correctness_approach_for_modern_systems",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "98c7ec0e3ca28875cf06d20992b5e3fc",
@@ -250,8 +466,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "415b2476ba5337f6d01185061bcc0a62",
@@ -263,13 +479,13 @@
       "summary": null,
       "published_at": "2026-12-03T17:20:53Z",
       "fetched_at": "2026-12-03T18:01:52.985449Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50749139",
-      "points": 14,
-      "comments": 2,
+      "discussion_url": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
+      "points": null,
+      "comments": null,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4411dec786824c2afb17901bb40d8ed2",
@@ -286,8 +502,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "d08c23c5b8b1d25bfbae6be25d18fe5d",
@@ -323,7 +539,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3f7c2c9181726c75df9d44530784aaab",
@@ -426,8 +642,8 @@
       "published_at": "2026-12-03T16:37:44Z",
       "fetched_at": "2026-12-03T17:01:49.140464Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50748433",
-      "points": 112,
-      "comments": 34,
+      "points": 203,
+      "comments": 83,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -467,7 +683,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a5c20b295c18ac35810413c182c0cd3d",
@@ -503,7 +719,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a7921dfae08071eb82f915418477d019",
@@ -516,12 +732,12 @@
       "published_at": "2026-12-03T16:22:57Z",
       "fetched_at": "2026-12-03T17:01:49.140464Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50748168",
-      "points": 108,
-      "comments": 71,
+      "points": 193,
+      "comments": 146,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a936c674f61b3aa293dfaa7c506af7e4",
@@ -556,8 +772,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "6d2992ef7178abe4a7a96e20a70b0c4f",
@@ -578,6 +794,24 @@
       "importance": 2
     },
     {
+      "id": "52b8bdb5f807a4b08239a8a768a06f19",
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "Hey HN...I'm Paul Arterburn and I've been dabbling in software for a few decades now. I built this tool to scratch my own itch: after relying so heavily on BetterTouchTool and spending so much time setting it up, I wanted a way to expand my most used gestures to every app I use (and then easily share my setup as I've found it to be a huge productivity hack over the years).It's intentionally opinionated: twist to change tabs, pinch to close and spread to open tabs, 4-finger swipes for sidebars,…",
+      "published_at": "2026-12-03T16:07:38Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50747906",
+      "points": 4,
+      "comments": 1,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
+      "importance": null
+    },
+    {
       "id": "021719b3b8f49b1c59f6704bf328efbc",
       "title": "What Could Object Pascal Look Like in 2030?",
       "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
@@ -592,8 +826,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "67585b00bc9b7063a03660803829fb11",
@@ -660,8 +894,8 @@
       "published_at": "2026-12-03T15:52:34Z",
       "fetched_at": "2026-12-03T17:01:49.140464Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50747624",
-      "points": 143,
-      "comments": 40,
+      "points": 220,
+      "comments": 71,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -683,7 +917,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1cf8eea45dd13a0c9a7c3e95a4de175e",
@@ -714,12 +948,12 @@
       "published_at": "2026-12-03T15:40:23Z",
       "fetched_at": "2026-12-03T18:01:52.985449Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50747415",
-      "points": 97,
-      "comments": 57,
+      "points": 164,
+      "comments": 96,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3ff34c41ab1f3eba7509908ca89d791f",
@@ -737,7 +971,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "988882bfc6c133136fc59871bc2e448f",
@@ -935,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ef9580de24552d28856d6f97f2fa51aa",
@@ -948,8 +1182,8 @@
       "published_at": "2026-12-03T14:43:06Z",
       "fetched_at": "2026-12-03T15:01:50.413373Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50746447",
-      "points": 355,
-      "comments": 117,
+      "points": 389,
+      "comments": 126,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1007,7 +1241,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "6539713b8f087caf41ec6954d87441ca",
@@ -1056,8 +1290,8 @@
       "published_at": "2026-12-03T14:15:12Z",
       "fetched_at": "2026-12-03T16:01:50.247716Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50746009",
-      "points": 50,
-      "comments": 25,
+      "points": 76,
+      "comments": 29,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1146,8 +1380,8 @@
       "published_at": "2026-12-03T14:02:25Z",
       "fetched_at": "2026-12-03T18:01:52.985449Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50745806",
-      "points": 21,
-      "comments": 0,
+      "points": 44,
+      "comments": 1,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1187,7 +1421,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a4d5a5bff6171fc6c043ddd6049153e4",
@@ -1294,8 +1528,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "df059024cd3ae9d8d14c00cb599e4dd1",
@@ -1350,6 +1584,24 @@
       "blog": false,
       "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "a1fc3f9c94b5421e02a98524c02b4ba7",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "category": "tech",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "published_at": "2026-12-03T14:00:00Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "24e7f511a4e576ea4082dbefbfbe590c",
@@ -1434,8 +1686,8 @@
       "published_at": "2026-12-03T13:20:42Z",
       "fetched_at": "2026-12-03T14:01:51.235651Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50745210",
-      "points": 131,
-      "comments": 59,
+      "points": 141,
+      "comments": 77,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1560,8 +1812,8 @@
       "published_at": "2026-12-03T12:40:15Z",
       "fetched_at": "2026-12-03T14:01:51.235651Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50744748",
-      "points": 1047,
-      "comments": 588,
+      "points": 1095,
+      "comments": 636,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1668,8 +1920,8 @@
       "published_at": "2026-12-03T12:13:29Z",
       "fetched_at": "2026-12-03T13:01:48.959383Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50744609",
-      "points": 540,
-      "comments": 269,
+      "points": 596,
+      "comments": 311,
       "engineering": true,
       "blog": true,
       "review": "kept",
@@ -1727,7 +1979,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e27cc96d4f57ee9bbc34175bae20add4",
@@ -1763,7 +2015,25 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
+    },
+    {
+      "id": "76e8e51788c3b3ada1cf7a72839f53a7",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "tech",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published_at": "2026-12-03T12:00:00Z",
+      "fetched_at": "2026-12-03T19:01:50.569347Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "4a06cbceb5faf73d8e4873c6d0e62709",
@@ -1835,7 +2105,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ca74ea8ec8d2ab712456f845226d6d87",
@@ -1889,7 +2159,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "78a25eb0214f221e56f264e63882eccd",
@@ -1961,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a270b227a6a83b2402bd4d11a2d9385d",
@@ -2015,7 +2285,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "027aadc2591448084d1145b890cb6a76",
@@ -2226,8 +2496,8 @@
       "published_at": "2026-12-03T08:18:38Z",
       "fetched_at": "2026-12-03T10:01:49.782960Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50742477",
-      "points": 466,
-      "comments": 334,
+      "points": 494,
+      "comments": 354,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2244,8 +2514,8 @@
       "published_at": "2026-12-03T08:07:51Z",
       "fetched_at": "2026-12-03T10:01:49.782960Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50742379",
-      "points": 197,
-      "comments": 62,
+      "points": 220,
+      "comments": 67,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -2285,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "d6433738e249cb8025a57b0951dcf6b5",
@@ -2591,7 +2861,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "0ac63e0ae002c43420f679cc895dd461",
@@ -2699,7 +2969,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "3c38ddcb2d398fc2cefda7619815c561",
@@ -2753,7 +3023,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "3e872931be71d14dc06d3dcb5f19b0d0",
@@ -2789,7 +3059,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "d6896746a51c07e12da4179a540ff496",
@@ -2861,7 +3131,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c6d18befffbd233397fe248339cef528",
@@ -2915,7 +3185,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "2e2b7329aeac067a3003927f935fcdd8",
@@ -2969,7 +3239,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ee1f020b4e70da9e08a52c760c0a4385",
@@ -3005,7 +3275,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3350b2273b5dd7e50f023928ca4c2f2e",
@@ -3059,7 +3329,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3647460a5560f66b16e616bf597f77e6",
@@ -3131,7 +3401,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "be2ce92fec6e32f7e6a768dd29a6fe6d",
@@ -3167,7 +3437,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "5873263d5adfebce47b357dac303c01d",
@@ -3328,8 +3598,8 @@
       "comments": 8,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "aa8c6e40558f8dc43dbfd9eb54d092e5",
@@ -3599,7 +3869,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "676fa2e45a4f54ce03eab9b159ffad57",
@@ -3617,7 +3887,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6238cbd6407ed1ee281d37fdd0a44f2c",
@@ -3689,7 +3959,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "abcce51787576b194c5e85d707d15534",
@@ -3797,7 +4067,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c970cfc029f341a3c18d08126df74a51",
@@ -3923,7 +4193,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a8e06e5998d4d7696084d19642fbf40d",
@@ -3941,7 +4211,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "61ca7fa2d40796d8c24196693f51e0b0",
@@ -4031,7 +4301,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "059c693d8b5f1ec2cb0b2c9a21d20dc6",
@@ -4067,7 +4337,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b7095ea2c484735da87fd9e39665cb17",
@@ -4102,8 +4372,8 @@
       "comments": 16,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "b0b5b53be1743683b3981bf90cccdb17",
@@ -4157,7 +4427,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e0f6a8cba4e2ead16cdc5432b86f05d6",
@@ -4265,7 +4535,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "fec0ae7a209f5fa028a5080e86501898",
@@ -4355,7 +4625,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "4ee08a20ad9858078757e3508a48bc1e",
@@ -4391,7 +4661,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "af0f2720622b27ce3403fdd6320a771c",
@@ -4445,7 +4715,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e158e811b1c0b2e01de78549d8f0a92c",
@@ -4463,7 +4733,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "83c45afad14c525c2ee70b69f52324ac",
@@ -4499,7 +4769,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4787b3535f4ab7ba31538b51b033cffc",
@@ -4535,7 +4805,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "57fff036f130b1fdf33f84c00b916d0f",
@@ -4589,7 +4859,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3b52d82744028f403c4ce8918651629d",
@@ -4679,7 +4949,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dd83594bbe0e8dda20cbeb6faeb60678",
@@ -4769,7 +5039,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "24342ac8ba1f13dd1de7b20206977362",
@@ -4949,7 +5219,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "db682fa5a93b33bc07b36c671189b484",
@@ -5147,7 +5417,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "c26bdf633134f34b39172e080dd5b8d2",
@@ -5165,7 +5435,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "76ea290989111d86e4d3beb758391e33",
@@ -5183,7 +5453,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "15f393abc9215c0bc55bab1f6f137152",
@@ -5417,7 +5687,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "92cd3d34264cc1da174d01f5b17a4e50",
@@ -5435,7 +5705,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c03be0ce7fa34247144c14f0a4a15d4f",
@@ -5453,7 +5723,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e11a97b2448c8a96f918568492ff2034",
@@ -5471,7 +5741,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "194489ea2898bedf0ab57c28c388434f",
@@ -5525,7 +5795,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e35b040c662d674796333fa276db8c8e",
@@ -5543,7 +5813,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f8bda9082bba57d768a8caf9d562e1f2",
@@ -5561,7 +5831,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1582b07582af1a0c6197a3537ded2bc0",
@@ -24968,168 +25238,6 @@
       "importance": 4
     },
     {
-      "id": "089906e435f0c21cff31e51ee94da0cb",
-      "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-      "url": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a few years ago, I called it the Goldilocks […]",
-      "published_at": "2026-11-26T19:00:00Z",
-      "fetched_at": "2026-11-26T20:02:08.242868Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 2
-    },
-    {
-      "id": "917a5d896fda7e774059ef0b96f855ed",
-      "title": "Cloudflare now lets websites add search for AI agents with a single toggle. But the cost falls on site owners.",
-      "url": "https://thenewstack.io/cloudflare-agent-search-endpoint/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single toggle. But the cost falls on site owners. appeared first on The New Stack.",
-      "published_at": "2026-11-26T18:46:47Z",
-      "fetched_at": "2026-11-26T19:02:07.373515Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "d98d0cc25ad105cc5daee606eaa61310",
-      "title": "Largest 2D Chart library in the world using BUI: BlenderUI",
-      "url": "https://bui.preetham.top/charts/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-26T18:37:24Z",
-      "fetched_at": "2026-11-26T21:02:10.986379Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50658193",
-      "points": 128,
-      "comments": 34,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "5c50b8e756404269734b0bacbe549c7b",
-      "title": "Show HN: Fuck_data_brokers.py",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-26T18:37:21Z",
-      "fetched_at": "2026-11-26T21:02:10.986379Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50658191",
-      "points": 181,
-      "comments": 31,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "7b7a6bd69c6fdad7a70242a8109f24e9",
-      "title": "IBM gives H-1B, green card holders 3 weeks to relocate from US or leave company",
-      "url": "https://economictimes.indiatimes.com/nri/work/ibm-gives-h-1b-green-card-holders-3-weeks-to-relocate-from-us-or-leave-company-december-31-deadline-set/articleshow/136180168.cms?from=mdr",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-26T18:35:37Z",
-      "fetched_at": "2026-11-26T21:58:01.560607Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50658170",
-      "points": 109,
-      "comments": 78,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "347e66e8164dbc68182a6a73690aaa2b",
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-26T18:25:21Z",
-      "fetched_at": "2026-11-29T11:02:16.363226Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50658063",
-      "points": 119,
-      "comments": 37,
-      "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
-    },
-    {
-      "id": "07ab41cdebc4076cbe50c31d887ef9c4",
-      "title": "Indie web browser Ladybird enters alpha testing",
-      "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-26T18:15:00Z",
-      "fetched_at": "2026-11-26T19:02:07.373515Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50664104",
-      "points": 75,
-      "comments": 32,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "7affa67db7fc934f4c1b6881b711d299",
-      "title": "Ask HN: How do you find meaning of life at 41?",
-      "url": "https://news.ycombinator.com/item?id=50657957",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "Happy Thanksgiving!This question crossed my mind in the morning. It feels like I have seen pretty much everything under the Sun. I have modest house (still renting), small kids, a okayish job. I spent time on daily activities and occassionally on long walks.The progress with AI and impact on Software is frankly exciting and depressing at the same time.What are people my age doing these days? How do you keep yourself excited for the future and not feel anxious?Curious to see from a bit older…",
-      "published_at": "2026-11-26T18:14:53Z",
-      "fetched_at": "2026-11-26T19:02:07.373515Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50657957",
-      "points": 14,
-      "comments": 10,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 1
-    },
-    {
-      "id": "d64f7b1ae9206f824fdaddd4ab77839d",
-      "title": "George Whitesides, 1939-2026",
-      "url": "https://www.science.org/content/blog-post/george-whitesides-1939-2026",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-26T18:13:07Z",
-      "fetched_at": "2026-11-26T20:02:08.242868Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50657936",
-      "points": 77,
-      "comments": 7,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 2
-    },
-    {
       "id": "ea836fdc9100528bfa20f3d9cae855c9",
       "title": "AI wrote the code. Can your test data tell you if it works?",
       "url": "https://thenewstack.io/protecting-enterprise-ai-data/",
@@ -33071,38 +33179,143 @@
   "top_stories": [
     {
       "id": "44a81349a3cb78be42c7e831a8520759",
-      "title": "Tech Giants and US Agencies Urge Urgent Migration to Post-Quantum Cryptography",
-      "summary": "Major tech companies including Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle have announced support for government guidance to migrate to post-quantum cryptography. The U.S. National Security Agency also urged immediate transition to post-quantum cryptography due to potential security risks.",
-      "why_it_matters": "This transition requires significant cryptographic updates across infrastructure and software systems maintained by engineers.",
+      "title": "Tech Giants and US Government Issue Urgent Call for Post-Quantum Cryptography Migration",
+      "summary": "Major tech companies including Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle have announced support for government guidance to migrate to post-quantum cryptography. The U.S. National Security Agency and industry leaders stress the urgent need to accelerate the transition to advanced encryption standards to guard against emerging cryptographic risks.",
+      "why_it_matters": "This mandates a massive, industry-wide migration of secure network protocols, cryptographic libraries, and cloud infrastructure to protect sensitive data from future quantum decryption threats.",
       "item_ids": [
         "44a81349a3cb78be42c7e831a8520759",
-        "f27d49b2455e24e838a3f88db80a1bb8",
-        "606f2920e5ce172ee87f62f80664be67",
-        "57a9a49cc8d0519d30d5db1e124df97f",
-        "bcc76e0703f574b3f8069356567d27c5",
-        "bdfaa9b08be4480d15baf975c39be063",
         "02d82fd4f8c05e48f5844f7b0de9cd4a",
-        "34bf1d8ca659ee06db1df3b41a102931"
+        "ab2b15c5c71f5a4d76c164e262b74fcd",
+        "f27d49b2455e24e838a3f88db80a1bb8",
+        "bcc76e0703f574b3f8069356567d27c5",
+        "606f2920e5ce172ee87f62f80664be67",
+        "57a9a49cc8d0519d30d5db1e124df97f"
       ],
       "primary_url": null,
       "first_shown": "2026-12-03T08:01:53.931393Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
+      "last_shown": "2026-12-03T19:01:50.569347Z"
     },
     {
       "id": "a936c674f61b3aa293dfaa7c506af7e4",
       "title": "Flock Cuts 28 Percent of Workforce Amid Surveillance Backlash",
-      "summary": "Flock is laying off 28 percent of its employees as its automated license plate readers face backlash across the US. The startup is shedding nearly 30 percent of its workforce following a round of voluntary buyouts earlier this year.",
-      "why_it_matters": "It impacts employment and infrastructure deployment patterns for automated security tools.",
+      "summary": "Automated license plate reader company Flock is laying off 28 percent of its employees following a challenging year marked by growing public backlash and cities abandoning its surveillance tools. The startup is shifting its focus toward its drone business while cutting hundreds of jobs.",
+      "why_it_matters": "Highlights the regulatory and public relations pressures facing automated surveillance technology providers and their infrastructure.",
       "item_ids": [
         "a936c674f61b3aa293dfaa7c506af7e4",
         "46e094a2f95dc1085f627d56ee7ef168",
-        "abcce51787576b194c5e85d707d15534",
         "8127526404a4ac5a365fd3229aea5ee8"
       ],
-      "primary_url": "https://www.flocksafety.com/blog/an-important-update-on-our-team",
+      "primary_url": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
       "first_shown": "2026-12-02T21:02:09.326047Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
+      "last_shown": "2026-12-03T19:01:50.569347Z"
     },
+    {
+      "id": "033b46293e84c6ec679f829243deae37",
+      "title": "UK Bans Public Sector and Critical Infrastructure from Paying Ransoms",
+      "summary": "The United Kingdom has announced a ban preventing public sector organizations and critical national infrastructure providers from paying ransom demands following ransomware attacks. The new rules also introduce mandatory attack reporting requirements for medium and large businesses.",
+      "why_it_matters": "Changes compliance mandates and incident response procedures for organizations operating within UK critical infrastructure and public sectors.",
+      "item_ids": [
+        "033b46293e84c6ec679f829243deae37",
+        "c5680b005ca0e00611037d7ec1f6c711"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-03T15:01:50.413373Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "fa53e02149cbe24abcce524e460ffece",
+      "title": "Foxconn Confirms Security Breach as Extortion Crew Demands $15 Million",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after an extortion crew named WhiteArmor claimed to have stolen 55 GB of sensitive data and demanded a $15 million ransom. Foxconn insists it is business as usual despite the ongoing investigation.",
+      "why_it_matters": "Exposes supply chain vulnerabilities and significant data exfiltration risks affecting major hardware manufacturing networks.",
+      "item_ids": [
+        "fa53e02149cbe24abcce524e460ffece",
+        "c970cfc029f341a3c18d08126df74a51"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-03T11:01:47.932268Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "3ef4e0d80cd94df6c4ee8390c7866ee9",
+      "title": "Google Announces Gemini 4 Live and Faster Voice Capabilities",
+      "summary": "Google is rolling out Gemini 4 Live, the latest version of its voice AI model that delivers major speed boosts and responds significantly faster than previous generations. The updated system is designed to allow more natural, real-time conversational interactions.",
+      "why_it_matters": "Provides developers and users with faster, lower-latency voice-to-voice AI integration options inside applications.",
+      "item_ids": [
+        "3ef4e0d80cd94df6c4ee8390c7866ee9",
+        "31717322dafc8c2f1cdafdbea5822fc5"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-02T20:01:54.384046Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "72e65a4e171248ef3b6aa5646d5a6298",
+      "title": "Ford Recalls Over 700,000 Trucks Due to Carbon Monoxide Risks",
+      "summary": "Ford is recalling over 700,000 light trucks after cracks in the catalyst intake cone were found to allow dangerous levels of carbon monoxide into the vehicle cabin, resulting in reported fatalities.",
+      "why_it_matters": null,
+      "item_ids": [
+        "72e65a4e171248ef3b6aa5646d5a6298",
+        "7408ce8f148315a2d41b1c22c05e2ab4"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-03T15:01:50.413373Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "9ceecb21e540d654b54a0c2ca5a9a660",
+      "title": "Autonomous AI Hacking Agent Targets Perplexity Infrastructure",
+      "summary": "Artificial intelligence company Perplexity disclosed that its infrastructure was targeted by an unsuccessful attack conducted by an autonomous LLM-driven hacking agent. The threat actors used open-source testing tools like Cairn to attempt to steal cloud credentials for Amazon Bedrock.",
+      "why_it_matters": "Demonstrates the practical weaponization of autonomous AI agents for credential harvesting and automated vulnerability exploitation against cloud services.",
+      "item_ids": [
+        "9ceecb21e540d654b54a0c2ca5a9a660",
+        "aa8c6e40558f8dc43dbfd9eb54d092e5",
+        "0935d6fcf2e42cb7b7d2aaf7a29a3a92"
+      ],
+      "primary_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "first_shown": "2026-12-03T12:01:49.867422Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "998ea826aa735dd094b9cb54fcde21f9",
+      "title": "Jeff Dean's Startup Discovery Loop Raises $1.2B Seed Round",
+      "summary": "Jeff Dean's new startup Discovery Loop has raised a massive $1.2 billion seed round. The founding team built all of its underlying infrastructure from scratch using automated agents.",
+      "why_it_matters": null,
+      "item_ids": [
+        "998ea826aa735dd094b9cb54fcde21f9",
+        "f1749dd82878976d18ea58ea7d16533f"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-03T03:01:52.005424Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "57798cb59eca6f3f650eb7c0ca0d57b8",
+      "title": "Google Announces Pillowfort Experimental AI Game-Building Tool",
+      "summary": "Google has announced Pillowfort, an experimental web-based collaborative game-building tool designed for users aged 18 and older. Developers such as Monument Valley studio Ustwo have already begun utilizing the platform.",
+      "why_it_matters": "Introduces new generative prototyping workflows for interactive application design.",
+      "item_ids": [
+        "57798cb59eca6f3f650eb7c0ca0d57b8",
+        "3a46a259bedc546edebdb47b3e4edf53"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-03T19:01:50.569347Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    },
+    {
+      "id": "7f0944b44c5ef6940e75cebf31c2868e",
+      "title": "Backbone Debuts PlayStation-Style Controller and Expands into PC Gaming",
+      "summary": "Backbone has introduced a PlayStation-style mobile controller designed with Sony featuring symmetrical thumbsticks. The company is also expanding into PC gaming with streaming features.",
+      "why_it_matters": null,
+      "item_ids": [
+        "7f0944b44c5ef6940e75cebf31c2868e",
+        "a474e52e79cd103bd370d786ea75bcb3"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-03T18:01:52.985449Z",
+      "last_shown": "2026-12-03T19:01:50.569347Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "0b7da9a16f7c30667209089c1e09a733",
       "title": "Nvidia CEO Jensen Huang Testifies Before Congress Regarding China Sales",
@@ -33117,58 +33330,6 @@
       ],
       "primary_url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
       "first_shown": "2026-12-03T16:01:50.247716Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
-    },
-    {
-      "id": "fa53e02149cbe24abcce524e460ffece",
-      "title": "Foxconn Confirms Security Breach After Extortion Crew Demands $15 Million",
-      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of sensitive data and demanded a $15 million ransom. Foxconn insists it is business as usual.",
-      "why_it_matters": "Supply chain security incidents at major hardware partners can introduce downstream vulnerabilities and data exposures.",
-      "item_ids": [
-        "fa53e02149cbe24abcce524e460ffece",
-        "c970cfc029f341a3c18d08126df74a51"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-03T11:01:47.932268Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
-    },
-    {
-      "id": "998ea826aa735dd094b9cb54fcde21f9",
-      "title": "Jeff Dean’s Startup Discovery Loop Raises $1.2 Billion Seed Round",
-      "summary": "Jeff Dean's new startup, Discovery Loop, has raised a $1.2 billion seed round. The team built all of its own infrastructure from scratch using agents.",
-      "why_it_matters": "Massive funding rounds for agentic infrastructure signal major shifts in AI tooling investments.",
-      "item_ids": [
-        "998ea826aa735dd094b9cb54fcde21f9",
-        "f1749dd82878976d18ea58ea7d16533f"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-03T03:01:52.005424Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
-    },
-    {
-      "id": "31717322dafc8c2f1cdafdbea5822fc5",
-      "title": "Google Announces Gemini 4 Live with Major Speed Boosts",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that can respond three times faster than the previous generation. The update includes major speed boosts and improved real-time capabilities.",
-      "why_it_matters": "Faster voice models lower latency for real-time multimodal application development.",
-      "item_ids": [
-        "31717322dafc8c2f1cdafdbea5822fc5",
-        "3ef4e0d80cd94df6c4ee8390c7866ee9"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-02T20:01:54.384046Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
-    },
-    {
-      "id": "9ceecb21e540d654b54a0c2ca5a9a660",
-      "title": "Autonomous AI Hacking Agent Targets Perplexity",
-      "summary": "Artificial intelligence company Perplexity disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous LLM-driven agent attempting to steal cloud credentials.",
-      "why_it_matters": "Highlights emerging security risks from autonomous agentic threat vectors targeting cloud environments.",
-      "item_ids": [
-        "9ceecb21e540d654b54a0c2ca5a9a660",
-        "aa8c6e40558f8dc43dbfd9eb54d092e5"
-      ],
-      "primary_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-      "first_shown": "2026-12-03T12:01:49.867422Z",
       "last_shown": "2026-12-03T18:01:52.985449Z"
     },
     {
@@ -33196,47 +33357,6 @@
       "primary_url": null,
       "first_shown": "2026-12-03T16:01:50.247716Z",
       "last_shown": "2026-12-03T18:01:52.985449Z"
-    },
-    {
-      "id": "7f0944b44c5ef6940e75cebf31c2868e",
-      "title": "Backbone Debuts PlayStation-Style Controller and Expands into PC Gaming",
-      "summary": "Backbone has introduced a PlayStation-style mobile controller designed with Sony featuring symmetrical thumbsticks. The company is also expanding into PC gaming with streaming features.",
-      "why_it_matters": null,
-      "item_ids": [
-        "7f0944b44c5ef6940e75cebf31c2868e",
-        "a474e52e79cd103bd370d786ea75bcb3"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-03T18:01:52.985449Z",
-      "last_shown": "2026-12-03T18:01:52.985449Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "72e65a4e171248ef3b6aa5646d5a6298",
-      "title": "Ford recalls over 704,000 light trucks due to carbon monoxide risks",
-      "summary": "Ford is recalling 704,000 light trucks following two deaths caused by carbon monoxide entering the cabin. Cracks in the catalyst's intake cone allow the gas to leak into vehicles.",
-      "why_it_matters": null,
-      "item_ids": [
-        "72e65a4e171248ef3b6aa5646d5a6298",
-        "7408ce8f148315a2d41b1c22c05e2ab4"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-03T15:01:50.413373Z",
-      "last_shown": "2026-12-03T17:01:49.140464Z"
-    },
-    {
-      "id": "033b46293e84c6ec679f829243deae37",
-      "title": "UK bans public sector and critical infrastructure from paying ransoms",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. The policy also introduces mandatory attack reporting for medium and large businesses.",
-      "why_it_matters": "This regulatory change alters incident response playbooks and legal obligations for organizations operating critical infrastructure in the UK.",
-      "item_ids": [
-        "033b46293e84c6ec679f829243deae37",
-        "c5680b005ca0e00611037d7ec1f6c711"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-03T15:01:50.413373Z",
-      "last_shown": "2026-12-03T17:01:49.140464Z"
     },
     {
       "id": "df0905f35bb77c83c19409a357497085",
@@ -33331,20 +33451,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-02T19:01:53.682174Z",
-      "last_shown": "2026-12-03T14:01:51.235651Z"
-    },
-    {
-      "id": "21c4d4e74540385dd384c775a2522b89",
-      "title": "AWS Makes Anthropic's Claude Available On-Premises via AI Factories",
-      "summary": "AWS and Anthropic announced that enterprises and governments can now run Anthropic's Claude models on-premises within AWS's fully managed AI Factories infrastructure. This allows organizations to use Claude without surrendering data directly to external cloud providers.",
-      "why_it_matters": "Enables enterprise deployment of frontier LLMs within secure on-premises environments, addressing strict data privacy and regulatory compliance needs.",
-      "item_ids": [
-        "21c4d4e74540385dd384c775a2522b89",
-        "1582b07582af1a0c6197a3537ded2bc0",
-        "8abf76e859c5ddabf70f0c3a42b1e879"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-02T14:01:54.094254Z",
       "last_shown": "2026-12-03T14:01:51.235651Z"
     }
   ]
