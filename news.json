@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-05T19:01:14.349566Z",
+  "generated_at": "2026-12-05T20:01:15.049211Z",
   "items": [
+    {
+      "id": "7e1fd2e3313c946732337fd44a152262",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "published_at": "2026-12-05T19:29:11Z",
+      "fetched_at": "2026-12-05T20:01:15.049211Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
+    {
+      "id": "ec4f6682730587918f9f6cd3e0b625ed",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-05T19:12:56Z",
+      "fetched_at": "2026-12-05T20:01:15.049211Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50776787",
+      "points": 38,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "5dfbd8d6a46581498f78fc3a06924cfb",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -20,6 +56,24 @@
       "importance": 3
     },
     {
+      "id": "db7fdaa5431b7e302affe6f42c2716f1",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming:- h2o groupby: 2.2x faster on 1 core, 1.6x on 8- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)- h2o joins: 27% faster on 1 core, 13% slower on 8Of…",
+      "published_at": "2026-12-05T18:37:56Z",
+      "fetched_at": "2026-12-05T20:01:15.049211Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50776426",
+      "points": 6,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
       "id": "ca299100aea9e6b347ec5bb987d898d7",
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
@@ -29,6 +83,24 @@
       "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math…",
       "published_at": "2026-12-05T18:13:53Z",
       "fetched_at": "2026-12-05T19:01:14.349566Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "4344bed04501abea68e5fc6e87060706",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "published_at": "2026-12-05T18:12:30Z",
+      "fetched_at": "2026-12-05T20:01:15.049211Z",
       "discussion_url": null,
       "points": null,
       "comments": null,
@@ -52,8 +124,26 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "28fe2e71337df4f825546da0ead07a12",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-05T17:37:21Z",
+      "fetched_at": "2026-12-05T20:01:15.049211Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50775795",
+      "points": 21,
+      "comments": 3,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "d9d75d9ee53b326c497d07fc7f90e8d9",
@@ -107,7 +197,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "5a7dfd93e3800ab9932daef3211c2aef",
@@ -116,12 +206,12 @@
       "source_id": "hacker-news",
       "source_name": "Hacker News",
       "category": "tech",
-      "summary": null,
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry...",
       "published_at": "2026-12-05T17:22:31Z",
       "fetched_at": "2026-12-05T18:01:14.932226Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50775641",
-      "points": 58,
-      "comments": 10,
+      "points": 424,
+      "comments": 370,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -142,8 +232,26 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
+    },
+    {
+      "id": "b5e445abbb129978dad74c10e4b09595",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-05T17:09:04Z",
+      "fetched_at": "2026-12-05T20:01:15.049211Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50775540",
+      "points": 98,
+      "comments": 18,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "fee601eee20ba01dfd13788d4ebe3696",
@@ -300,12 +408,12 @@
       "published_at": "2026-12-05T15:38:36Z",
       "fetched_at": "2026-12-05T17:01:18.961639Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50774578",
-      "points": 79,
-      "comments": 26,
+      "points": 179,
+      "comments": 63,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "58e9f7fd62f7403f348d00d5aae286bb",
@@ -395,7 +503,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cd84e1865d1e91066a146111fb40ba40",
@@ -444,12 +552,12 @@
       "published_at": "2026-12-05T14:34:08Z",
       "fetched_at": "2026-12-05T17:01:18.961639Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773964",
-      "points": 89,
-      "comments": 24,
+      "points": 123,
+      "comments": 33,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "37ea8983164489dbffc19268884c74d2",
@@ -462,12 +570,12 @@
       "published_at": "2026-12-05T14:23:49Z",
       "fetched_at": "2026-12-05T18:01:14.932226Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773867",
-      "points": 33,
-      "comments": 5,
+      "points": 69,
+      "comments": 22,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3120426151d92506d5c2b772cf16e31f",
@@ -480,12 +588,12 @@
       "published_at": "2026-12-05T14:18:04Z",
       "fetched_at": "2026-12-05T17:01:18.961639Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773827",
-      "points": 41,
-      "comments": 2,
+      "points": 73,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "30fd234ef11ed5b4a20148bf9334b488",
@@ -534,8 +642,8 @@
       "published_at": "2026-12-05T14:00:02Z",
       "fetched_at": "2026-12-05T16:01:16.320368Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773634",
-      "points": 38,
-      "comments": 14,
+      "points": 53,
+      "comments": 27,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -588,8 +696,8 @@
       "published_at": "2026-12-05T13:49:49Z",
       "fetched_at": "2026-12-05T15:01:18.624992Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773516",
-      "points": 132,
-      "comments": 45,
+      "points": 171,
+      "comments": 62,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -606,12 +714,12 @@
       "published_at": "2026-12-05T13:46:02Z",
       "fetched_at": "2026-12-05T18:01:14.932226Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773480",
-      "points": 10,
-      "comments": 0,
+      "points": 31,
+      "comments": 4,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "daec28a85fdfa01cc2266af42eae7e0e",
@@ -624,12 +732,12 @@
       "published_at": "2026-12-05T13:36:57Z",
       "fetched_at": "2026-12-05T17:01:18.961639Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773386",
-      "points": 22,
-      "comments": 7,
+      "points": 49,
+      "comments": 15,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "5edac9b3e02d9de4ba484c0e9a0377d3",
@@ -642,8 +750,8 @@
       "published_at": "2026-12-05T13:19:55Z",
       "fetched_at": "2026-12-05T14:01:19.779820Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773224",
-      "points": 127,
-      "comments": 119,
+      "points": 167,
+      "comments": 165,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -678,8 +786,8 @@
       "published_at": "2026-12-05T13:06:08Z",
       "fetched_at": "2026-12-05T15:01:18.624992Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50773105",
-      "points": 64,
-      "comments": 34,
+      "points": 88,
+      "comments": 46,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -737,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "093ea95fa5929bfa40eaf94a1d181dcf",
@@ -750,8 +858,8 @@
       "published_at": "2026-12-05T12:51:07Z",
       "fetched_at": "2026-12-05T15:01:18.624992Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50772977",
-      "points": 312,
-      "comments": 141,
+      "points": 428,
+      "comments": 214,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -768,8 +876,8 @@
       "published_at": "2026-12-05T12:50:49Z",
       "fetched_at": "2026-12-05T14:01:19.779820Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50772972",
-      "points": 47,
-      "comments": 15,
+      "points": 68,
+      "comments": 21,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -786,8 +894,8 @@
       "published_at": "2026-12-05T12:37:21Z",
       "fetched_at": "2026-12-05T15:01:18.624992Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50772881",
-      "points": 79,
-      "comments": 19,
+      "points": 99,
+      "comments": 32,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1020,12 +1128,12 @@
       "published_at": "2026-12-05T10:41:53Z",
       "fetched_at": "2026-12-05T12:01:47.523278Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50772169",
-      "points": 814,
-      "comments": 373,
+      "points": 900,
+      "comments": 406,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3b80ac3fe90dab0020fc6748be9cdd55",
@@ -1061,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e05cf0fd55fc7f27ffcbaf34d1caa185",
@@ -1128,8 +1236,8 @@
       "published_at": "2026-12-05T08:00:58Z",
       "fetched_at": "2026-12-05T11:01:46.053856Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50771319",
-      "points": 486,
-      "comments": 300,
+      "points": 551,
+      "comments": 334,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1187,7 +1295,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "635892d3a62c8081289de037a60870f3",
@@ -1295,7 +1403,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3fd871bd44d4dbc426fd43a05c1d2bd7",
@@ -1547,7 +1655,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d9a56c1c3343a880429938fe7dde57a2",
@@ -1655,7 +1763,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f77a4e5b6dcb72d5bad75826609c24bc",
@@ -1799,7 +1907,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3d84c969b194d8eab673268b6b26cab6",
@@ -1943,7 +2051,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "52abcc55ce7b6bf45fad0fbd09da2ca4",
@@ -1979,7 +2087,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "98363cb9db9224358e465401756a3752",
@@ -2051,7 +2159,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "669c98c6f753c3246bf03142e09787c4",
@@ -2123,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "40baaa4b48b7c1f53b15023d72174f0e",
@@ -2141,7 +2249,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "9ed63600cd275a2029d3fc1c0334791d",
@@ -2357,7 +2465,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0dd35ab86efc694eee04c9756af40747",
@@ -2375,7 +2483,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4707445836f52bb06ff698c356656ad0",
@@ -2465,7 +2573,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5cac6c87d8066717e47949298e5a557b",
@@ -2537,7 +2645,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "cbafd8a0f5b928ca9247f290031920f5",
@@ -2591,7 +2699,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4366ddfcb4d4db4442fe2b479963d939",
@@ -2609,7 +2717,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "fff4077bf8fca57ca4d048c05032e847",
@@ -2627,7 +2735,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "75e81f44a3caf178ae6f11a176fa3020",
@@ -2789,7 +2897,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dfd2e0d11c9eeb1582d4c48060a5fe9f",
@@ -2861,7 +2969,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "734d7c3f06d3853d6df3eca2f1876faf",
@@ -2951,7 +3059,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "8bdecc5f0a8172f788480c19b2cfac04",
@@ -3005,7 +3113,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "36c9e1ec4903dcc8789eb556d43e582c",
@@ -3077,7 +3185,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1efd81c106daef9125d6e949503434ae",
@@ -3129,7 +3237,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -3167,7 +3275,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e6b3a8089ea0b4fd517d637684bef9df",
@@ -3329,7 +3437,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "2ca6623115e9b909966fa2be8799a688",
@@ -3383,7 +3491,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c459382a1bb274d7fc36e6886efcf0d7",
@@ -3527,7 +3635,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4d73964ab51fb55d71f5e418b795363a",
@@ -3635,7 +3743,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b20069185c48b9a240915b607ae5f735",
@@ -3707,7 +3815,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c24e055c39eec2e716a045877d46ea07",
@@ -3833,7 +3941,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d1c02765ec73cf791bcd92a48069cdb9",
@@ -3887,7 +3995,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "8060e3e8240fe1d79ae4c8de871259e2",
@@ -4031,7 +4139,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "06d2cf2282964eec88104a26a5ce78e3",
@@ -4067,7 +4175,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "856398139de18e86bb866f8adf5ac9f7",
@@ -4085,7 +4193,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4ca4c91f737eb298bff0bdecb087b054",
@@ -4103,7 +4211,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "024d3fa2542ca6aa19fae8725bf7b47a",
@@ -4139,7 +4247,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7400fa8187f55e30a44b8fa4d3bd8257",
@@ -4265,7 +4373,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "03e5d35b052f5b3922625953e89fcae1",
@@ -25634,24 +25742,6 @@
       "importance": 3
     },
     {
-      "id": "efcee0e18fb0dd65ae6d5ad374b53eef",
-      "title": "The Best Black Friday Action Camera Deals (2026)",
-      "url": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals.",
-      "published_at": "2026-11-28T20:00:00Z",
-      "fetched_at": "2026-11-28T20:36:42.632891Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
       "id": "600aae89d0928ef9f2bff34c1d1139e3",
       "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
       "url": "https://yawn.net/blog/mte-for-mastodon/",
@@ -25666,60 +25756,6 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "1e8603d71a32a785b280017d68accb85",
-      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
-      "url": "https://elliotbonneville.com/a-715-painting/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-28T19:55:00Z",
-      "fetched_at": "2026-11-28T20:36:42.632891Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50681407",
-      "points": 14,
-      "comments": 4,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "d0d897e39c8b66b1b485e636c2ce5c63",
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
-      "published_at": "2026-11-28T19:15:00Z",
-      "fetched_at": "2026-11-28T20:01:38.727744Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "104e7af3725a0fe783b1c9ab34a37098",
-      "title": "ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers",
-      "url": "https://orcaresist.org/index.html",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": "A platform set up by former members of No Tech for Apartheid EU, where workers in tech can disclose relevant information about their companies' complicity in militarization, genocide, violation of human rights, and privacy violation of citizens. Comments",
-      "published_at": "2026-11-28T19:03:30Z",
-      "fetched_at": "2026-11-28T20:01:38.727744Z",
-      "discussion_url": "https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -34169,36 +34205,90 @@
   "top_stories": [
     {
       "id": "870ba9272c2fa82338d89f21508a1eb9",
-      "title": "OpenAI and Anthropic Issue Joint Statement on Cryptography Weaknesses",
-      "summary": "Researchers at OpenAI and Anthropic separately found weaknesses in some cryptography protecting the internet while testing unreleased models. The disclosures triggered widespread speculation and concern over the state of digital encryption.",
-      "why_it_matters": "Reports of cryptographic vulnerabilities discovered by AI models are critical for security engineers assessing the long-term safety of internet protocols and cryptographic primitives.",
+      "title": "OpenAI and Anthropic confirm weaknesses found in internet cryptography",
+      "summary": "Researchers at OpenAI and Anthropic independently discovered weaknesses in the cryptography currently used to secure the internet while testing unreleased models. Both companies released a joint statement addressing these recent findings.",
+      "why_it_matters": "Crucial for software engineers maintaining secure infrastructure, as it points to potential vulnerabilities in widely used web encryption.",
       "item_ids": [
         "870ba9272c2fa82338d89f21508a1eb9",
+        "7e1fd2e3313c946732337fd44a152262",
         "ca299100aea9e6b347ec5bb987d898d7",
-        "5a7dfd93e3800ab9932daef3211c2aef",
-        "a6dca2e1b0938950c74adea463610778",
-        "b8737d0cec0ae2fa751fde1dd5e471b3",
-        "707028a6ea18cbf88c2ba3470308d159"
+        "4344bed04501abea68e5fc6e87060706",
+        "5a7dfd93e3800ab9932daef3211c2aef"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
+      "last_shown": "2026-12-05T20:01:15.049211Z"
+    },
+    {
+      "id": "ee1771a275f2307f33c58f1a855c9ace",
+      "title": "Google Chrome and other platforms move to drop P-256 certificates",
+      "summary": "Google announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys starting in March 2027. This change accelerates the web's transition to post-quantum cryptography following recent security concerns.",
+      "why_it_matters": "Developers and system administrators must audit their TLS certificates and prepare to migrate away from P-256 keys before browser enforcement begins.",
+      "item_ids": [
+        "ee1771a275f2307f33c58f1a855c9ace",
+        "a05f21e867d14d9a438fc9598e3a9705",
+        "d316b53bdc3a96f46075b0340ffb4962"
+      ],
+      "primary_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and",
+      "first_shown": "2026-12-04T19:01:51.451886Z",
+      "last_shown": "2026-12-05T20:01:15.049211Z"
+    },
+    {
+      "id": "524ca109e8626e38475ede4b4e4d602a",
+      "title": "OpenEMR vulnerabilities under active exploitation by attackers",
+      "summary": "Multiple vulnerabilities in the open-source OpenEMR electronic health records platform have come under active exploitation in the wild. Attackers have battered the system just days after the bugs were disclosed.",
+      "why_it_matters": "Security teams running OpenEMR need to patch their systems immediately to prevent active credential theft and unauthorized access.",
+      "item_ids": [
+        "524ca109e8626e38475ede4b4e4d602a",
+        "e1679672df836bee3cd29d2caae7a222",
+        "8a812f5c69be84e6bc4397823fc99cf9",
+        "a73a510a9da6f9b7d6f8e2a8d313da36"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-04T22:01:52.984472Z",
+      "last_shown": "2026-12-05T20:01:15.049211Z"
+    },
+    {
+      "id": "cb3b2e11cf9ed6d76046ac719c977ef9",
+      "title": "California law requires businesses to provide human support options",
+      "summary": "A new California law will require large companies to provide customers with access to a real human person within 15 minutes or schedule a call starting in 2027. The regulation aims to combat frustrating automated chat systems.",
+      "why_it_matters": "Engineering teams building customer support bots and automated service workflows will need to integrate escalation paths to human agents.",
+      "item_ids": [
+        "cb3b2e11cf9ed6d76046ac719c977ef9",
+        "7e03fa03d128c2c1c300484d70757426"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-05T11:01:46.053856Z",
+      "last_shown": "2026-12-05T20:01:15.049211Z"
+    },
+    {
+      "id": "f5acf75712ecde12a88ec7fc2a569ef2",
+      "title": "TSMC breaks ground and expands Arizona chipmaking facilities",
+      "summary": "Taiwan Semiconductor Manufacturing Company broke ground on its fifth chipmaking facility in Arizona and is pouring an additional $100 billion into the expansion. Major tech leaders and government officials attended the event.",
+      "why_it_matters": "Expands domestic semiconductor manufacturing capacity, influencing supply chains for hardware and specialized computing chips.",
+      "item_ids": [
+        "f5acf75712ecde12a88ec7fc2a569ef2",
+        "8154ab0dc11ac224140779a20731cd81"
+      ],
+      "primary_url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "first_shown": "2026-12-04T23:01:49.224230Z",
+      "last_shown": "2026-12-05T20:01:15.049211Z"
     },
     {
       "id": "572b458259a7bd4021b4bda0d66bcfba",
-      "title": "Nvidia Delays Quarterly Report as CEO Jensen Huang Testifies in Washington",
-      "summary": "Nvidia delayed its quarterly financial report and faulted its own internal controls and management tone in an SEC filing. Meanwhile, CEO Jensen Huang faced intense questioning during multi-day congressional testimony before the Senate.",
-      "why_it_matters": "Corporate governance issues and regulatory scrutiny at a major hardware vendor directly impact enterprise infrastructure planning and the supply chain for AI compute.",
+      "title": "Nvidia CEO Jensen Huang testifies in congressional hearings",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning during multi-day closed-door and open congressional hearings regarding chip shipments and company practices. Nvidia also noted internal control weaknesses in an SEC filing amid the ongoing scrutiny.",
+      "why_it_matters": "Regulatory and legal pressures on key AI hardware suppliers can impact market availability and compliance requirements for enterprise infrastructure.",
       "item_ids": [
         "572b458259a7bd4021b4bda0d66bcfba",
         "58927e6c46e1cdc4357ccf1f345411a9",
-        "ea90f8c04ce61aad7fdc96945c5012fa",
+        "b7402ff1845d8c219db27f8bd19c0129",
         "4707445836f52bb06ff698c356656ad0",
-        "03e5d35b052f5b3922625953e89fcae1"
+        "14230c7797bdbcf94091d75f2e772bd5"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T02:01:48.838709Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
+      "last_shown": "2026-12-05T20:01:15.049211Z"
     },
     {
       "id": "25afddad7a3256c5ef4c2a4bf473ec94",
@@ -34211,76 +34301,46 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
-    },
-    {
-      "id": "524ca109e8626e38475ede4b4e4d602a",
-      "title": "OpenEMR and Veeam Vulnerabilities Under Active Exploitation",
-      "summary": "Multiple vulnerabilities affecting OpenEMR electronic health record platforms and Veeam backup solutions have come under active exploitation by threat actors in the wild. Authorities and security firms urge immediate patching.",
-      "why_it_matters": "Active exploitation of enterprise backup and healthcare software requires immediate patching to prevent data breaches and credential theft.",
-      "item_ids": [
-        "524ca109e8626e38475ede4b4e4d602a",
-        "e1679672df836bee3cd29d2caae7a222",
-        "8a812f5c69be84e6bc4397823fc99cf9",
-        "a73a510a9da6f9b7d6f8e2a8d313da36"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-04T22:01:52.984472Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
-    },
-    {
-      "id": "cb3b2e11cf9ed6d76046ac719c977ef9",
-      "title": "California Law to Require Businesses to Provide Human Customer Support",
-      "summary": "A new California law taking effect in 2027 will require large companies to provide customers with access to a real human agent within 15 minutes or schedule a call, pushing back against chatbot-heavy customer service.",
-      "why_it_matters": "Software teams building automated customer support bots will need to adjust workflows and architectures to comply with upcoming regulatory mandates.",
-      "item_ids": [
-        "cb3b2e11cf9ed6d76046ac719c977ef9",
-        "7e03fa03d128c2c1c300484d70757426"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T11:01:46.053856Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
-    },
-    {
-      "id": "ee1771a275f2307f33c58f1a855c9ace",
-      "title": "Google Chrome to Stop Trusting P-256 CA Certificates in March 2027",
-      "summary": "Google announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys starting March 2027, accelerating the transition to post-quantum cryptography.",
-      "why_it_matters": "Web and infrastructure engineers must audit and upgrade their TLS certificates and keys before browsers drop trust in standard P-256 certificates.",
-      "item_ids": [
-        "ee1771a275f2307f33c58f1a855c9ace",
-        "54baa7e0e16f3cf70867e3f24b39a523",
-        "a05f21e867d14d9a438fc9598e3a9705",
-        "e23b56721f2d659b6acbcef57360cb8e",
-        "d316b53bdc3a96f46075b0340ffb4962"
-      ],
-      "primary_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
-      "first_shown": "2026-12-04T19:01:51.451886Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
+      "last_shown": "2026-12-05T20:01:15.049211Z"
     },
     {
       "id": "d9d75d9ee53b326c497d07fc7f90e8d9",
       "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
       "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
-      "why_it_matters": "Benchmarking new coding-specific AI models against existing solutions helps developers evaluate efficiency and cost trade-offs.",
+      "why_it_matters": "Compares performance metrics of AWS Ergo against GPT-6.2 Astra for coding workloads.",
       "item_ids": [
         "d9d75d9ee53b326c497d07fc7f90e8d9"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
+      "last_shown": "2026-12-05T20:01:15.049211Z"
     },
     {
       "id": "cd84e1865d1e91066a146111fb40ba40",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "why_it_matters": "Security incident postmortems involving router manufacturer breach responses highlight supply chain risks in firmware updates.",
+      "why_it_matters": "GL.iNet's admission of using reverse shells during a security incident highlights critical supply-chain and router security concerns.",
       "item_ids": [
         "cd84e1865d1e91066a146111fb40ba40"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T16:01:16.320368Z",
-      "last_shown": "2026-12-05T19:01:14.349566Z"
+      "last_shown": "2026-12-05T20:01:15.049211Z"
     },
+    {
+      "id": "e57b42f6f714a53d7f6abf43687c8d42",
+      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
+      "why_it_matters": "Cloudflare's adoption of QuePaxa introduces a novel leaderless consensus algorithm to maintain progress without stable leaders.",
+      "item_ids": [
+        "e57b42f6f714a53d7f6abf43687c8d42"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-05T06:01:46.685280Z",
+      "last_shown": "2026-12-05T20:01:15.049211Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "4a597a9aac73c9040806508661623903",
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -34304,21 +34364,6 @@
       "primary_url": null,
       "first_shown": "2026-12-05T19:01:14.349566Z",
       "last_shown": "2026-12-05T19:01:14.349566Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "f5acf75712ecde12a88ec7fc2a569ef2",
-      "title": "TSMC Breaks Ground on Fifth Arizona Chip Factory with $100B Expansion",
-      "summary": "Taiwan Semiconductor Manufacturing Company broke ground on its fifth chipmaking facility in Arizona and announced an additional $100 billion investment into the site. The massive funding expansion addresses surging industry-wide demand for advanced semiconductors.",
-      "why_it_matters": "Domestic foundry expansions directly affect hardware availability, pricing, and infrastructure planning for cloud and enterprise deployments.",
-      "item_ids": [
-        "f5acf75712ecde12a88ec7fc2a569ef2",
-        "8154ab0dc11ac224140779a20731cd81"
-      ],
-      "primary_url": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
-      "first_shown": "2026-12-04T23:01:49.224230Z",
-      "last_shown": "2026-12-05T18:01:14.932226Z"
     },
     {
       "id": "accf0d49e1fc6e242ce0c079b0febf57",
@@ -34355,18 +34400,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T04:01:57.149380Z",
-      "last_shown": "2026-12-05T17:01:18.961639Z"
-    },
-    {
-      "id": "e57b42f6f714a53d7f6abf43687c8d42",
-      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-      "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
-      "why_it_matters": "Cloudflare's adoption of a leaderless consensus algorithm offers a notable architectural alternative for distributed systems.",
-      "item_ids": [
-        "e57b42f6f714a53d7f6abf43687c8d42"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T06:01:46.685280Z",
       "last_shown": "2026-12-05T17:01:18.961639Z"
     },
     {
