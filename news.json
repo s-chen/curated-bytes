@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-06T00:01:25.452329Z",
+  "generated_at": "2026-12-06T01:01:17.541239Z",
   "items": [
+    {
+      "id": "275b6212704049c1cbfc03b8627c2476",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with…",
+      "published_at": "2026-12-05T23:57:34Z",
+      "fetched_at": "2026-12-06T01:01:17.541239Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "bd81edce92f2a4a4e3f41fc3034255cb",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin…",
+      "published_at": "2026-12-05T23:12:52Z",
+      "fetched_at": "2026-12-06T01:01:17.541239Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "bb6b2ee2f4125b102fcd443ed4278c53",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -35,7 +71,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1666529906d90808a6bab79671061f41",
@@ -89,7 +125,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "f6fa4017de5ec1398777cc4972d1d2a8",
@@ -107,7 +143,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "462a77a340eb2e2d9849ffe8743651a5",
@@ -125,7 +161,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c6e80b48629602de7678d3e33d7eee2d",
@@ -215,7 +251,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b2e284d47b93520e5f10fb3566802c14",
@@ -323,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "061c85156b546b16dbbd552e3513eec3",
@@ -449,7 +485,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7e1fd2e3313c946732337fd44a152262",
@@ -539,7 +575,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "4344bed04501abea68e5fc6e87060706",
@@ -701,7 +737,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "fee601eee20ba01dfd13788d4ebe3696",
@@ -881,7 +917,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "47f784d0999ebb65a9b334e255b19392",
@@ -899,7 +935,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "466b58230b8fb67f3c00ddb9510e866c",
@@ -971,7 +1007,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "344eb401412d9b45f8ad35a74262d4f1",
@@ -1043,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "30fd234ef11ed5b4a20148bf9334b488",
@@ -1727,7 +1763,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ee1771a275f2307f33c58f1a855c9ace",
@@ -1763,7 +1799,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "8c91355afd52c4f501a71604dab1fff3",
@@ -1907,7 +1943,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c20190c5136a3238d42371be7d5a3ea0",
@@ -1943,7 +1979,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "fdfc45a6050f9c53c71d004e41c07837",
@@ -2159,7 +2195,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "872a591559d430c39a1610f858174ec6",
@@ -2267,7 +2303,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "0b555ef6ffa4f30edf5087e7bb6554e5",
@@ -2411,7 +2447,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "3ec1a4051cc5ec5d766b6fd153a719ec",
@@ -2501,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "52abcc55ce7b6bf45fad0fbd09da2ca4",
@@ -2681,7 +2717,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "40baaa4b48b7c1f53b15023d72174f0e",
@@ -2933,7 +2969,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4707445836f52bb06ff698c356656ad0",
@@ -3077,7 +3113,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a05f21e867d14d9a438fc9598e3a9705",
@@ -3689,7 +3725,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "626754d1aa80c5cf810033bc27a520cd",
@@ -3995,7 +4031,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "22493289fc568ef47211a70f3a559900",
@@ -25724,24 +25760,6 @@
       "importance": 2
     },
     {
-      "id": "c177801d88d4d1f4d326a70732cdd9a9",
-      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-29T00:57:07Z",
-      "fetched_at": "2026-11-29T02:01:37.674754Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50683882",
-      "points": 52,
-      "comments": 35,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "751744c5992c06ad93c1d5ce851d8208",
       "title": "Verified Garbage: An experimental formally verified cryptography library",
       "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
@@ -25756,24 +25774,6 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "501c7bebbb30cd33e5d3b5832f88d809",
-      "title": "Lua as a Query Language",
-      "url": "https://remy.wang/blog/lua-ql.html",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-11-29T00:09:06Z",
-      "fetched_at": "2026-11-29T01:01:37.975146Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50683565",
-      "points": 86,
-      "comments": 18,
-      "engineering": false,
-      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -34259,9 +34259,9 @@
   "top_stories": [
     {
       "id": "870ba9272c2fa82338d89f21508a1eb9",
-      "title": "OpenAI and Anthropic reveal internet cryptography weaknesses found during testing",
-      "summary": "OpenAI and Anthropic released a joint statement disclosing that researchers at both companies independently discovered weaknesses in the cryptography underlying internet security while testing unreleased models. Major tech companies and browser vendors, including Google, are accelerating plans to transition away from vulnerable ciphers like P-256 in response.",
-      "why_it_matters": "It forces an industry-wide scramble to audit systems, update cryptographic keys, and accelerate post-quantum security migrations.",
+      "title": "OpenAI and Anthropic disclose internet cryptography weaknesses found during model testing",
+      "summary": "Researchers at OpenAI and Anthropic independently discovered weaknesses in underlying internet cryptography while testing unreleased models. The companies released a joint statement addressing the flaws, which set off alarms at federal security agencies.",
+      "why_it_matters": "It highlights foundational math and security flaws in the cryptography securing internet infrastructure, impacting protocols and security configurations used by developers.",
       "item_ids": [
         "870ba9272c2fa82338d89f21508a1eb9",
         "5a7dfd93e3800ab9932daef3211c2aef",
@@ -34271,70 +34271,135 @@
         "ca299100aea9e6b347ec5bb987d898d7",
         "4344bed04501abea68e5fc6e87060706",
         "a6dca2e1b0938950c74adea463610778",
-        "b8737d0cec0ae2fa751fde1dd5e471b3",
-        "635892d3a62c8081289de037a60870f3",
-        "2d5b43239d7ae97bf7d4abab6edc7b29",
-        "70326332efda129b3baaffadf054dc94",
-        "6f275981a5fa6b97da74f04d5f4eca41",
-        "097020718d9193b1cfb7a637922303af",
-        "52abcc55ce7b6bf45fad0fbd09da2ca4",
-        "54baa7e0e16f3cf70867e3f24b39a523",
-        "a05f21e867d14d9a438fc9598e3a9705",
-        "e23b56721f2d659b6acbcef57360cb8e",
-        "707028a6ea18cbf88c2ba3470308d159"
+        "b8737d0cec0ae2fa751fde1dd5e471b3"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-06T00:01:25.452329Z"
+      "last_shown": "2026-12-06T01:01:17.541239Z"
     },
     {
-      "id": "572b458259a7bd4021b4bda0d66bcfba",
-      "title": "Nvidia CEO Jensen Huang testifies before Congress amid financial and legal scrutiny",
-      "summary": "Nvidia CEO Jensen Huang faced intense questioning during multi-day congressional hearings, repeatedly answering with memory lapses while defending the company's actions. Meanwhile, Nvidia delayed its quarterly financial report due to material weaknesses found in its internal controls and governance.",
-      "why_it_matters": "It highlights major regulatory pressure and internal control failures at the dominant supplier of AI hardware.",
+      "id": "ea90f8c04ce61aad7fdc96945c5012fa",
+      "title": "Nvidia CEO Jensen Huang testifies before Senate as company delays financial report",
+      "summary": "Nvidia delayed its quarterly financial report due to material weaknesses in internal controls and faults concerning executive leadership. Meanwhile, CEO Jensen Huang faced intense questioning during a two-day closed-door congressional testimony in Washington, D.C.",
+      "why_it_matters": "Nvidia is a dominant force in AI hardware and infrastructure, and leadership turmoil or financial reporting delays can introduce instability for developers depending on their hardware ecosystem.",
       "item_ids": [
-        "572b458259a7bd4021b4bda0d66bcfba",
-        "b7402ff1845d8c219db27f8bd19c0129",
+        "ea90f8c04ce61aad7fdc96945c5012fa",
+        "58927e6c46e1cdc4357ccf1f345411a9",
         "4707445836f52bb06ff698c356656ad0",
         "1f2266d645acbb6e19793116106437f7",
+        "572b458259a7bd4021b4bda0d66bcfba",
+        "b7402ff1845d8c219db27f8bd19c0129",
         "40ffa1058e4e0635cf4297437b6de3d0",
-        "14230c7797bdbcf94091d75f2e772bd5",
-        "58927e6c46e1cdc4357ccf1f345411a9",
-        "ea90f8c04ce61aad7fdc96945c5012fa"
+        "14230c7797bdbcf94091d75f2e772bd5"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T02:01:48.838709Z",
-      "last_shown": "2026-12-06T00:01:25.452329Z"
+      "last_shown": "2026-12-06T01:01:17.541239Z"
+    },
+    {
+      "id": "277f68ff6d6fc13d696497664e8e2302",
+      "title": "DoorDash and Mixpanel disclose security incidents involving third-party software and automated AI tools",
+      "summary": "Delivery platform DoorDash suffered a data breach exposing user information after a cyberattack utilizing automated AI tools. Separately, analytics platform Mixpanel disclosed a security incident after threat actors exploited a vulnerability in third-party software.",
+      "why_it_matters": "These security breaches highlight ongoing risks in third-party supply chains and the evolving tactics of attackers leveraging automated AI frameworks.",
+      "item_ids": [
+        "277f68ff6d6fc13d696497664e8e2302",
+        "061c85156b546b16dbbd552e3513eec3",
+        "cdbdd838bccc5a8005c76e4f0cf24bef"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-05T20:57:04.307062Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
+    },
+    {
+      "id": "524ca109e8626e38475ede4b4e4d602a",
+      "title": "OpenEMR vulnerabilities come under active cyberattack",
+      "summary": "The Canadian Centre for Cyber Security warned that vulnerabilities in the OpenEMR electronic health record platform and Veeam software have come under active exploitation. Attackers immediately began targeting open-source medical record systems following public disclosure.",
+      "why_it_matters": "Active exploitation of medical record and backup software requires immediate patching to prevent unauthorized access and credential theft.",
+      "item_ids": [
+        "524ca109e8626e38475ede4b4e4d602a",
+        "8a812f5c69be84e6bc4397823fc99cf9",
+        "e1679672df836bee3cd29d2caae7a222"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-04T22:01:52.984472Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
     },
     {
       "id": "ee1771a275f2307f33c58f1a855c9ace",
-      "title": "Google Play Integrity blocks alternative operating systems while Fortnite arrives on Linux",
-      "summary": "Google Play Integrity has begun locking out alternative operating systems from accessing core services. Simultaneously, Easy Anti-Cheat for Linux has entered beta, bringing Fortnite to Linux systems.",
-      "why_it_matters": "It directly impacts developers and users of alternative desktop operating systems and custom Android ROMs.",
+      "title": "Google Play Integrity locks out alternative operating systems as Fortnite comes to Linux",
+      "summary": "Google Play Integrity changes are locking users of alternative operating systems out of supported applications. Meanwhile, commercial reality and anti-cheat developments are pushing support for games like Fortnite onto Linux systems.",
+      "why_it_matters": "Changes to platform attestation affect developers building alternative mobile platforms and targeting Linux compatibility.",
       "item_ids": [
         "ee1771a275f2307f33c58f1a855c9ace",
-        "97b3faf0ac2f3dfb80da3755b5a4c359",
         "f4a49dadf9939bf77d6fc3cb2918359a"
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T22:01:15.053587Z",
-      "last_shown": "2026-12-06T00:01:25.452329Z"
+      "last_shown": "2026-12-06T01:01:17.541239Z"
     },
     {
-      "id": "524ca109e8626e38475ede4b4e4d602a",
-      "title": "OpenEMR healthcare platform under active exploitation following vulnerability disclosures",
-      "summary": "Threat actors are actively exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of public disclosure. Security agencies and maintainers are urging immediate patching.",
-      "why_it_matters": "It creates an urgent patching requirement for system administrators running vulnerable open-source medical record deployments.",
+      "id": "25afddad7a3256c5ef4c2a4bf473ec94",
+      "title": "FBI and Canadian authorities warn hackers use autonomous AI for critical infrastructure attacks",
+      "summary": "The U.S. FBI and Canadian cybersecurity agencies warned that hackers are utilizing autonomous artificial intelligence frameworks to launch cyberattacks against government and critical infrastructure.",
+      "why_it_matters": "The adoption of autonomous AI agents by malicious actors shifts the threat landscape for security teams defending critical systems.",
       "item_ids": [
-        "524ca109e8626e38475ede4b4e4d602a",
-        "e1679672df836bee3cd29d2caae7a222",
-        "8a812f5c69be84e6bc4397823fc99cf9",
-        "a73a510a9da6f9b7d6f8e2a8d313da36"
+        "25afddad7a3256c5ef4c2a4bf473ec94",
+        "58e9f7fd62f7403f348d00d5aae286bb"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-04T22:01:52.984472Z",
-      "last_shown": "2026-12-06T00:01:25.452329Z"
+      "first_shown": "2026-12-05T19:01:14.349566Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
     },
+    {
+      "id": "c6e80b48629602de7678d3e33d7eee2d",
+      "title": "RSS Still Works",
+      "summary": null,
+      "why_it_matters": "A popular developer discussion highlighting the enduring resilience and utility of RSS as an architectural pattern.",
+      "item_ids": [
+        "c6e80b48629602de7678d3e33d7eee2d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-06T01:01:17.541239Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
+    },
+    {
+      "id": "5c87e52b073cf72c35b0ede6e0326e69",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": null,
+      "why_it_matters": "Important industry discourse on alignment and governance as major AI labs face criticism over adhering to their stated safety principles.",
+      "item_ids": [
+        "5c87e52b073cf72c35b0ede6e0326e69"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-06T01:01:17.541239Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
+    },
+    {
+      "id": "21dd60ee0cc3239b34e03fa0e8c87c52",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": null,
+      "why_it_matters": "The introduction of Mistral Vibe offers software engineers a specialized tool tailored for navigating large, complex codebases.",
+      "item_ids": [
+        "21dd60ee0cc3239b34e03fa0e8c87c52"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-05T22:01:15.053587Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
+    },
+    {
+      "id": "d9d75d9ee53b326c497d07fc7f90e8d9",
+      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
+      "why_it_matters": "Benchmark comparisons between AWS Ergo and competing AI coding models provide practical performance data for engineering teams choosing infrastructure.",
+      "item_ids": [
+        "d9d75d9ee53b326c497d07fc7f90e8d9"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-05T19:01:14.349566Z",
+      "last_shown": "2026-12-06T01:01:17.541239Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "cb3b2e11cf9ed6d76046ac719c977ef9",
       "title": "California passes law requiring businesses to provide human customer support options",
@@ -34346,18 +34411,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T11:01:46.053856Z",
-      "last_shown": "2026-12-06T00:01:25.452329Z"
-    },
-    {
-      "id": "061c85156b546b16dbbd552e3513eec3",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "why_it_matters": "Highlights an ongoing supply-chain security breach impacting analytics platform customers.",
-      "item_ids": [
-        "061c85156b546b16dbbd552e3513eec3"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T20:57:04.307062Z",
       "last_shown": "2026-12-06T00:01:25.452329Z"
     },
     {
@@ -34384,20 +34437,6 @@
       "first_shown": "2026-12-05T06:01:46.685280Z",
       "last_shown": "2026-12-06T00:01:25.452329Z"
     },
-    {
-      "id": "21dd60ee0cc3239b34e03fa0e8c87c52",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": null,
-      "why_it_matters": "New specialized coding agents designed for massive codebases change how software engineers navigate and edit large repositories.",
-      "item_ids": [
-        "21dd60ee0cc3239b34e03fa0e8c87c52"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T22:01:15.053587Z",
-      "last_shown": "2026-12-06T00:01:25.452329Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "4a597a9aac73c9040806508661623903",
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -34448,19 +34487,6 @@
       "last_shown": "2026-12-05T22:01:15.053587Z"
     },
     {
-      "id": "25afddad7a3256c5ef4c2a4bf473ec94",
-      "title": "FBI and Canadian Authorities Warn of Autonomous AI Cyberattacks",
-      "summary": "The U.S. FBI and Canadian cybersecurity authorities warned that hackers are actively utilizing autonomous artificial intelligence frameworks to target government agencies and critical infrastructure.",
-      "why_it_matters": "Security teams must prepare for threat actors scaling their operations using autonomous AI attack tools against critical infrastructure.",
-      "item_ids": [
-        "25afddad7a3256c5ef4c2a4bf473ec94",
-        "58e9f7fd62f7403f348d00d5aae286bb"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-05T21:01:16.217390Z"
-    },
-    {
       "id": "95503e78e43ec0e45aa0a7497220ac26",
       "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
       "summary": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
@@ -34471,18 +34497,6 @@
       "primary_url": null,
       "first_shown": "2026-12-05T12:01:47.523278Z",
       "last_shown": "2026-12-05T20:57:04.307062Z"
-    },
-    {
-      "id": "d9d75d9ee53b326c497d07fc7f90e8d9",
-      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
-      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
-      "why_it_matters": "Compares performance metrics of AWS Ergo against GPT-6.2 Astra for coding workloads.",
-      "item_ids": [
-        "d9d75d9ee53b326c497d07fc7f90e8d9"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-05T20:01:15.049211Z"
     },
     {
       "id": "5dfbd8d6a46581498f78fc3a06924cfb",
@@ -34506,18 +34520,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-05T08:30:17.272039Z",
-      "last_shown": "2026-12-05T18:01:14.932226Z"
-    },
-    {
-      "id": "40baaa4b48b7c1f53b15023d72174f0e",
-      "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
-      "summary": "Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two The post Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect appeared first on The New Stack.",
-      "why_it_matters": "Specialized terminal tools designed to maintain long-running background sessions improve workflows for developers utilizing AI coding agents.",
-      "item_ids": [
-        "40baaa4b48b7c1f53b15023d72174f0e"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-05T18:01:14.932226Z",
       "last_shown": "2026-12-05T18:01:14.932226Z"
     }
   ]
