@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-07T06:01:44.470976Z",
+  "generated_at": "2026-12-07T07:01:43.722256Z",
   "items": [
+    {
+      "id": "e5a0095df8f4274179f4f148a4fb377d",
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security concerns, and the Python SDK lacks helpers for the new calls. By Daniel Curtis",
+      "published_at": "2026-12-07T06:39:00Z",
+      "fetched_at": "2026-12-07T07:01:43.722256Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "29f17c4c7d01af5d76ed356556413e1a",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "published_at": "2026-12-07T06:16:21Z",
+      "fetched_at": "2026-12-07T07:01:43.722256Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
+    {
+      "id": "c75e9d75ebe0737b90d60a179327c141",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "published_at": "2026-12-07T05:42:14Z",
+      "fetched_at": "2026-12-07T07:01:43.722256Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
     {
       "id": "b8576994b56c5df6f80b48cb7e77bdc1",
       "title": "LLM UI Smells & How to Avoid Them",
@@ -48,12 +102,12 @@
       "published_at": "2026-12-07T03:57:18Z",
       "fetched_at": "2026-12-07T05:01:45.169940Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50790856",
-      "points": 78,
-      "comments": 18,
+      "points": 94,
+      "comments": 23,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2c7e312800cf86d1544eb32486278940",
@@ -66,12 +120,12 @@
       "published_at": "2026-12-07T03:41:28Z",
       "fetched_at": "2026-12-07T05:01:45.169940Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50790743",
-      "points": 223,
-      "comments": 45,
+      "points": 332,
+      "comments": 70,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8819364a33b0b7afab8a34a3c4b72d77",
@@ -84,8 +138,8 @@
       "published_at": "2026-12-07T03:31:52Z",
       "fetched_at": "2026-12-07T05:01:45.169940Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50790663",
-      "points": 51,
-      "comments": 6,
+      "points": 66,
+      "comments": 22,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -102,8 +156,8 @@
       "published_at": "2026-12-07T03:19:31Z",
       "fetched_at": "2026-12-07T05:01:45.169940Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50790598",
-      "points": 90,
-      "comments": 48,
+      "points": 106,
+      "comments": 71,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -120,8 +174,8 @@
       "published_at": "2026-12-07T03:10:45Z",
       "fetched_at": "2026-12-07T05:01:45.169940Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50790538",
-      "points": 66,
-      "comments": 43,
+      "points": 73,
+      "comments": 53,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -174,8 +228,8 @@
       "published_at": "2026-12-07T02:03:46Z",
       "fetched_at": "2026-12-07T05:01:45.169940Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50790124",
-      "points": 14,
-      "comments": 0,
+      "points": 20,
+      "comments": 1,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -197,7 +251,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4fe6f8637a0c539627372091fb25bc1b",
@@ -300,12 +354,12 @@
       "published_at": "2026-12-06T23:45:32Z",
       "fetched_at": "2026-12-07T02:01:17.187257Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50789142",
-      "points": 128,
-      "comments": 60,
+      "points": 147,
+      "comments": 65,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d2b4c810cc205fd49bb52540849f5635",
@@ -354,7 +408,7 @@
       "published_at": "2026-12-06T22:59:51Z",
       "fetched_at": "2026-12-07T02:01:17.187257Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50788834",
-      "points": 58,
+      "points": 62,
       "comments": 13,
       "engineering": false,
       "blog": false,
@@ -372,8 +426,8 @@
       "published_at": "2026-12-06T22:53:09Z",
       "fetched_at": "2026-12-07T02:01:17.187257Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50788769",
-      "points": 275,
-      "comments": 74,
+      "points": 312,
+      "comments": 85,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -390,8 +444,8 @@
       "published_at": "2026-12-06T22:32:45Z",
       "fetched_at": "2026-12-07T02:01:17.187257Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50788570",
-      "points": 197,
-      "comments": 61,
+      "points": 216,
+      "comments": 69,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -413,7 +467,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "393f0ef78cd23415f32e7246102e95be",
@@ -444,12 +498,12 @@
       "published_at": "2026-12-06T21:36:50Z",
       "fetched_at": "2026-12-06T22:01:15.147916Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50788058",
-      "points": 106,
-      "comments": 9,
+      "points": 112,
+      "comments": 10,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5064d769373c0b82ebb7b456982ba4f6",
@@ -480,8 +534,8 @@
       "published_at": "2026-12-06T21:33:36Z",
       "fetched_at": "2026-12-06T23:01:15.025944Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50788025",
-      "points": 150,
-      "comments": 40,
+      "points": 154,
+      "comments": 45,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -501,7 +555,7 @@
       "points": 22,
       "comments": 4,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -521,7 +575,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "33d76b17dd6d76456d0a27dbd04cd704",
@@ -534,8 +588,8 @@
       "published_at": "2026-12-06T21:26:22Z",
       "fetched_at": "2026-12-06T23:01:15.025944Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50787943",
-      "points": 113,
-      "comments": 29,
+      "points": 127,
+      "comments": 30,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -611,7 +665,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "420fdc58405678f83dcf4487709bba14",
@@ -642,8 +696,8 @@
       "published_at": "2026-12-06T20:29:13Z",
       "fetched_at": "2026-12-06T22:01:15.147916Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50787397",
-      "points": 247,
-      "comments": 240,
+      "points": 264,
+      "comments": 258,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -660,8 +714,8 @@
       "published_at": "2026-12-06T20:21:36Z",
       "fetched_at": "2026-12-06T20:58:05.960575Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50787332",
-      "points": 571,
-      "comments": 332,
+      "points": 590,
+      "comments": 340,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -696,7 +750,7 @@
       "published_at": "2026-12-06T20:02:17Z",
       "fetched_at": "2026-12-06T20:58:05.960575Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50787125",
-      "points": 91,
+      "points": 95,
       "comments": 18,
       "engineering": false,
       "blog": true,
@@ -773,7 +827,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c1288c4fb5d2ce5f7758464c7218c206",
@@ -791,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "436f245790c480b253329ef0b3282123",
@@ -807,9 +861,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "32507e81656d6d42c23f26a8ee68434c",
@@ -822,8 +876,8 @@
       "published_at": "2026-12-06T17:44:04Z",
       "fetched_at": "2026-12-06T20:01:14.075121Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50785772",
-      "points": 247,
-      "comments": 73,
+      "points": 252,
+      "comments": 75,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -948,8 +1002,8 @@
       "published_at": "2026-12-06T16:38:31Z",
       "fetched_at": "2026-12-06T20:01:14.075121Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50785178",
-      "points": 116,
-      "comments": 79,
+      "points": 121,
+      "comments": 80,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -989,7 +1043,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "564413bf177e3534614e584c1fa260ac",
@@ -1005,7 +1059,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -1038,12 +1092,12 @@
       "published_at": "2026-12-06T16:20:37Z",
       "fetched_at": "2026-12-06T17:01:16.986446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50785014",
-      "points": 472,
-      "comments": 77,
+      "points": 487,
+      "comments": 78,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2b2c8dfbc1baaf8c98e6c1c0bf8c80fb",
@@ -1061,7 +1115,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "08fed4e25d2786aa4957a17ef71e5d04",
@@ -1151,7 +1205,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9017a1ce16faeeff43b62053e3cfec32",
@@ -1187,7 +1241,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "677e279f5db2384058f83ec67b23ee1c",
@@ -1205,7 +1259,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "16b334f331c238c7caac9c24179c47d8",
@@ -1259,7 +1313,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "815858912d8e01d200f6dfd69969d2fd",
@@ -1349,7 +1403,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "abb01cc466b144cd826760ac00ddd38c",
@@ -1403,7 +1457,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "4ae7adcd66a42a810e21139edc932474",
@@ -1545,7 +1599,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -1617,9 +1671,9 @@
       "points": 33,
       "comments": 18,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "4fdd9096efdaa2d44a317a210502aea0",
@@ -1727,7 +1781,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b22d0ed9bb114e2aa7102363f3f11701",
@@ -1761,7 +1815,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -1923,9 +1977,9 @@
       "points": 455,
       "comments": 143,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f1085e0b0b3a0feab71aebc1e78429fe",
@@ -2067,7 +2121,7 @@
       "points": 55,
       "comments": 34,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2103,7 +2157,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2121,7 +2175,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2175,7 +2229,7 @@
       "points": 298,
       "comments": 100,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2229,9 +2283,9 @@
       "points": 414,
       "comments": 97,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "7831e5eb12698ab54d91166527860415",
@@ -2265,7 +2319,7 @@
       "points": 78,
       "comments": 53,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2303,7 +2357,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f25d1fcb27c7443ee440efa5fb7bb603",
@@ -2337,7 +2391,7 @@
       "points": 39,
       "comments": 8,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -2357,7 +2411,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "061c85156b546b16dbbd552e3513eec3",
@@ -2483,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7e1fd2e3313c946732337fd44a152262",
@@ -2501,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "ec4f6682730587918f9f6cd3e0b625ed",
@@ -25040,78 +25094,6 @@
       "importance": 3
     },
     {
-      "id": "64af3d6d7e41916cd1ac2f1aeaf1188d",
-      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "published_at": "2026-11-30T07:00:00Z",
-      "fetched_at": "2026-11-30T08:02:19.595188Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "b913c2c591b51bd37c1f2b23040cf088",
-      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
-      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
-      "published_at": "2026-11-30T06:46:00Z",
-      "fetched_at": "2026-11-30T07:02:28.572477Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "c37e4cf35edbaaf5c01709eac94dfb1f",
-      "title": "Nervous repair tech made 'magic smoke' – the stuff that burns a lot of money and time",
-      "url": "https://www.theregister.com/on-prem/2026/11/30/nervous-repair-tech-made-magic-smoke-the-stuff-that-burns-a-lot-of-money-and-time/5312465",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "Under the withering gaze of management, the wrong plug somehow found its way into the wrong place",
-      "published_at": "2026-11-30T06:31:00Z",
-      "fetched_at": "2026-11-30T07:02:28.572477Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "4870b20a7f2df300f966f3056eec2667",
-      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
-      "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
-      "published_at": "2026-11-30T06:31:00Z",
-      "fetched_at": "2026-11-30T07:02:28.572477Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "4d340a5ea1ef47477fea3c0f9e5ba2ef",
       "title": "sqlite-utils 4.2.2",
       "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
@@ -33682,63 +33664,129 @@
   ],
   "top_stories": [
     {
-      "id": "e4bb45878045e24af52356a48eaee9bf",
-      "title": "OpenAI and Anthropic confirm vulnerabilities discovered in internet cryptography",
-      "summary": "Researchers at OpenAI and Anthropic separately found weaknesses in the underlying mathematics of internet cryptography while testing unreleased models in recent months. The NSA and federal security agencies are weighing restrictions on related AI-powered cryptography work following the disclosures.",
-      "why_it_matters": "Crucial security news for software engineers, as fundamental cryptographic protocols and security primitives underpinning the internet may be vulnerable.",
+      "id": "7d474ec9f74d05a826cdb36c9e27811a",
+      "title": "Tidal to Ban and Demonetize Fully AI-Generated Music",
+      "summary": "Tidal is scrubbing 29 million AI-generated songs from its platform, banning future uploads, and demonetizing AI music. The move comes as other streaming services take similar steps to remove AI-generated tracks.",
+      "why_it_matters": "Streaming platform policy changes regarding AI content impact media distribution models and automated content tagging platforms.",
       "item_ids": [
-        "e4bb45878045e24af52356a48eaee9bf",
-        "16e53698f14406c663927a7e97b4955f",
-        "7e1fd2e3313c946732337fd44a152262",
-        "4344bed04501abea68e5fc6e87060706",
-        "ca299100aea9e6b347ec5bb987d898d7",
-        "eb87b7f9d291c36581561bf61f42e143",
-        "4717c45aaae0284094eda5b55fbc4cfd"
-      ],
-      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "first_shown": "2026-12-05T19:01:14.349566Z",
-      "last_shown": "2026-12-07T06:01:44.470976Z"
-    },
-    {
-      "id": "3696dbc97331ee6130efcb021441eccb",
-      "title": "Streaming services crack down on fully AI-generated music and tracks",
-      "summary": "Tidal is removing 29 million AI-generated songs and banning future uploads to appease artists and listeners. Meanwhile, YouTube is demonetizing or cutting off subscription payouts for fully AI-generated music tracks.",
-      "why_it_matters": "Signals a major shift in platform policies regarding generative AI content, copyright, and payout distribution for creators.",
-      "item_ids": [
-        "3696dbc97331ee6130efcb021441eccb",
         "7d474ec9f74d05a826cdb36c9e27811a",
-        "5dfbd8d6a46581498f78fc3a06924cfb"
+        "3696dbc97331ee6130efcb021441eccb"
       ],
-      "primary_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections",
+      "primary_url": null,
       "first_shown": "2026-12-06T13:01:15.014112Z",
-      "last_shown": "2026-12-07T06:01:44.470976Z"
+      "last_shown": "2026-12-07T07:01:43.722256Z"
     },
     {
       "id": "ebda03a0367479ec974cb14474298449",
-      "title": "Intel confirms unfixable Hyper-Threading flaw across multiple CPU generations",
-      "summary": "Intel has documented and confirmed an unfixable Hyper-Threading bug affecting multiple Core CPU generations via its erratum documentation. The severe hardware flaw impacts processor stability and execution correctness.",
-      "why_it_matters": "Directly impacts infrastructure engineers, systems programmers, and operations teams managing bare-metal servers running affected Intel CPUs.",
+      "title": "Intel Confirms Unfixable Hyper-Threading Flaw in Multiple Core CPUs",
+      "summary": "Intel documentation and company confirmations reveal an unfixable Hyper-Threading bug affecting multiple generations of Core CPUs. The flaw impacts hardware-level multithreading execution.",
+      "why_it_matters": "Hardware vulnerabilities in widely deployed CPU architectures affect system security, virtualization safety, and low-level performance tuning.",
       "item_ids": [
         "ebda03a0367479ec974cb14474298449",
         "e16d2deaf63b23541e5be00cf9582f46"
       ],
       "primary_url": null,
       "first_shown": "2026-12-06T11:01:19.351536Z",
-      "last_shown": "2026-12-07T06:01:44.470976Z"
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    },
+    {
+      "id": "29f17c4c7d01af5d76ed356556413e1a",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "why_it_matters": "An active zero-day attack on Microsoft Exchange Server with no available patch presents immediate security risks for enterprise mail infrastructure.",
+      "item_ids": [
+        "29f17c4c7d01af5d76ed356556413e1a"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T07:01:43.722256Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    },
+    {
+      "id": "c75e9d75ebe0737b90d60a179327c141",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "why_it_matters": "A critical, unpatched 9.8-rated vulnerability in a machine learning platform exposes systems to unauthorized API access and exploitation.",
+      "item_ids": [
+        "c75e9d75ebe0737b90d60a179327c141"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T07:01:43.722256Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
     },
     {
       "id": "2b2c8dfbc1baaf8c98e6c1c0bf8c80fb",
-      "title": "Tencent solves unsolved math problems using open-weight models",
-      "summary": "Tencent successfully solved 65 previously unsolved math problems using open-weight models and reasoning traces. Expert commentaries have analyzed these AI-generated mathematical proofs.",
-      "why_it_matters": "Demonstrates advances in reasoning capabilities of open-weight models for complex mathematical problem-solving.",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "summary": null,
+      "why_it_matters": "Open-weight models solving complex unsolved mathematical proofs demonstrate significant progress in reasoning capabilities for open-source AI.",
       "item_ids": [
-        "2b2c8dfbc1baaf8c98e6c1c0bf8c80fb",
-        "eaef50be664bcc87cc511102d2317463"
+        "2b2c8dfbc1baaf8c98e6c1c0bf8c80fb"
       ],
       "primary_url": null,
       "first_shown": "2026-12-06T17:01:16.986446Z",
-      "last_shown": "2026-12-07T06:01:44.470976Z"
+      "last_shown": "2026-12-07T07:01:43.722256Z"
     },
+    {
+      "id": "ed98c16f3a40a4fbe7bbe0fbaddaa464",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "summary": null,
+      "why_it_matters": "High-level political meddling in antitrust and regulatory probes involving a major tech company highlights intense government scrutiny of the AI sector.",
+      "item_ids": [
+        "ed98c16f3a40a4fbe7bbe0fbaddaa464"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T00:01:20.323542Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    },
+    {
+      "id": "eb87b7f9d291c36581561bf61f42e143",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": null,
+      "why_it_matters": "National security agency restrictions on AI-powered cryptography could impact research workflows and security tooling development.",
+      "item_ids": [
+        "eb87b7f9d291c36581561bf61f42e143"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-05T19:01:14.349566Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    },
+    {
+      "id": "ae4da3899fec05d44c1c223a3113fc67",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "why_it_matters": "A major financial institution taking its systems offline following a cyberattack highlights ongoing operational risks from ransomware and data extortion groups.",
+      "item_ids": [
+        "ae4da3899fec05d44c1c223a3113fc67"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T07:01:43.722256Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    },
+    {
+      "id": "916665455cecec2ddecc29b0ec363ffd",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "why_it_matters": "The shutdown of a prominent AI app builder valued at $100M illustrates market corrections and challenges in the nascent vibe-coding sector.",
+      "item_ids": [
+        "916665455cecec2ddecc29b0ec363ffd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-06T23:01:15.025944Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    },
+    {
+      "id": "677e279f5db2384058f83ec67b23ee1c",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "summary": null,
+      "why_it_matters": "Extended delays in multi-year creditor repayments underline the complex legal and operational challenges facing legacy cryptocurrency platform wind-downs.",
+      "item_ids": [
+        "677e279f5db2384058f83ec67b23ee1c"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T07:01:43.722256Z",
+      "last_shown": "2026-12-07T07:01:43.722256Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "4ba34fe68ad15d887d0eb6bfea0f997d",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -33810,20 +33858,6 @@
       "primary_url": null,
       "first_shown": "2026-12-06T19:01:13.577926Z",
       "last_shown": "2026-12-07T06:01:44.470976Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "ed98c16f3a40a4fbe7bbe0fbaddaa464",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "summary": null,
-      "why_it_matters": "High-level political meddling in antitrust and regulatory probes involving major tech companies directly impacts market dynamics and the business environment.",
-      "item_ids": [
-        "ed98c16f3a40a4fbe7bbe0fbaddaa464"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-07T00:01:20.323542Z",
-      "last_shown": "2026-12-07T05:01:45.169940Z"
     },
     {
       "id": "ed0d6ea14df3391e6a97ade03a45a01d",
@@ -33850,18 +33884,6 @@
       "last_shown": "2026-12-07T05:01:45.169940Z"
     },
     {
-      "id": "916665455cecec2ddecc29b0ec363ffd",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "why_it_matters": "Signals shifting market dynamics and consolidation among AI-powered application development startups.",
-      "item_ids": [
-        "916665455cecec2ddecc29b0ec363ffd"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-06T23:01:15.025944Z",
-      "last_shown": "2026-12-07T04:01:17.113486Z"
-    },
-    {
       "id": "9593326bbf8b8a0ecd7114bf3ddcedbb",
       "title": "Liberty Mutual investigates data breach after hackers email customers",
       "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
@@ -33884,54 +33906,6 @@
       "primary_url": null,
       "first_shown": "2026-12-06T16:01:20.041560Z",
       "last_shown": "2026-12-07T04:01:17.113486Z"
-    },
-    {
-      "id": "d8a9ab7558d34b59a05c5bcfb5e6a733",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "summary": null,
-      "why_it_matters": "Advances speech recognition capabilities with a new open frontier model.",
-      "item_ids": [
-        "d8a9ab7558d34b59a05c5bcfb5e6a733"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-06T22:01:15.147916Z",
-      "last_shown": "2026-12-07T03:01:16.335313Z"
-    },
-    {
-      "id": "b1b5bfe9eeaea972c04af8e4ccdd0483",
-      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "summary": null,
-      "why_it_matters": "Details active exploitation of a high-severity vulnerability in a widely used WordPress plugin.",
-      "item_ids": [
-        "b1b5bfe9eeaea972c04af8e4ccdd0483"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-06T08:17:04.349070Z",
-      "last_shown": "2026-12-07T03:01:16.335313Z"
-    },
-    {
-      "id": "d223616f4a80cb181e8eccbf631bab92",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "why_it_matters": "Illustrates novel defensive security tactics like 'hacking back' against automated pentesting frameworks.",
-      "item_ids": [
-        "d223616f4a80cb181e8eccbf631bab92"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-07T00:01:20.323542Z",
-      "last_shown": "2026-12-07T00:01:20.323542Z"
-    },
-    {
-      "id": "f772104aaecf00da836bd3b1b6b9fbe3",
-      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
-      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
-      "why_it_matters": "Provides a comprehensive overview of cloud infrastructure updates and new AI agent foundations announced at major enterprise conferences.",
-      "item_ids": [
-        "f772104aaecf00da836bd3b1b6b9fbe3"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-06T23:01:15.025944Z",
-      "last_shown": "2026-12-07T00:01:20.323542Z"
     }
   ]
 }
