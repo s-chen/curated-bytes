@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-08T01:02:01.598319Z",
+  "generated_at": "2026-12-08T02:01:48.437583Z",
   "items": [
+    {
+      "id": "f08cfa5a3b584024e76c81d750b5a79c",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-08T01:29:41Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "a286a0ab693351034a3a9ad096eb3d33",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "published_at": "2026-12-08T01:25:53Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "54edc0b62e9a698a7f3c54914a30d91b",
+      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "url": "https://www.sidewalkarchive.com",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-08T00:42:03Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50802780",
+      "points": 9,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
     {
       "id": "3d9ceb0d39d36df3b3f34ec5cf35905b",
       "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
@@ -17,7 +71,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "71f0263bffd92870158d06d3af7e7246",
@@ -26,12 +80,12 @@
       "source_id": "hacker-news",
       "source_name": "Hacker News",
       "category": "tech",
-      "summary": null,
+      "summary": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
       "published_at": "2026-12-08T00:30:19Z",
       "fetched_at": "2026-12-08T01:02:01.598319Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50802686",
-      "points": 6,
-      "comments": 2,
+      "points": 21,
+      "comments": 5,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -69,7 +123,25 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "49ee48c8f8a1b0bfff6c9b83ef661a73",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available…",
+      "published_at": "2026-12-07T23:57:32Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -84,12 +156,30 @@
       "published_at": "2026-12-07T23:56:19Z",
       "fetched_at": "2026-12-08T00:01:50.369830Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50802424",
-      "points": 26,
-      "comments": 6,
+      "points": 42,
+      "comments": 11,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
+    },
+    {
+      "id": "7960a29ff90a658e436e4bbb5fa99b1b",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "When asked to write legalese, Anthropic's models are more likely to treat a spec as a mere starting point",
+      "published_at": "2026-12-07T23:52:05Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "ee3d6a07447e6060fc920ad148854145",
@@ -164,6 +254,24 @@
       "importance": 3
     },
     {
+      "id": "9145888bc0f42c4dcea494fcf368cdda",
+      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+      "published_at": "2026-12-07T22:38:15Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
       "id": "795e44267e49fb36b0d242372df1d0ba",
       "title": "If you use Tokio, you should override the default allocator",
       "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
@@ -177,7 +285,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -344,6 +452,24 @@
       "importance": 4
     },
     {
+      "id": "7e7da27ecf21590e70b53758842f5195",
+      "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Another competing standard? More like the IEEE of agentic AI",
+      "published_at": "2026-12-07T21:47:42Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
       "id": "48428856b71a78112e6becb401cd59a9",
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
@@ -395,7 +521,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a9beb4d3add684c441ccc900e05e7f4b",
@@ -431,7 +557,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "5c6bdc0ee148453a6ae62a5a6585de69",
@@ -444,12 +570,30 @@
       "published_at": "2026-12-07T21:20:41Z",
       "fetched_at": "2026-12-07T22:01:51.017141Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50800830",
-      "points": 128,
-      "comments": 31,
+      "points": 155,
+      "comments": 36,
       "engineering": false,
       "blog": false,
       "review": "kept",
       "importance": 4
+    },
+    {
+      "id": "a24b925eb5af27c53e4a22d6dd6f5e00",
+      "title": "Windows XP desktop photog passes on to greener pastures",
+      "url": "https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Charles 'Chuck' O'Rear, whose photograph Bliss became the default wallpaper in 2001, has died at 84",
+      "published_at": "2026-12-07T21:12:00Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
     },
     {
       "id": "3f085927fba9c0c1571b949d888443f9",
@@ -480,8 +624,8 @@
       "published_at": "2026-12-07T21:06:26Z",
       "fetched_at": "2026-12-07T22:01:51.017141Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50800677",
-      "points": 347,
-      "comments": 70,
+      "points": 386,
+      "comments": 85,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -537,7 +681,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -555,7 +699,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -593,7 +737,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "27c767426028055fadab51b8ff08bbe2",
@@ -678,8 +822,8 @@
       "published_at": "2026-12-07T19:49:54Z",
       "fetched_at": "2026-12-07T20:01:54.249012Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50799662",
-      "points": 230,
-      "comments": 80,
+      "points": 253,
+      "comments": 88,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -714,8 +858,8 @@
       "published_at": "2026-12-07T19:30:37Z",
       "fetched_at": "2026-12-07T20:01:54.249012Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50799396",
-      "points": 95,
-      "comments": 64,
+      "points": 101,
+      "comments": 69,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -750,8 +894,8 @@
       "published_at": "2026-12-07T19:11:24Z",
       "fetched_at": "2026-12-08T00:01:50.369830Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50799160",
-      "points": 89,
-      "comments": 21,
+      "points": 124,
+      "comments": 31,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -840,8 +984,8 @@
       "published_at": "2026-12-07T18:46:09Z",
       "fetched_at": "2026-12-07T20:01:54.249012Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50798828",
-      "points": 616,
-      "comments": 77,
+      "points": 660,
+      "comments": 78,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -861,7 +1005,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 1
     },
@@ -1025,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "989325589ac67f2b5671c1badb496d40",
@@ -1092,8 +1236,8 @@
       "published_at": "2026-12-07T17:37:36Z",
       "fetched_at": "2026-12-07T21:01:56.369382Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50797973",
-      "points": 292,
-      "comments": 295,
+      "points": 341,
+      "comments": 330,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1151,7 +1295,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3e29b190f46293e0e5fd0796612cf70e",
@@ -1272,8 +1416,8 @@
       "published_at": "2026-12-07T17:00:54Z",
       "fetched_at": "2026-12-07T18:01:48.430551Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50797510",
-      "points": 424,
-      "comments": 256,
+      "points": 449,
+      "comments": 262,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1313,7 +1457,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "87f45cec881829537880ef2b03abd23e",
@@ -1331,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3a5a32946c5f0dec91dfb1e6b5a57f5a",
@@ -1349,7 +1493,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "8bb8063594c218bca8ba2ed69da3aeca",
@@ -1385,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "41c1c884888e2818be9a316810ba58cb",
@@ -1416,8 +1560,8 @@
       "published_at": "2026-12-07T16:44:34Z",
       "fetched_at": "2026-12-07T18:01:48.430551Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50797321",
-      "points": 273,
-      "comments": 171,
+      "points": 287,
+      "comments": 179,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1545,9 +1689,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "109060e62b69848dfae10fb788ff761c",
@@ -1583,7 +1727,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b67b1193654fb2cd8e4cc37ac4e30473",
@@ -1599,9 +1743,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "3a15cd1dbea3a2e949f0a8c852bc4676",
@@ -1650,8 +1794,8 @@
       "published_at": "2026-12-07T15:39:06Z",
       "fetched_at": "2026-12-07T21:01:56.369382Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50796504",
-      "points": 142,
-      "comments": 137,
+      "points": 176,
+      "comments": 161,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1691,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a95fcdaef7d3bd856622f30d5856e9a6",
@@ -1709,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "52bf344bf53bb193d64093b97cef854e",
@@ -1817,7 +1961,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "e0c0ef3c4cfdd9b3641a10f48bb10f99",
@@ -1889,7 +2033,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "38aa0f83a9e89f283892e9702faedfda",
@@ -1977,7 +2121,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -2031,7 +2175,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2051,7 +2195,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "1867c96523e09c5618a97d6f66746dcb",
@@ -2103,7 +2247,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -2193,7 +2337,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -2244,8 +2388,8 @@
       "published_at": "2026-12-07T13:02:00Z",
       "fetched_at": "2026-12-07T20:01:54.249012Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50794739",
-      "points": 357,
-      "comments": 128,
+      "points": 376,
+      "comments": 139,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2301,7 +2445,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -2337,7 +2481,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2355,7 +2499,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -2496,8 +2640,8 @@
       "published_at": "2026-12-07T12:12:10Z",
       "fetched_at": "2026-12-07T14:01:48.076601Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50794287",
-      "points": 306,
-      "comments": 509,
+      "points": 315,
+      "comments": 517,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2553,7 +2697,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2591,7 +2735,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b12744e7d7036ce0ff81287056270b83",
@@ -2609,7 +2753,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7ef0c29aed27edb2318666ebd114d0a0",
@@ -2622,8 +2766,8 @@
       "published_at": "2026-12-07T11:35:17Z",
       "fetched_at": "2026-12-07T12:01:59.648704Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50793983",
-      "points": 518,
-      "comments": 142,
+      "points": 522,
+      "comments": 144,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2681,7 +2825,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "64257f8a65e0869c8079d811a884110f",
@@ -2697,9 +2841,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8ab0f7523c4842ef30a3467cbe067c36",
@@ -2789,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c3dc1e2e8e5013581012344019599663",
@@ -2895,7 +3039,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -3039,7 +3183,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -3059,7 +3203,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7daa256ae9cbd9ab7f9b9a1229b579f2",
@@ -3113,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "231093b112f7fa4f82aef2f6030eb37e",
@@ -3129,9 +3273,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "594ab3f1703131737b5142f7e7896f93",
@@ -3180,6 +3324,24 @@
       "published_at": "2026-12-07T07:08:03Z",
       "fetched_at": "2026-12-07T11:01:49.883940Z",
       "discussion_url": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "165a66ee7f3a7b2135beaf9c62ff5aad",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s. It looks like this: Tags: llm, datasette",
+      "published_at": "2026-12-07T07:03:41Z",
+      "fetched_at": "2026-12-08T02:01:48.437583Z",
+      "discussion_url": null,
       "points": null,
       "comments": null,
       "engineering": false,
@@ -3435,9 +3597,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "eca335d54819400db157ad42e095f283",
@@ -3489,9 +3651,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0cd16ce77588fd61a5d59734a5e7cf29",
@@ -3561,7 +3723,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -3615,7 +3777,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -3653,7 +3815,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "4ba34fe68ad15d887d0eb6bfea0f997d",
@@ -3707,7 +3869,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "393f0ef78cd23415f32e7246102e95be",
@@ -3759,7 +3921,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -3815,7 +3977,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "33d76b17dd6d76456d0a27dbd04cd704",
@@ -3903,7 +4065,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -4013,7 +4175,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b401af9927a29bfe89ac5fb3d05876dd",
@@ -4029,9 +4191,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "31180ca884892922d5c68aa685e64f55",
@@ -4103,7 +4265,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "32507e81656d6d42c23f26a8ee68434c",
@@ -4157,7 +4319,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "496a94bcab4195cdfa9a63820c266014",
@@ -4461,7 +4623,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -4481,7 +4643,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "677e279f5db2384058f83ec67b23ee1c",
@@ -4515,7 +4677,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -23960,24 +24122,6 @@
       "importance": 4
     },
     {
-      "id": "0a4447b2a5148da96506c5fe375e85e7",
-      "title": "South Korean think tank plots how to preserve memory dominance as Chinese tech catches up",
-      "url": "https://www.theregister.com/systems/2026/12/01/south-korean-think-tank-plots-how-to-preserve-memory-dominance-as-chinese-tech-catches-up/5313545",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "Professor warns current ‘golden time’ and the high prices it’s created won’t last without action",
-      "published_at": "2026-12-01T01:15:24Z",
-      "fetched_at": "2026-12-01T03:02:14.103358Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "d805316a8d11bd7689f09a5d25cdbc55",
       "title": "Post-quantum cryptography is still safe",
       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
@@ -32730,39 +32874,25 @@
     {
       "id": "54cdfcc3bceb5a02a77dee59f97795c5",
       "title": "Tesla and SpaceX Call Off Blockbuster Merger Talks",
-      "summary": "Tesla and SpaceX have officially ended talks regarding a massive potential merger. In SEC filings, the companies confirmed that their special committees failed to reach an agreement on valuation and terms.",
-      "why_it_matters": "This cancels what would have been the largest corporate merger in history, keeping Elon Musk's major aerospace and automotive companies separate for now.",
+      "summary": "Tesla and SpaceX have ended talks regarding a potential merger after special committees failed to agree on terms and valuation. Tesla announced it is dissolving its special committee.",
+      "why_it_matters": "This multi-trillion-dollar corporate merger collapse impacts major tech infrastructure and market stability.",
       "item_ids": [
         "54cdfcc3bceb5a02a77dee59f97795c5",
         "d87ceda3ef45d7d554b3dcbbed129772",
         "778075d912551dd3b213a840a40fe895",
-        "50958d5ba1985283b6dd0c64bcd1b732",
         "e3996ec0c9a2f044388b64919fbb2574",
+        "50958d5ba1985283b6dd0c64bcd1b732",
         "2a87ff3e72164146aea1323be36854b5"
       ],
       "primary_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
       "first_shown": "2026-12-07T14:01:48.076601Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
-    },
-    {
-      "id": "d87582881f1d208119da9c4cb11a627d",
-      "title": "DoorDash Data Breach Exposes Over 273 Million Records",
-      "summary": "A major data breach at DoorDash has exposed personal information for over 273 million users, including names, phone numbers, home addresses, and email addresses. Breach notification services like Have I Been Pwned have received copies of the stolen data.",
-      "why_it_matters": "This massive exposure of customer PII presents serious security and phishing risks for millions of users.",
-      "item_ids": [
-        "d87582881f1d208119da9c4cb11a627d",
-        "da0ca818bce3561356ec2ac45ddf77d2",
-        "abdbab6fadab313d2b2093b95faed67a"
-      ],
-      "primary_url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-      "first_shown": "2026-12-07T15:01:47.537305Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
+      "last_shown": "2026-12-08T02:01:48.437583Z"
     },
     {
       "id": "7ef0c29aed27edb2318666ebd114d0a0",
-      "title": "TeamViewer Warns of Critical RCE Vulnerability Chain",
-      "summary": "TeamViewer has issued urgent security updates to patch a max-severity CVSS 10.0 vulnerability chain. Security researchers and the company are urging immediate patching to prevent remote code execution attacks.",
-      "why_it_matters": "Attackers can achieve remote code execution on unpatched systems running widely deployed remote access software, creating a severe enterprise risk.",
+      "title": "TeamViewer Issues Urgent Patches for Critical Remote Code Execution Flaw",
+      "summary": "TeamViewer released security updates for all supported platforms addressing a critical CVSS 10.0 vulnerability chain allowing remote code execution. Security agencies and researchers urge immediate patching before exploits emerge.",
+      "why_it_matters": "Critical RCE vulnerabilities in remote access infrastructure create severe enterprise exposure if left unpatched.",
       "item_ids": [
         "7ef0c29aed27edb2318666ebd114d0a0",
         "001b2b2acaff00550a38802003f6f22a",
@@ -32771,26 +32901,39 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-07T13:01:50.420459Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
+      "last_shown": "2026-12-08T02:01:48.437583Z"
     },
     {
       "id": "7daa256ae9cbd9ab7f9b9a1229b579f2",
-      "title": "Microsoft Warns of Zero-Day Exchange Server Flaw under Attack",
-      "summary": "Microsoft has shared mitigations for a critical zero-day vulnerability in on-premises Microsoft Exchange Server webmail interfaces. The flaw is actively exploited in cross-site scripting attacks targeting Outlook Web Access users.",
-      "why_it_matters": "Active exploitation of unpatched on-premises Exchange servers exposes enterprise email infrastructure to compromise.",
+      "title": "Microsoft Warns of Critical Exchange Server Zero-Day Exploited in Attacks",
+      "summary": "Microsoft disclosed that a zero-day vulnerability in Outlook Web Access for on-premises Exchange servers is under active attack. Mitigations have been shared while patches are pending.",
+      "why_it_matters": "Active zero-days in enterprise email servers require immediate emergency mitigation to prevent remote compromise.",
       "item_ids": [
         "7daa256ae9cbd9ab7f9b9a1229b579f2",
         "29f17c4c7d01af5d76ed356556413e1a"
       ],
       "primary_url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
       "first_shown": "2026-12-07T07:01:43.722256Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
+      "last_shown": "2026-12-08T02:01:48.437583Z"
+    },
+    {
+      "id": "e367ed41e38e5531fb7057ef420ab513",
+      "title": "The New York Times to Acquire Letterboxd for $330 Million",
+      "summary": "The New York Times is acquiring film-tracking and discussion platform Letterboxd for $330 million. Letterboxd will remain free to access with paid subscription options.",
+      "why_it_matters": null,
+      "item_ids": [
+        "e367ed41e38e5531fb7057ef420ab513",
+        "e5d4dcc990da8c338c7f1d9ed297440d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T14:01:48.076601Z",
+      "last_shown": "2026-12-08T02:01:48.437583Z"
     },
     {
       "id": "3b7d7dd97fe9e33cc896294a99502170",
-      "title": "LG Energy Solution Cyberattack Disrupts Global Manufacturing",
-      "summary": "LG Energy Solution suspended production at all its global manufacturing facilities following a cyberattack over the weekend. The battery supplier has since begun restarting partial operations across several facilities while investigations continue.",
-      "why_it_matters": "Supply chain disruptions at a major global battery supplier impact production schedules for major automotive and tech clients.",
+      "title": "LG Energy Solution Suspends Global Production Following Cyberattack",
+      "summary": "LG Energy Solution suspended manufacturing operations across its global facilities following a cyberattack over the weekend. The company has since resumed partial production at several facilities while investigating the incident.",
+      "why_it_matters": "Supply chain disruptions at major hardware manufacturers can impact server and hardware availability for cloud and infrastructure deployments.",
       "item_ids": [
         "3b7d7dd97fe9e33cc896294a99502170",
         "6236001a8f828a56f34590598707f884",
@@ -32798,26 +32941,28 @@
       ],
       "primary_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
       "first_shown": "2026-12-07T14:01:48.076601Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
+      "last_shown": "2026-12-08T02:01:48.437583Z"
     },
     {
-      "id": "e367ed41e38e5531fb7057ef420ab513",
-      "title": "The New York Times Acquires Letterboxd for $330 Million",
-      "summary": "The New York Times is acquiring the film discussion and tracking platform Letterboxd for $330 million. Letterboxd will remain free to access with its existing paid subscription options.",
-      "why_it_matters": "A major media publisher is expanding its digital portfolio by acquiring a dominant social platform for film enthusiasts.",
+      "id": "42e39718a8c93ff859f7b71bb29dbd91",
+      "title": "DoorDash Data Breach Exposes Millions of User Records",
+      "summary": "A data breach at DoorDash exposed hundreds of millions of user email addresses, names, home addresses, and phone numbers. Notification services such as Have I Been Pwned have received copies of the stolen data.",
+      "why_it_matters": "Massive credential and personal data leaks increase risks of targeted phishing attacks against developers and enterprise users.",
       "item_ids": [
-        "e367ed41e38e5531fb7057ef420ab513",
-        "e5d4dcc990da8c338c7f1d9ed297440d"
+        "42e39718a8c93ff859f7b71bb29dbd91",
+        "d87582881f1d208119da9c4cb11a627d",
+        "da0ca818bce3561356ec2ac45ddf77d2",
+        "abdbab6fadab313d2b2093b95faed67a"
       ],
-      "primary_url": null,
-      "first_shown": "2026-12-07T14:01:48.076601Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
+      "primary_url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "first_shown": "2026-12-07T15:01:47.537305Z",
+      "last_shown": "2026-12-08T02:01:48.437583Z"
     },
     {
       "id": "f476fb7d1b9920461a2f7f743432cae5",
-      "title": "Cohere Launches Transcribe 2 Open-Weight Speech Recognition Models",
-      "summary": "Cohere has released the Transcribe 2 family of speech-to-text models under the Apache 2.0 license, featuring full-sized and nano variants. The open-weight release also includes built-in speech cleaning capabilities suitable for dictation.",
-      "why_it_matters": "Provides developers with new, highly capable open-weight speech recognition models for local or custom transcription workflows.",
+      "title": "Cohere Updates Open-Weight Transcribe 2 Speech Recognition Models",
+      "summary": "Cohere released its Transcribe 2 family of speech-to-text models under the Apache 2.0 license, featuring a full-sized variant and a nano version. The models include a speech-cleaning mode suitable for dictation tasks.",
+      "why_it_matters": "Open-weight speech models provide developers with local transcription capabilities and flexible integration options.",
       "item_ids": [
         "f476fb7d1b9920461a2f7f743432cae5",
         "48428856b71a78112e6becb401cd59a9",
@@ -32825,8 +32970,50 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-07T22:01:51.017141Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
+      "last_shown": "2026-12-08T02:01:48.437583Z"
     },
+    {
+      "id": "bacc738ac3d36f48a6fb0ec41e0469e6",
+      "title": "Unprivileged Linux TCP Port Hijack Vulnerability Disclosed",
+      "summary": "A vulnerability tracked in Linux kernels allows unprivileged users to hijack TCP ports. Researchers and security writeups detail the flaw affecting modern kernel versions.",
+      "why_it_matters": "Kernel-level networking flaws pose severe security risks to multi-tenant server infrastructure and containerized environments.",
+      "item_ids": [
+        "bacc738ac3d36f48a6fb0ec41e0469e6",
+        "507fbcf457f25fe206edbe7d23030608"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-08T02:01:48.437583Z",
+      "last_shown": "2026-12-08T02:01:48.437583Z"
+    },
+    {
+      "id": "54ea3c5cf5d8e5751232fd2c72222193",
+      "title": "Wing and DoorDash Expand Drone Delivery Partnership to 50 Communities",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership to 50 communities across 10 major U.S. metropolitan areas in 2027. The companies are scaling up operations following previous rollouts.",
+      "why_it_matters": null,
+      "item_ids": [
+        "54ea3c5cf5d8e5751232fd2c72222193",
+        "a303017c68a6fb09df58dd86dba4878f"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T21:01:56.369382Z",
+      "last_shown": "2026-12-08T02:01:48.437583Z"
+    },
+    {
+      "id": "b2353210ac51be13c22e329c8173b6bc",
+      "title": "Reddit Rolls Out Global Age Prediction and Restrictions for Teens",
+      "summary": "Reddit is deploying age prediction technology globally to enforce restrictions for users estimated to be between 13 and 17 years old. The updates block access to mature content and restrict public profiles, followers, and chat functionality.",
+      "why_it_matters": null,
+      "item_ids": [
+        "b2353210ac51be13c22e329c8173b6bc",
+        "87f45cec881829537880ef2b03abd23e",
+        "3a5a32946c5f0dec91dfb1e6b5a57f5a"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-07T18:01:48.430551Z",
+      "last_shown": "2026-12-08T02:01:48.437583Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "07f33ced338bd143c137b34a320a1889",
       "title": "Retatrutide Confirmed Most Powerful Obesity Drug Yet in Trials",
@@ -32853,21 +33040,6 @@
       "first_shown": "2026-12-08T00:01:50.369830Z",
       "last_shown": "2026-12-08T01:02:01.598319Z"
     },
-    {
-      "id": "54ea3c5cf5d8e5751232fd2c72222193",
-      "title": "Wing and DoorDash Expand Drone Delivery to 50 Communities",
-      "summary": "Alphabet's Wing and DoorDash are expanding their drone delivery partnership to 50 communities across 10 major U.S. metropolitan areas in 2027. The rollout marks a significant push into mainstream drone logistics.",
-      "why_it_matters": null,
-      "item_ids": [
-        "54ea3c5cf5d8e5751232fd2c72222193",
-        "a303017c68a6fb09df58dd86dba4878f"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-07T21:01:56.369382Z",
-      "last_shown": "2026-12-08T01:02:01.598319Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "ecd65afc6195043488d182b9cc1a1895",
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -32930,20 +33102,6 @@
       "last_shown": "2026-12-07T21:01:56.369382Z"
     },
     {
-      "id": "b2353210ac51be13c22e329c8173b6bc",
-      "title": "Reddit Rolls Out Global Age Prediction Tech and Teen Restrictions",
-      "summary": "Reddit is globally rolling out age prediction technology to enforce age-appropriate features and restrict users estimated to be between 13 and 17 years old. The platform is blocking access to mature content, disabling public profiles and followers, and restricting chat requests for teens.",
-      "why_it_matters": "Global rollout of mandatory age estimation algorithms changes platform compliance and user data handling requirements.",
-      "item_ids": [
-        "b2353210ac51be13c22e329c8173b6bc",
-        "87f45cec881829537880ef2b03abd23e",
-        "3a5a32946c5f0dec91dfb1e6b5a57f5a"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-07T18:01:48.430551Z",
-      "last_shown": "2026-12-07T20:01:54.249012Z"
-    },
-    {
       "id": "ed98c16f3a40a4fbe7bbe0fbaddaa464",
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "summary": null,
@@ -32977,18 +33135,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-07T11:01:49.883940Z",
-      "last_shown": "2026-12-07T17:01:52.865160Z"
-    },
-    {
-      "id": "e0c0ef3c4cfdd9b3641a10f48bb10f99",
-      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-      "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
-      "why_it_matters": "Reports indicate potential supply chain compromise risks involving HashiCorp keys, prompting warnings for Terraform and Vault users.",
-      "item_ids": [
-        "e0c0ef3c4cfdd9b3641a10f48bb10f99"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-07T15:01:47.537305Z",
       "last_shown": "2026-12-07T17:01:52.865160Z"
     }
   ]
