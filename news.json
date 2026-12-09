@@ -1,6 +1,114 @@
 {
-  "generated_at": "2026-12-09T12:04:23.797713Z",
+  "generated_at": "2026-12-09T13:01:57.833965Z",
   "items": [
+    {
+      "id": "fc9b3823c6ef46055b3aaad8d7bc4530",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+      "published_at": "2026-12-09T12:40:00Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "a080649faea35e93370b2fee07df58ae",
+      "title": "This elevator is headed for a kernel panic",
+      "url": "https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Who needs adverts when there's a boot problem to diagnose?",
+      "published_at": "2026-12-09T12:33:00Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "e16aee906ed3e169f6b19f9a6641995a",
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "summary": "Spotify is proposing structural changes that may impact 250 roles next year",
+      "published_at": "2026-12-09T12:15:01Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "1b74fbd778a3329cfde778846b1d1b78",
+      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
+      "url": "https://www.wired.com/story/best-motorola-phones/",
+      "source_id": "wired",
+      "source_name": "Wired",
+      "category": "tech",
+      "summary": "Motorola phones may seem old-school, but they come in fun colors and run the gamut from flagship specs and flip phones to budget bargains.",
+      "published_at": "2026-12-09T12:15:00Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "a8d816db03644af70934c003bd64538b",
+      "title": "UK plans new powers to keep suspected hackers on a tight leash",
+      "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+      "published_at": "2026-12-09T12:01:23Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "1cc290f9ca4fba860ff3bb31b0681522",
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+      "source_id": "ars-technica",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "summary": "And what do you need if you want to join in on the fun?",
+      "published_at": "2026-12-09T12:00:04Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/#comments",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
     {
       "id": "bde0316f9aa79b7461e776723fab0739",
       "title": "Oof, tech really got expensive this year",
@@ -15,7 +123,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -33,9 +141,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "309eed3ca8e4fbf58fd166465488d4a1",
@@ -51,9 +159,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "f72cb969e09edede64a021ae8f13e955",
@@ -69,7 +177,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -87,9 +195,27 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "de8505b7747f82ad29291dcf5dd19ba7",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "published_at": "2026-12-09T11:56:28Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "647b271fd07ac07f69589f9dc32e5d26",
@@ -123,7 +249,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -141,7 +267,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -159,9 +285,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "105c9ca5320d831ab0df758ead1caf37",
@@ -177,7 +303,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -195,9 +321,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "08c61d8c19ab3b79a9db85295a93734e",
@@ -213,9 +339,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "4a92b6dfbb2eb603d929b82e56a2438c",
@@ -231,9 +357,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 5
     },
     {
       "id": "f9c9b59023130a7407e6621f7185dd82",
@@ -249,9 +375,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "7f1df05b8b45193d9598b7ca22e74e17",
@@ -285,9 +411,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
-      "review": "pending",
-      "importance": null
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "a16e639f1affe77aa146b53a01261384",
@@ -303,7 +429,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -375,7 +501,7 @@
       "points": 19,
       "comments": 24,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -413,7 +539,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2325c397b28297e42d271a67fbe70c0c",
@@ -570,8 +696,8 @@
       "published_at": "2026-12-09T08:25:08Z",
       "fetched_at": "2026-12-09T10:01:45.824213Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50820041",
-      "points": 23,
-      "comments": 17,
+      "points": 27,
+      "comments": 23,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -629,7 +755,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "62de44c540710f347442daecf90925e5",
@@ -647,7 +773,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "97bfc3d86f639d02f155895e4fa1a205",
@@ -701,7 +827,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "201b223e7e4f8de9b1cd5f6309d04f1c",
@@ -930,12 +1056,12 @@
       "published_at": "2026-12-09T05:08:06Z",
       "fetched_at": "2026-12-09T07:01:53.126828Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50818663",
-      "points": 174,
-      "comments": 80,
+      "points": 210,
+      "comments": 92,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "45946d6f9cdb3aebbdf5d55f0b265351",
@@ -971,7 +1097,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e7142f5e9169621d5624e37d5c5ac670",
@@ -984,7 +1110,7 @@
       "published_at": "2026-12-09T04:05:02Z",
       "fetched_at": "2026-12-09T06:01:47.505391Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50818260",
-      "points": 67,
+      "points": 72,
       "comments": 5,
       "engineering": false,
       "blog": false,
@@ -1020,8 +1146,8 @@
       "published_at": "2026-12-09T03:59:54Z",
       "fetched_at": "2026-12-09T07:01:53.126828Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50818230",
-      "points": 79,
-      "comments": 7,
+      "points": 99,
+      "comments": 10,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1074,8 +1200,8 @@
       "published_at": "2026-12-09T03:30:24Z",
       "fetched_at": "2026-12-09T04:01:58.396745Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50818064",
-      "points": 407,
-      "comments": 122,
+      "points": 451,
+      "comments": 127,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1097,7 +1223,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b2b200af083fc558b92a232db207d726",
@@ -1169,7 +1295,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3964d60590bc88fa1001fb79f5b439e8",
@@ -1259,7 +1385,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "00be021ec0959a42fd5179ebcb3eca4f",
@@ -1475,7 +1601,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "da747770fa0941c385a4a24ae4941a6b",
@@ -1529,7 +1655,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "0fafda0aed71b0f95c8eac2985b46adb",
@@ -1619,7 +1745,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "5cf9d8fbdf1a5a1b073735260aded84e",
@@ -1668,12 +1794,12 @@
       "published_at": "2026-12-08T20:39:37Z",
       "fetched_at": "2026-12-09T01:01:45.848260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50814250",
-      "points": 202,
-      "comments": 61,
+      "points": 213,
+      "comments": 65,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e543994af5d79bd1f6c33397af0e87e5",
@@ -1709,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "050153a5c40b655192bbb1279e3eaba8",
@@ -1776,10 +1902,10 @@
       "published_at": "2026-12-08T20:18:14Z",
       "fetched_at": "2026-12-09T12:01:45.018237Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50813949",
-      "points": 11,
-      "comments": 1,
+      "points": 20,
+      "comments": 3,
       "engineering": false,
-      "blog": null,
+      "blog": false,
       "review": "pending",
       "importance": null
     },
@@ -1853,7 +1979,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "8d5e00338e0e72ac199c3eecf3375d1c",
@@ -1925,7 +2051,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9d2c0c4a73087ce89cf064114e1cd5fc",
@@ -1979,7 +2105,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "24af69f8e8e7c099f2ccf7416ee3a5f9",
@@ -2015,7 +2141,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b3fca242cd205a38b81dc94e6eede140",
@@ -2064,12 +2190,12 @@
       "published_at": "2026-12-08T19:19:10Z",
       "fetched_at": "2026-12-08T20:01:47.153731Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50813095",
-      "points": 431,
-      "comments": 100,
+      "points": 438,
+      "comments": 104,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "4ba79bdece16582b06441053671ec3b6",
@@ -2087,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "d98915d8786a2c10403fe943c7bf57d9",
@@ -2339,7 +2465,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a5d72b24af129a8a4e31f888857fe2a7",
@@ -2352,8 +2478,8 @@
       "published_at": "2026-12-08T18:25:27Z",
       "fetched_at": "2026-12-09T05:01:58.421045Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50812260",
-      "points": 198,
-      "comments": 432,
+      "points": 231,
+      "comments": 503,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2411,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "512d26b4844e977662bd768141ff5ccc",
@@ -2429,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "335371d2cfa9f8f20404cdac82262d30",
@@ -2501,7 +2627,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "db05ce6717cbecc4e9d929439da37490",
@@ -2535,7 +2661,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2627,7 +2753,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6f2105f8be2774f05352bf34541e6dd8",
@@ -2676,8 +2802,8 @@
       "published_at": "2026-12-08T17:19:39Z",
       "fetched_at": "2026-12-08T21:01:45.268195Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50811208",
-      "points": 190,
-      "comments": 180,
+      "points": 196,
+      "comments": 192,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2730,8 +2856,8 @@
       "published_at": "2026-12-08T17:03:55Z",
       "fetched_at": "2026-12-08T18:01:50.699352Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50810966",
-      "points": 1118,
-      "comments": 517,
+      "points": 1135,
+      "comments": 523,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2766,8 +2892,8 @@
       "published_at": "2026-12-08T17:00:16Z",
       "fetched_at": "2026-12-08T18:01:50.699352Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50810899",
-      "points": 493,
-      "comments": 167,
+      "points": 509,
+      "comments": 169,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2861,7 +2987,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "324276896c48962bced7604792b9c0cc",
@@ -3018,8 +3144,8 @@
       "published_at": "2026-12-08T16:36:12Z",
       "fetched_at": "2026-12-08T18:01:50.699352Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50810573",
-      "points": 278,
-      "comments": 98,
+      "points": 288,
+      "comments": 103,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3131,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "289963b2e460a8e6a301225e6ae2ebd3",
@@ -3149,7 +3275,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "18c8298bcf5588d03e093499e8b6ff75",
@@ -3167,7 +3293,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "bb01cc16fb48565e99dc22630a8d6167",
@@ -3180,8 +3306,8 @@
       "published_at": "2026-12-08T16:04:57Z",
       "fetched_at": "2026-12-08T17:01:45.250992Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50810109",
-      "points": 164,
-      "comments": 128,
+      "points": 167,
+      "comments": 133,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3203,7 +3329,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "491d14ad95d25579f3de6a0fdb111689",
@@ -3257,7 +3383,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "52aee80c7d31b980ae4aa714f1484d35",
@@ -3365,7 +3491,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ed80aafa28a2b9936ad760324348f6bd",
@@ -3383,7 +3509,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "77e62a4110a8743dcb24fcc99bcafe54",
@@ -3437,7 +3563,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ca5279abf8e3aa79ee595fbdb7a6787e",
@@ -3612,8 +3738,8 @@
       "published_at": "2026-12-08T14:37:00Z",
       "fetched_at": "2026-12-08T15:01:48.369285Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50809071",
-      "points": 909,
-      "comments": 592,
+      "points": 926,
+      "comments": 599,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3684,8 +3810,8 @@
       "published_at": "2026-12-08T14:25:02Z",
       "fetched_at": "2026-12-08T17:01:45.250992Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50808749",
-      "points": 933,
-      "comments": 514,
+      "points": 961,
+      "comments": 525,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3761,7 +3887,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0e78f47963e2954668bb75b74b17859d",
@@ -3869,7 +3995,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "9c383e7e8a7df31f47470aec821dddad",
@@ -3923,7 +4049,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d7793b7f055fb87e37d8c36f22297a3e",
@@ -3995,7 +4121,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "d8471c5e3f48d0dab9e9921a55b0046d",
@@ -4013,7 +4139,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "45d6aeb11de33ed7639e0e6e2cd82ac3",
@@ -4031,7 +4157,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "18667ac163fcf4ae11eb0f73a60bd800",
@@ -4157,7 +4283,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "0458bc4bc6c1a3a3edb87b6f9a30d5c9",
@@ -4314,8 +4440,8 @@
       "published_at": "2026-12-08T11:43:29Z",
       "fetched_at": "2026-12-08T13:01:45.652352Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50806994",
-      "points": 384,
-      "comments": 339,
+      "points": 408,
+      "comments": 359,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -4463,7 +4589,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "331e6b2735647d3c8de7dff34d0a731f",
@@ -4661,7 +4787,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "dc8ce9a74ae4f1c6b00bdc0b603f1c2a",
@@ -4803,7 +4929,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -4859,7 +4985,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "38faaecc3ef2a521d2400185735e8bb2",
@@ -4877,7 +5003,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "7f02165ecb4153ad580c4acddc9fe226",
@@ -4949,7 +5075,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "bdc1f587915a79bfbd22b400ab6e6f04",
@@ -5222,6 +5348,24 @@
       "importance": null
     },
     {
+      "id": "a23a3389536f28dd2155f7e9c4df6df5",
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-08T05:33:10Z",
+      "fetched_at": "2026-12-09T13:01:57.833965Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50804628",
+      "points": 191,
+      "comments": 73,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
       "id": "ae0b45314afa7822cd1288864358909c",
       "title": "The Stacks: How Far Can an Instruction See?",
       "url": "https://speakinginswift.substack.com/p/the-stacks-how-far-can-an-instruction",
@@ -5309,7 +5453,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "aecb16c6ff86ffc5f7e4848b98c95021",
@@ -5345,7 +5489,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b442fd498d0e2815e363c6140bded9f9",
@@ -23906,186 +24050,6 @@
       "importance": 3
     },
     {
-      "id": "28e90a8d1730f56adc41d07e336d7b69",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "published_at": "2026-12-02T13:01:50Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "2d69b369c3d794707d2d2b8b797678a0",
-      "title": "You can now hail a robotaxi through Uber in Las Vegas",
-      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
-      "published_at": "2026-12-02T13:00:22Z",
-      "fetched_at": "2026-12-02T14:01:54.094254Z",
-      "discussion_url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "a0d8a3a6912c79a77346fd2ac13c60ed",
-      "title": "Spotify Wrapped 2026 ships you with your favorite artists",
-      "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. Some of the new additions […]",
-      "published_at": "2026-12-02T13:00:00Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "8aa7ddafd90c6cbbaf8d014490beb5dc",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "published_at": "2026-12-02T13:00:00Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "e9bd95102d08c03b915691fed557e249",
-      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-      "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
-      "published_at": "2026-12-02T13:00:00Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "e548a433e3c7788b79b9bcdead4b036d",
-      "title": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "published_at": "2026-12-02T13:00:00Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "1798f3f5f648b92557acfb422c8369b2",
-      "title": "Lego will soon let you buy a single Smart Brick for $30",
-      "url": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pokémon partnerships. Spare Smart Bricks will cost $29.99 […]",
-      "published_at": "2026-12-02T12:44:16Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "02a95ebdac54d8e57c9419e855822a9c",
-      "title": "Rival hackers put BreachForums on the wrong side of a data dump",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "More than 711,000 email addresses exposed, including registered users' details plus information shared in posts and private messages",
-      "published_at": "2026-12-02T12:43:00Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "13a4faa3da60dda216d1c320a17d224c",
-      "title": "Don't Trust People Who Talk Like This",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-02T12:37:23Z",
-      "fetched_at": "2026-12-02T14:01:54.094254Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50728302",
-      "points": 696,
-      "comments": 326,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "e50fc56ffb3755a82376d8d188cac694",
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
-      "published_at": "2026-12-02T12:27:57Z",
-      "fetched_at": "2026-12-02T13:02:03.541633Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
       "id": "8363d5ccb77b4958d7af4401a34678f4",
       "title": "Advent of microarchitecture",
       "url": "https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc",
@@ -32980,71 +32944,80 @@
   ],
   "top_stories": [
     {
+      "id": "4a92b6dfbb2eb603d929b82e56a2438c",
+      "title": "Critical ASP.NET NemesIIS flaw triggers active exploitation",
+      "summary": "A critical security flaw impacting classic ASP.NET and Microsoft IIS, dubbed NemesIIS, allows unauthenticated attackers to execute remote code via a single HTTP request. The vulnerability is already witnessing active exploitation efforts in the wild.",
+      "why_it_matters": "This severe unauthenticated RCE vulnerability requires immediate patching to prevent server compromise.",
+      "item_ids": [
+        "4a92b6dfbb2eb603d929b82e56a2438c",
+        "8d350cabeaf23e19073717cad2cc6971",
+        "62de44c540710f347442daecf90925e5"
+      ],
+      "primary_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "first_shown": "2026-12-09T13:01:57.833965Z",
+      "last_shown": "2026-12-09T13:01:57.833965Z"
+    },
+    {
       "id": "97bfc3d86f639d02f155895e4fa1a205",
-      "title": "Microsoft December 2026 Patch Tuesday fixes record 1,300+ flaws",
-      "summary": "Microsoft has released its December 2026 Patch Tuesday updates, addressing over 1,300 security flaws across Windows and other software. The record-setting release includes fixes for multiple zero-day vulnerabilities actively exploited in attacks.",
-      "why_it_matters": "Administrators must urgently apply these security patches to protect enterprise networks from actively exploited zero-day vulnerabilities.",
+      "title": "Microsoft releases record December 2026 Patch Tuesday updates",
+      "summary": "Microsoft has issued its December 2026 security updates addressing a record number of vulnerabilities, including multiple zero-days and publicly known flaws actively exploited in attacks.",
+      "why_it_matters": "Administrators must prioritize these extensive security updates to protect Windows environments from active zero-day exploits.",
       "item_ids": [
         "97bfc3d86f639d02f155895e4fa1a205",
         "b2b200af083fc558b92a232db207d726",
-        "677dfff38cc22e7d807b80b54118463b",
-        "7b17986b875c55871ec4f8558e5ecf43",
-        "a7c9d787fa90f10998ef8f5b9668e1fc"
+        "7b17986b875c55871ec4f8558e5ecf43"
       ],
-      "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961",
+      "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
       "first_shown": "2026-12-09T00:01:48.771220Z",
-      "last_shown": "2026-12-09T12:04:23.797713Z"
+      "last_shown": "2026-12-09T13:01:57.833965Z"
+    },
+    {
+      "id": "e16aee906ed3e169f6b19f9a6641995a",
+      "title": "Spotify lays off 400 employees in restructuring",
+      "summary": "Spotify is cutting roughly 400 employees, representing about 5 percent of its global workforce, as part of a broad restructuring exercise. An additional 250 employees could potentially lose their roles next year.",
+      "why_it_matters": "Major tech workforce reductions impact industry employment trends and organizational engineering capacity.",
+      "item_ids": [
+        "e16aee906ed3e169f6b19f9a6641995a",
+        "95266be2dceb092124deb136f6b4b82a"
+      ],
+      "primary_url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes",
+      "first_shown": "2026-12-09T13:01:57.833965Z",
+      "last_shown": "2026-12-09T13:01:57.833965Z"
+    },
+    {
+      "id": "1a63b7999b7420b3477af7a13eba71c9",
+      "title": "SAP patches maximum-severity vulnerabilities in enterprise software",
+      "summary": "SAP has released its December security updates addressing multiple vulnerabilities, including maximum-severity issues affecting Commerce Cloud software and the Kyma API Gateway that require no login to exploit.",
+      "why_it_matters": "Critical enterprise software flaws require urgent remediation to prevent unauthenticated remote compromises.",
+      "item_ids": [
+        "1a63b7999b7420b3477af7a13eba71c9",
+        "35857a6ac9b1be58884850bb8dce4c0d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-09T13:01:57.833965Z",
+      "last_shown": "2026-12-09T13:01:57.833965Z"
     },
     {
       "id": "45946d6f9cdb3aebbdf5d55f0b265351",
-      "title": "Anthropic updates usage policy to ban Claude from breaking cryptography",
-      "summary": "Anthropic has updated its usage policy to prohibit using Claude AI models to develop new or improved methods for breaking widely used cryptography or solving underlying mathematical problems. The company has introduced new safeguards following growing concerns over cryptanalysis risks.",
-      "why_it_matters": "This policy change directly restricts how security researchers and engineers can utilize frontier AI models for cryptographic testing and vulnerability research.",
+      "title": "Anthropic updates usage policy to restrict cryptography break research",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prohibit using its Claude AI models to develop novel or improved methods for breaking widely used cryptography. The policy change aims to prevent AI-assisted cryptanalysis threats.",
+      "why_it_matters": "Restrictions on AI capabilities alter how security researchers and automated tools can approach vulnerability assessment.",
       "item_ids": [
         "45946d6f9cdb3aebbdf5d55f0b265351",
+        "6248fc6ca1a96f2e8eca6a70a0a97760",
         "fb4de3cda1facccf0726b723af5497f9",
         "da747770fa0941c385a4a24ae4941a6b",
-        "d1e00fde7c61dbc0b29257ad81acd38e",
-        "4ba79bdece16582b06441053671ec3b6"
+        "d1e00fde7c61dbc0b29257ad81acd38e"
       ],
       "primary_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
       "first_shown": "2026-12-08T22:01:57.355989Z",
-      "last_shown": "2026-12-09T12:04:23.797713Z"
-    },
-    {
-      "id": "2783a88eb3a580a2219e3c0ca61f9121",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "summary": "Fortra has taken its Cobalt Strike download server offline and revoked all current license keys following an AI-driven cybersecurity incident. The security firm insists customer data remains safe despite the blanket license revocation.",
-      "why_it_matters": "Security teams relying on Cobalt Strike must address the unexpected license revocation and investigate the impact on their operational toolchains.",
-      "item_ids": [
-        "2783a88eb3a580a2219e3c0ca61f9121",
-        "b96fa0cabce7b7f792df6b75a7def72b",
-        "7f02165ecb4153ad580c4acddc9fe226"
-      ],
-      "primary_url": "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974",
-      "first_shown": "2026-12-08T08:01:46.385838Z",
-      "last_shown": "2026-12-09T12:04:23.797713Z"
-    },
-    {
-      "id": "aeeb706db00c32efd32e4fab917537f1",
-      "title": "US charges three men with smuggling Nvidia GPUs to China",
-      "summary": "The US Department of Justice has charged three men with violating export control laws by procuring and diverting Nvidia GPU-equipped servers to China via Megaspeed. The case highlights ongoing enforcement actions against illicit export networks.",
-      "why_it_matters": "This crackdown underscores strict regulatory enforcement on hardware export controls affecting high-performance AI chips.",
-      "item_ids": [
-        "aeeb706db00c32efd32e4fab917537f1",
-        "24af69f8e8e7c099f2ccf7416ee3a5f9",
-        "a65b0549ccfce91c6f1b8f563481dbc2",
-        "c42c43ab0804617ca59a77b733171a5b"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-08T20:01:47.153731Z",
-      "last_shown": "2026-12-09T12:04:23.797713Z"
+      "last_shown": "2026-12-09T13:01:57.833965Z"
     },
     {
       "id": "d8a3bcbb74be11569668dab5144ea0f3",
-      "title": "New York Times sues SpaceX over Grok AI training data",
-      "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX, alleging the company unlawfully used its copyrighted news articles to train and operate its Grok AI chatbot. The publisher is seeking the destruction of all Grok models trained on its articles.",
-      "why_it_matters": "This ongoing legal battle over copyright infringement in AI training sets crucial legal precedents for machine learning data ingestion.",
+      "title": "The New York Times sues SpaceX over Grok AI training data",
+      "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX, alleging that the company unlawfully used its copyrighted news articles to train its AI chatbot Grok without authorization.",
+      "why_it_matters": "Copyright litigation against AI model creators sets legal precedents for training data usage and web scraping.",
       "item_ids": [
         "d8a3bcbb74be11569668dab5144ea0f3",
         "ca5279abf8e3aa79ee595fbdb7a6787e",
@@ -33052,13 +33025,13 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-08T17:01:45.250992Z",
-      "last_shown": "2026-12-09T12:04:23.797713Z"
+      "last_shown": "2026-12-09T13:01:57.833965Z"
     },
     {
       "id": "5f51490d7b9fc22e09eb5832c0e66795",
-      "title": "Google unveils Nano Banana 3 image model with layers and transparency",
-      "summary": "Google has announced Nano Banana 3, its newest image model rolling out across the Gemini ecosystem and Search. The model introduces enhanced object differentiation, non-destructive layer editing, and custom style generation.",
-      "why_it_matters": "Developers and designers gain advanced multimodal image generation and editing capabilities integrated directly into Google's developer platforms.",
+      "title": "Google unveils Nano Banana 3 image generation model",
+      "summary": "Google has announced Nano Banana 3, its latest image generation model featuring enhanced object differentiation, layer support for non-destructive editing, and custom style creation. The model is rolling out across the Gemini ecosystem and Search.",
+      "why_it_matters": "New foundational generative image models offer developers and users advanced programmatic editing and integration options.",
       "item_ids": [
         "5f51490d7b9fc22e09eb5832c0e66795",
         "438d7d60b82291d4e512fa9d3a5c820e",
@@ -33068,8 +33041,53 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-08T18:01:50.699352Z",
-      "last_shown": "2026-12-09T12:04:23.797713Z"
+      "last_shown": "2026-12-09T13:01:57.833965Z"
     },
+    {
+      "id": "2783a88eb3a580a2219e3c0ca61f9121",
+      "title": "Fortra revokes Cobalt Strike licenses after cyberattack",
+      "summary": "Fortra has revoked all current Cobalt Strike license keys and taken its download servers offline following an AI-driven cybersecurity incident. The company insists customer data remains safe despite the blanket license revocation.",
+      "why_it_matters": "Sudden invalidation of security testing tool licenses disrupts authorized red team operations and incident response frameworks.",
+      "item_ids": [
+        "2783a88eb3a580a2219e3c0ca61f9121",
+        "b96fa0cabce7b7f792df6b75a7def72b",
+        "7f02165ecb4153ad580c4acddc9fe226"
+      ],
+      "primary_url": "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974",
+      "first_shown": "2026-12-08T08:01:46.385838Z",
+      "last_shown": "2026-12-09T13:01:57.833965Z"
+    },
+    {
+      "id": "b77ccf799424bbf1c008ebb42e08fba7",
+      "title": "Australia Post discloses data breach affecting millions",
+      "summary": "Australia Post has disclosed a major cybersecurity incident after attackers stole personal data belonging to 5 million customers as well as current and former employees.",
+      "why_it_matters": "Large-scale data breaches compromise user privacy and require urgent notification and remediation protocols.",
+      "item_ids": [
+        "b77ccf799424bbf1c008ebb42e08fba7",
+        "422d9d28454419e3f2224a03cd8323e1"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-08T21:01:45.268195Z",
+      "last_shown": "2026-12-09T13:01:57.833965Z"
+    },
+    {
+      "id": "8ccf87847f2cd2915eab441eff32ef63",
+      "title": "DoJ charges men with smuggling Nvidia GPUs to Megaspeed",
+      "summary": "The U.S. Department of Justice has charged three men with smuggling advanced Nvidia AI servers and chips to a company named Megaspeed in violation of export controls. Meanwhile, Samsung announced a major investment in datacenter cooling provider Modexus.",
+      "why_it_matters": "Strict enforcement of hardware export controls and supply chain security impacts infrastructure availability.",
+      "item_ids": [
+        "8ccf87847f2cd2915eab441eff32ef63",
+        "aeeb706db00c32efd32e4fab917537f1",
+        "24af69f8e8e7c099f2ccf7416ee3a5f9",
+        "a65b0549ccfce91c6f1b8f563481dbc2",
+        "c42c43ab0804617ca59a77b733171a5b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-08T20:01:47.153731Z",
+      "last_shown": "2026-12-09T13:01:57.833965Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "b3e567963bd0f5f037a4703737522393",
       "title": "Microsoft executives warn humanity has lost control of AI",
@@ -33125,21 +33143,6 @@
       "primary_url": null,
       "first_shown": "2026-12-09T11:01:52.586694Z",
       "last_shown": "2026-12-09T12:04:23.797713Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "422d9d28454419e3f2224a03cd8323e1",
-      "title": "Australia Post Discloses Data Breach Affecting Millions",
-      "summary": "Australia Post suffered a major cybersecurity incident resulting in the theft of personal data belonging to 5 million customers and hundreds of thousands of current and former employees.",
-      "why_it_matters": "IT and security professionals must review incident response plans when vital public logistics infrastructure suffers massive data leaks.",
-      "item_ids": [
-        "422d9d28454419e3f2224a03cd8323e1",
-        "b77ccf799424bbf1c008ebb42e08fba7"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-08T21:01:45.268195Z",
-      "last_shown": "2026-12-09T10:01:45.824213Z"
     },
     {
       "id": "76e89e295c03d6905c03cd4b387559a1",
@@ -33221,46 +33224,6 @@
       "primary_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
       "first_shown": "2026-12-09T06:01:47.505391Z",
       "last_shown": "2026-12-09T07:01:53.126828Z"
-    },
-    {
-      "id": "7df47e0b56db812bdd3a6b377e44c71e",
-      "title": "Attackers leverage LLM-assisted frameworks to target Apereo CAS servers",
-      "summary": "Threat actors using a large language model-assisted attack framework compromised organizations running the Apereo Central Authentication Service open-source SSO solution. The attacks successfully stole thousands of multi-factor authentication secrets.",
-      "why_it_matters": "Security teams managing single sign-on infrastructure must review logs and secure Apereo CAS instances against automated AI-driven exploits.",
-      "item_ids": [
-        "7df47e0b56db812bdd3a6b377e44c71e",
-        "37fa720edbd4a83ddd0547ed61f51591"
-      ],
-      "primary_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas",
-      "first_shown": "2026-12-09T00:01:48.771220Z",
-      "last_shown": "2026-12-09T05:01:58.421045Z"
-    },
-    {
-      "id": "85d438e20dee05897deb86c869d01b28",
-      "title": "NHN Cloud breached via NVIDIA driver flaws and Linux kernel bug",
-      "summary": "Cloud computing company NHN Cloud confirmed hackers compromised its infrastructure and breached hypervisors by exploiting vulnerabilities in NVIDIA GPU drivers. Meanwhile, security advisories warn of a nine-year-old Linux kernel bug allowing network traffic hijacking.",
-      "why_it_matters": "Infrastructure engineers managing cloud hypervisors and Linux kernels must patch vulnerabilities to prevent remote virtual machine breakouts and network snoop exploits.",
-      "item_ids": [
-        "85d438e20dee05897deb86c869d01b28",
-        "06fcc5f6b6b69615866e2a6fed3fef64",
-        "996221d4d99e1c18c6a0af9df860d431"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-08T22:01:57.355989Z",
-      "last_shown": "2026-12-09T04:01:58.396745Z"
-    },
-    {
-      "id": "3e29b190f46293e0e5fd0796612cf70e",
-      "title": "Meta donates Velox execution engine to the Linux Foundation",
-      "summary": "Meta is releasing its open-source unified data processing execution engine, Velox, to the Linux Foundation. Companies like Google, Microsoft, and Nvidia already use Velox to speed up data processing.",
-      "why_it_matters": "Data engineers working with large-scale analytics engines benefit from a vendor-neutral, community-governed execution standard.",
-      "item_ids": [
-        "3e29b190f46293e0e5fd0796612cf70e",
-        "8db9da9f88d95ee13a617ec877408965"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-08T14:01:49.132092Z",
-      "last_shown": "2026-12-09T04:01:58.396745Z"
     }
   ]
 }
