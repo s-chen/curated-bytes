@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:36:23.893949Z",
+  "generated_at": "2026-12-11T00:02:12.500527Z",
   "items": [
     {
       "id": "59da0b961e45b4d31704fff342ae142b",
@@ -15,7 +15,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -35,7 +35,25 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 3
+    },
+    {
+      "id": "6f373a2d9b62dca778ec25ea9bc01853",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change…",
+      "published_at": "2026-12-10T23:17:18Z",
+      "fetched_at": "2026-12-11T00:02:12.500527Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "1bb200e2b2ebdc26717ad18247c2a4e3",
@@ -53,7 +71,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "c331616a132b5262bb8f628b2197cab1",
@@ -125,7 +143,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2be349a3ff3b5150bf9cfb23db3cd37a",
@@ -143,7 +161,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9383c304544842b74a5be9e092c31971",
@@ -156,8 +174,8 @@
       "published_at": "2026-12-10T22:24:02Z",
       "fetched_at": "2026-12-10T23:02:10.784188Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50845570",
-      "points": 34,
-      "comments": 3,
+      "points": 54,
+      "comments": 10,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -233,7 +251,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "8ecdf40ff4062ce259901c2480dfca88",
@@ -305,7 +323,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "41988f90ab78f0e8627493a66c254704",
@@ -341,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "7a6d07cf13cc791865412071c2818065",
@@ -413,7 +431,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c9e603b2c1cf0306c1d3b8290c827e54",
@@ -431,7 +449,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "dfaa9c48c41bbb72fe8f921f3e913827",
@@ -516,8 +534,8 @@
       "published_at": "2026-12-10T20:48:43Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50844197",
-      "points": 78,
-      "comments": 90,
+      "points": 107,
+      "comments": 113,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -552,8 +570,8 @@
       "published_at": "2026-12-10T20:38:34Z",
       "fetched_at": "2026-12-10T23:02:10.784188Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50844068",
-      "points": 212,
-      "comments": 107,
+      "points": 241,
+      "comments": 128,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -588,8 +606,8 @@
       "published_at": "2026-12-10T20:24:57Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843876",
-      "points": 93,
-      "comments": 45,
+      "points": 110,
+      "comments": 51,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -624,12 +642,12 @@
       "published_at": "2026-12-10T20:13:06Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843712",
-      "points": 299,
-      "comments": 162,
+      "points": 323,
+      "comments": 185,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1d88a73f2fd6099ac444a53a54cc7235",
@@ -660,8 +678,8 @@
       "published_at": "2026-12-10T20:06:35Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843623",
-      "points": 71,
-      "comments": 17,
+      "points": 78,
+      "comments": 18,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -678,8 +696,8 @@
       "published_at": "2026-12-10T20:05:21Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843600",
-      "points": 66,
-      "comments": 35,
+      "points": 77,
+      "comments": 38,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -696,8 +714,8 @@
       "published_at": "2026-12-10T20:01:47Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843521",
-      "points": 214,
-      "comments": 91,
+      "points": 252,
+      "comments": 107,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -737,7 +755,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e4efadf7cbfcd9b78b7f8106f9b1f2aa",
@@ -786,8 +804,8 @@
       "published_at": "2026-12-10T19:46:01Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843262",
-      "points": 45,
-      "comments": 30,
+      "points": 47,
+      "comments": 37,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -804,8 +822,8 @@
       "published_at": "2026-12-10T19:44:36Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843242",
-      "points": 498,
-      "comments": 254,
+      "points": 514,
+      "comments": 271,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -840,8 +858,8 @@
       "published_at": "2026-12-10T19:40:09Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843169",
-      "points": 55,
-      "comments": 37,
+      "points": 62,
+      "comments": 40,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -863,7 +881,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "83b9416c53f0b058897722b45a907b59",
@@ -876,7 +894,7 @@
       "published_at": "2026-12-10T19:39:30Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843159",
-      "points": 53,
+      "points": 63,
       "comments": 10,
       "engineering": false,
       "blog": false,
@@ -894,7 +912,7 @@
       "published_at": "2026-12-10T19:37:37Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50843120",
-      "points": 118,
+      "points": 132,
       "comments": 9,
       "engineering": false,
       "blog": false,
@@ -935,7 +953,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ca83c7f994153f544bdd509371d3e174",
@@ -948,8 +966,8 @@
       "published_at": "2026-12-10T19:17:07Z",
       "fetched_at": "2026-12-10T21:02:15.476942Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50842801",
-      "points": 164,
-      "comments": 133,
+      "points": 180,
+      "comments": 140,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1128,8 +1146,8 @@
       "published_at": "2026-12-10T18:42:38Z",
       "fetched_at": "2026-12-10T19:02:12.154151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50842243",
-      "points": 58,
-      "comments": 22,
+      "points": 60,
+      "comments": 25,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1200,8 +1218,8 @@
       "published_at": "2026-12-10T18:28:53Z",
       "fetched_at": "2026-12-10T23:02:10.784188Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50842081",
-      "points": 128,
-      "comments": 30,
+      "points": 174,
+      "comments": 36,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1218,8 +1236,8 @@
       "published_at": "2026-12-10T18:25:25Z",
       "fetched_at": "2026-12-10T19:02:12.154151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50842022",
-      "points": 315,
-      "comments": 252,
+      "points": 339,
+      "comments": 261,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1385,7 +1403,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "da090da786c3cde8e925df63133536ce",
@@ -1578,8 +1596,8 @@
       "published_at": "2026-12-10T17:17:34Z",
       "fetched_at": "2026-12-10T18:01:49.937092Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50841026",
-      "points": 366,
-      "comments": 209,
+      "points": 383,
+      "comments": 218,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1637,7 +1655,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "fcfd71951120014899fd366dd1281d78",
@@ -1727,7 +1745,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5f4d3a6c8a7cdcfd95e242f751d9dd50",
@@ -1781,7 +1799,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "6ae719175a4cef327c2c0ab0cdf4c0f6",
@@ -1799,7 +1817,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1ac9a811eedc03a1ddd4fe3e5fbcb529",
@@ -1817,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "069bd4e431b364e414c2efded0cb1f66",
@@ -1835,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5578003b87e20b92f3e7e9750e3e4139",
@@ -2105,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "86a502e240106f6e81d6c4d5e0b7cece",
@@ -2339,7 +2357,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "0f81134573e1543d30787cb7bdf3cfaa",
@@ -2375,7 +2393,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "bfb5ec1ece3fce7dedeb33e2ff4a9581",
@@ -2442,8 +2460,8 @@
       "published_at": "2026-12-10T14:04:16Z",
       "fetched_at": "2026-12-10T15:01:53.815295Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50838361",
-      "points": 235,
-      "comments": 36,
+      "points": 259,
+      "comments": 39,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2645,7 +2663,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "33377c22c4704a48e9c4b923e99d481e",
@@ -2699,7 +2717,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "05f28ef0d7dc3a44feb1e572ed249e0a",
@@ -2735,7 +2753,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1d4723c4ad5bf8bc4efbade229b2c856",
@@ -2807,7 +2825,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "d0ac8773233056e2af0624c92fd1354e",
@@ -2897,7 +2915,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "401a12260587525d14a50c4b5126a6bb",
@@ -2969,7 +2987,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "764c557c2ced8ca079b6de18c88f67aa",
@@ -3077,7 +3095,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c05d799de9884488d1705e6114b7454b",
@@ -3239,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "d6fe2703e65049f7e3fafb4073cef70f",
@@ -3509,7 +3527,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "35b2e1ca87c383ee29b4b5850fff763e",
@@ -3653,7 +3671,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "1c7d47ba99fb2a945fea0482e38f2406",
@@ -3671,7 +3689,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2100eeee9249504275d0b19e4fea17b0",
@@ -3959,7 +3977,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 4
     },
     {
       "id": "2162654ce12e51a014e94c2844a84aaa",
@@ -4157,7 +4175,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "2fdf4c247e7093191b039c9e6de649c1",
@@ -4175,7 +4193,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "bc88ae9f3bca87a1d76d311336cef96c",
@@ -4211,7 +4229,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "15eb724af6d98e9d44b755482aa690d5",
@@ -4301,7 +4319,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d15c933ed5976aee87e83f0dd251141f",
@@ -4571,7 +4589,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c30afcbcb7c0980650ed475909d7c277",
@@ -4589,7 +4607,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "7a9e7d8031ffbd0795800b6fccf645fb",
@@ -4769,7 +4787,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4eb92eddefaeac6b410f0cc3e1a28b29",
@@ -4913,7 +4931,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "355bec673517e43192007c4a697efb63",
@@ -5633,7 +5651,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a688f8d8fce07ec6b761f9bec3abff2d",
@@ -5687,7 +5705,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c3bfa9b85cb60168c2b2603dc82754d0",
@@ -5705,7 +5723,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9dc12a29a5ccefafbed7cb8477e707dd",
@@ -24302,42 +24320,6 @@
       "importance": 2
     },
     {
-      "id": "cb0c8bb2fd225ceec643113d37d5cc27",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "tech",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "published_at": "2026-12-04T00:00:00Z",
-      "fetched_at": "2026-12-05T00:01:48.835182Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "b41f08f488b637f02a568688c7ffd5e9",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-04T00:00:00Z",
-      "fetched_at": "2026-12-04T03:01:52.133865Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "ef502be0e766f067fde9bee96a95152b",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
@@ -24352,60 +24334,6 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "d846da4ef8319ac6b94a311f9762e9c0",
-      "title": "NixOS 26.11 released",
-      "url": "https://lwn.net/Articles/1111447/",
-      "source_id": "lwn",
-      "source_name": "LWN.net",
-      "category": "tech",
-      "summary": "Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME 51 and GCC 16.",
-      "published_at": "2026-12-03T23:50:04Z",
-      "fetched_at": "2026-12-04T00:01:55.400994Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "fa968d6e89835a76c4f2e5fdbe4d8be9",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-      "published_at": "2026-12-03T23:49:46Z",
-      "fetched_at": "2026-12-04T00:01:55.400994Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "7f42269e9b6387c9d80c580442119579",
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-03T23:44:49Z",
-      "fetched_at": "2026-12-04T01:02:14.240452Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50754174",
-      "points": 41,
-      "comments": 29,
-      "engineering": false,
-      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -33791,68 +33719,24 @@
   "top_stories": [
     {
       "id": "1bb200e2b2ebdc26717ad18247c2a4e3",
-      "title": "Critical Fortinet FortiManager vulnerability under active exploitation",
-      "summary": "Fortinet has warned that a critical authentication bypass vulnerability in FortiManager and FortiAnalyzer is under active exploitation in the wild. An exposed ransomware staging server has also revealed compromises across hundreds of FortiGate firewalls.",
-      "why_it_matters": "This critical flaw allows unauthenticated remote code execution and exposes corporate networks, requiring immediate patching and security audits.",
+      "title": "Critical Fortinet FortiManager Authentication Bypass Under Active Exploitation",
+      "summary": "Fortinet is warning customers that a critical authentication bypass vulnerability in FortiManager and FortiAnalyzer is under active exploitation in the wild. An exposed ransomware staging server has also revealed threat actor compromises of FortiGate firewalls across multiple countries.",
+      "why_it_matters": "This critical vulnerability allows unauthenticated code execution and is actively exploited, posing an immediate risk to enterprise networks.",
       "item_ids": [
         "1bb200e2b2ebdc26717ad18247c2a4e3",
         "110dc4ad8b3f5f048f04705428a4806d",
         "aaf9649e2113442617166ed23bce5fe5",
         "f205846916c3d6ee798b282ec0f83861"
       ],
-      "primary_url": "https://flare.registration.goldcast.io/webinar/455d7083-811f-4519-9d58-dc5dab4659cd",
+      "primary_url": "https://documentation.wazuh.com/current/getting-started/use-cases/threat-hunting.html",
       "first_shown": "2026-12-10T18:01:49.937092Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
-    },
-    {
-      "id": "84676632b111b373004f81b82c34599a",
-      "title": "Palo Alto Networks warns of actively exploited PAN-OS vulnerabilities",
-      "summary": "Palo Alto Networks has disclosed and warned about high-severity and critical vulnerabilities in its PAN-OS software that are actively targeted in attacks. The flaws can disrupt firewalls and allow attackers to compromise appliance security.",
-      "why_it_matters": "Exploitation of firewall appliances can lead to complete network perimeter compromise, making immediate patches critical for infrastructure security.",
-      "item_ids": [
-        "84676632b111b373004f81b82c34599a",
-        "dc382d588ac4560043b90f3efc5ac92c"
-      ],
-      "primary_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "first_shown": "2026-12-10T18:01:49.937092Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
-    },
-    {
-      "id": "6b5816876a51821c496e86c74a730809",
-      "title": "Nvidia CEO Jensen Huang testifies as company changes compliance policies",
-      "summary": "Nvidia CEO Jensen Huang testified before US lawmakers during closed-door hearings as the company adopts new compliance policies to retain ownership of AI cloud systems and prevent chip smuggling. Meanwhile, Nvidia disclosed financial fallout risks in delayed earnings filings and temporarily reduced Huang's salary to $1.",
-      "why_it_matters": "Changes to Nvidia's distribution model and regulatory investigations directly impact cloud providers, enterprise AI deployment costs, and hardware availability.",
-      "item_ids": [
-        "6b5816876a51821c496e86c74a730809",
-        "a6a7cf0b69cc48ec8dffa8d74a9fc9b6",
-        "72843dca5a84ade0eb37546dbde92bb7",
-        "82c5279b7fb1286e311758981cdf6500",
-        "c30afcbcb7c0980650ed475909d7c277",
-        "0d028887872be7cadb3db19a06ccb513"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-10T06:01:47.664786Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
-    },
-    {
-      "id": "c9e603b2c1cf0306c1d3b8290c827e54",
-      "title": "FBI data breach exposes personal information of over 100,000 individuals",
-      "summary": "Lawmakers revealed that a cyberattack by the ShinyHunters extortion gang against the FBI exposed the personal information of at least 100,000 people, including judges and White House staff. The FBI director was accused of attempting to cover up the breach.",
-      "why_it_matters": "High-profile government data breaches compromise sensitive personal records and raise serious concerns about agency cybersecurity posture.",
-      "item_ids": [
-        "c9e603b2c1cf0306c1d3b8290c827e54",
-        "1fa37f5e990bbab93ea5e98e46b63748",
-        "d99a33d5ace915c35ab90ea016bb34cd"
-      ],
-      "primary_url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
-      "first_shown": "2026-12-10T20:02:07.015237Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
+      "last_shown": "2026-12-11T00:02:12.500527Z"
     },
     {
       "id": "2d026657241b25e66d507d9f018815f5",
-      "title": "Critical Microsoft IIS and ASP.NET NemesIIS vulnerability under mass exploitation",
-      "summary": "Microsoft released emergency out-of-band security updates for a critical Internet Information Services and ASP.NET vulnerability dubbed NemesIIS. Thousands of organizations have been hit as threat actors rapidly weaponized the zero-day flaw.",
-      "why_it_matters": "Widespread mass exploitation of web server zero-days puts enterprise applications at immediate risk of remote code execution.",
+      "title": "Critical ASP.NET NemesIIS Zero-Day Vulnerability Under Mass Exploitation",
+      "summary": "Microsoft has released emergency security updates to patch a critical Internet Information Services vulnerability affecting ASP.NET. Threat actors have begun exploiting the flaw in widespread attacks.",
+      "why_it_matters": "Mass exploitation of a zero-day IIS vulnerability requires immediate emergency patching to prevent remote code execution.",
       "item_ids": [
         "2d026657241b25e66d507d9f018815f5",
         "324e40612b2f077102d252e8fc8d798b",
@@ -33860,63 +33744,121 @@
         "78b5c9348c5dc01f4ed70dbfa97c79e2",
         "591f1b19a3c27a1a406c2c2639ad24fa"
       ],
-      "primary_url": "https://www.cynet.com/blog/nemesiis-turns-to-ransomware-cynet-catches-mallox-in-the-wild",
+      "primary_url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
       "first_shown": "2026-12-09T13:01:57.833965Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
+      "last_shown": "2026-12-11T00:02:12.500527Z"
     },
     {
-      "id": "719e3458048729eb51b9aa77e128e0b2",
-      "title": "Cisco warns of actively exploited Secure Email Gateway RCE vulnerability",
-      "summary": "Cisco has urged customers to patch a critical AsyncOS remote code execution vulnerability in its Secure Email Gateway that is actively exploited in the wild. The flaw grants attackers full root-level command execution without a workaround available.",
-      "why_it_matters": "Compromise of enterprise email gateways gives attackers privileged access to organizational communications and network internals.",
+      "id": "84676632b111b373004f81b82c34599a",
+      "title": "Palo Alto Networks Warns of Actively Exploited PAN-OS Vulnerabilities",
+      "summary": "Palo Alto Networks is warning that threat actors are actively trying to exploit high-severity and critical vulnerabilities in its PAN-OS software for firewall appliances. The flaws can disrupt firewalls and impact appliance security.",
+      "why_it_matters": "Active exploitation of firewall vulnerabilities threatens core perimeter security and demands immediate remediation.",
       "item_ids": [
+        "84676632b111b373004f81b82c34599a",
+        "dc382d588ac4560043b90f3efc5ac92c"
+      ],
+      "primary_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "first_shown": "2026-12-10T18:01:49.937092Z",
+      "last_shown": "2026-12-11T00:02:12.500527Z"
+    },
+    {
+      "id": "82c5279b7fb1286e311758981cdf6500",
+      "title": "Nvidia to Retain Ownership of AI Cloud Systems and Warns of Financial Fallout",
+      "summary": "Nvidia CEO Jensen Huang announced that the company will adopt a new compliance policy where it retains ownership of advanced AI systems to prevent chip smuggling. In delayed earnings filings, Nvidia disclosed potential financial fallout from government investigations.",
+      "why_it_matters": "Changes to Nvidia's business model and compliance policies directly impact the availability and deployment of enterprise AI infrastructure.",
+      "item_ids": [
+        "82c5279b7fb1286e311758981cdf6500",
+        "a6a7cf0b69cc48ec8dffa8d74a9fc9b6",
+        "c30afcbcb7c0980650ed475909d7c277"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-10T06:01:47.664786Z",
+      "last_shown": "2026-12-11T00:02:12.500527Z"
+    },
+    {
+      "id": "95426418dcce29a8eb717a6832fc839e",
+      "title": "Cisco Secure Email Gateway Zero-Day Flaw Under Active Exploitation",
+      "summary": "Cisco warned customers to patch an actively exploited zero-day vulnerability in its Secure Email Gateway that lets attackers gain root-level command execution. CISA and security reports confirm active exploitation in the wild.",
+      "why_it_matters": "Active exploitation of root-level remote code execution flaws in email gateways exposes organizational infrastructure to total compromise.",
+      "item_ids": [
+        "95426418dcce29a8eb717a6832fc839e",
         "719e3458048729eb51b9aa77e128e0b2",
         "257f9417ab9862b0ba05c043abd41415",
         "2100eeee9249504275d0b19e4fea17b0"
       ],
-      "primary_url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "primary_url": null,
       "first_shown": "2026-12-09T13:01:57.833965Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
+      "last_shown": "2026-12-11T00:02:12.500527Z"
+    },
+    {
+      "id": "c9e603b2c1cf0306c1d3b8290c827e54",
+      "title": "Lawmaker Alleges FBI Data Breach Compromised 100,000 Records",
+      "summary": "Lawmakers have accused the FBI director of attempting to cover up a data breach involving personal information of at least 100,000 people. The breach was attributed to the ShinyHunters extortion gang.",
+      "why_it_matters": null,
+      "item_ids": [
+        "c9e603b2c1cf0306c1d3b8290c827e54",
+        "1fa37f5e990bbab93ea5e98e46b63748",
+        "d99a33d5ace915c35ab90ea016bb34cd"
+      ],
+      "primary_url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+      "first_shown": "2026-12-10T20:02:07.015237Z",
+      "last_shown": "2026-12-11T00:02:12.500527Z"
     },
     {
       "id": "0545bbeb2f1a4a81ed337d41007df92f",
-      "title": "Government immigration system flaws expose millions of passport records",
-      "summary": "Security researchers discovered that several government immigration systems worldwide left sensitive passport and travel data exposed to the web. The vulnerabilities spilled millions of records belonging to travelers, officials, and celebrities.",
-      "why_it_matters": "Exposes massive volumes of sensitive state and personal identification data, creating severe privacy and identity theft risks.",
+      "title": "Security Researchers Expose Passport and Travel Data in Global Immigration Systems",
+      "summary": "Security researchers discovered that government immigration systems across multiple countries exposed millions of people's passports and travel data to the web. The vulnerabilities spilled sensitive records of travelers, including government officials.",
+      "why_it_matters": "Severe misconfigurations in government border systems expose massive volumes of sensitive personally identifiable information.",
       "item_ids": [
         "0545bbeb2f1a4a81ed337d41007df92f",
         "e2c16386412e7af61d394d256a5b4e3a"
       ],
       "primary_url": null,
       "first_shown": "2026-12-10T13:01:48.656385Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
+      "last_shown": "2026-12-11T00:02:12.500527Z"
     },
     {
-      "id": "41988f90ab78f0e8627493a66c254704",
-      "title": "Cloudflare to withdraw 1.1.1.1 DNS service from Belgium over copyright disputes",
-      "summary": "Cloudflare announced it will ditch its Belgian DNS service rather than comply with local copyright enforcement demands. Users relying on 1.1.1.1 in Belgium will face service disruptions starting in January.",
-      "why_it_matters": "Changes how public DNS infrastructure handles regional legal pressure, potentially fragmenting routing options for European users.",
+      "id": "3121f00bae0f8f23c76e4ea24a7b6be0",
+      "title": "Nvidia Reduces CEO Jensen Huang's Salary to $1 Amid Regulatory Scrutiny",
+      "summary": "Nvidia filed notices announcing that CEO Jensen Huang's salary has been reduced to $1 through the end of the fiscal year. Filings also revealed financial details and regulatory scrutiny surrounding sales and investigations.",
+      "why_it_matters": null,
       "item_ids": [
-        "41988f90ab78f0e8627493a66c254704",
-        "53cd26dd87cad48e0ddf0c8ecfec2b58"
+        "3121f00bae0f8f23c76e4ea24a7b6be0",
+        "fed3f84ced5775df800d3bf278560739",
+        "0d028887872be7cadb3db19a06ccb513"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-10T23:36:23.893949Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
+      "first_shown": "2026-12-10T06:01:47.664786Z",
+      "last_shown": "2026-12-11T00:02:12.500527Z"
     },
     {
       "id": "6d632789e33373e19d00ff565c1f052e",
-      "title": "Cloudflare scales Git repositories to 40 million, driven by AI agents",
-      "summary": "Cloudflare announced that it now creates 500,000 Git repositories a day as AI coding agents drive a massive surge in demand. The company also announced general availability for Cloudflare Artifacts after scaling its infrastructure.",
-      "why_it_matters": "The surge in automated repository creation shifts the scaling requirements and resource management needed for developer artifact storage.",
+      "title": "Cloudflare Artifacts Reaches General Availability as Git Repository Creation Surges",
+      "summary": "Cloudflare Artifacts is now generally available on the free tier, following experiences scaling Git repositories. Cloudflare reports creating 500,000 Git repositories a day driven largely by AI coding agents.",
+      "why_it_matters": "The surge in automated repository creation by AI agents highlights changing infrastructure requirements for developer platforms.",
       "item_ids": [
         "6d632789e33373e19d00ff565c1f052e",
         "42e8e3f66638bab28eac62a42f7493ea"
       ],
       "primary_url": null,
       "first_shown": "2026-12-10T16:01:59.117987Z",
-      "last_shown": "2026-12-10T23:36:23.893949Z"
+      "last_shown": "2026-12-11T00:02:12.500527Z"
     },
+    {
+      "id": "41988f90ab78f0e8627493a66c254704",
+      "title": "Cloudflare to Drop Belgian DNS Service Over Copyright Compliance Dispute",
+      "summary": "Cloudflare announced it will ditch its 1.1.1.1 DNS service in Belgium rather than comply with local copyright enforcement demands. Users relying on the service in the country will face disruption starting in January.",
+      "why_it_matters": "Regulatory pressures forcing DNS providers to withdraw services impact regional internet routing and user privacy.",
+      "item_ids": [
+        "41988f90ab78f0e8627493a66c254704",
+        "53cd26dd87cad48e0ddf0c8ecfec2b58"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-10T23:36:23.893949Z",
+      "last_shown": "2026-12-11T00:02:12.500527Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "c85e446eb0650ccdfd55e4ed924389b3",
       "title": "Apple tests managed financing feature to lock iPhone apps over missed payments",
@@ -33929,9 +33871,7 @@
       "primary_url": "https://support.apple.com/en-us/127036",
       "first_shown": "2026-12-10T18:01:49.937092Z",
       "last_shown": "2026-12-10T23:36:23.893949Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "f4018144c07ef4cf0af3340c4b54adc7",
       "title": "ClickFix Campaign Abuses OpenCode AI Agent to Deliver Malware",
@@ -34048,19 +33988,6 @@
       "primary_url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation",
       "first_shown": "2026-12-09T19:01:53.139120Z",
       "last_shown": "2026-12-10T18:01:49.937092Z"
-    },
-    {
-      "id": "a794fd8476bd42e15e2bf032595f8237",
-      "title": "Anthropic Announces Explore, a Claude Artifacts App Store",
-      "summary": "Anthropic has announced Explore, a Claude artifacts app store that lets users find artifacts created by colleagues and browse a curated page of public artifacts. The new feature helps teams discover and share generated content.",
-      "why_it_matters": "This introduces new discovery mechanisms for enterprise teams utilizing Claude artifacts in their workflows.",
-      "item_ids": [
-        "a794fd8476bd42e15e2bf032595f8237",
-        "1e79259de32c65892299626020905a8b"
-      ],
-      "primary_url": "https://claude.ai/explore",
-      "first_shown": "2026-12-10T10:01:43.601810Z",
-      "last_shown": "2026-12-10T17:01:50.501821Z"
     }
   ]
 }
