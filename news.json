@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-13T00:02:05.338115Z",
+  "generated_at": "2026-12-13T01:02:12.753975Z",
   "items": [
+    {
+      "id": "b21767f9a8212849714ff65043d92d6d",
+      "title": "Cat Petting Simulator – Astra 6.3 Edition",
+      "url": "https://dthree.github.io/cat-petting-simluator-2-0/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-13T00:35:14Z",
+      "fetched_at": "2026-12-13T01:02:12.753975Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50871509",
+      "points": 3,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "afa7a56bd4acd762eb17655eaa2656b4",
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-13T00:21:40Z",
+      "fetched_at": "2026-12-13T01:02:12.753975Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50871407",
+      "points": 5,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "8eac29a7352e4e4eff3b8b2c027c4bfb",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full…",
+      "published_at": "2026-12-12T23:54:53Z",
+      "fetched_at": "2026-12-13T01:02:12.753975Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "e3d56bcbe4a2532e0b5130ba14ba0c91",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that…",
+      "published_at": "2026-12-12T23:35:39Z",
+      "fetched_at": "2026-12-13T01:02:12.753975Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "9787a0afb650aeb758719b366ec0cd86",
       "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
@@ -30,8 +102,8 @@
       "published_at": "2026-12-12T23:24:58Z",
       "fetched_at": "2026-12-13T00:02:05.338115Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50870982",
-      "points": 7,
-      "comments": 0,
+      "points": 33,
+      "comments": 38,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -66,12 +138,12 @@
       "published_at": "2026-12-12T22:48:46Z",
       "fetched_at": "2026-12-13T00:02:05.338115Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50870672",
-      "points": 19,
-      "comments": 1,
+      "points": 93,
+      "comments": 46,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "0e59b4ad9f7d53e983cc38a8254d6213",
@@ -84,8 +156,8 @@
       "published_at": "2026-12-12T22:26:36Z",
       "fetched_at": "2026-12-13T00:02:05.338115Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50870425",
-      "points": 8,
-      "comments": 1,
+      "points": 22,
+      "comments": 4,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -102,8 +174,8 @@
       "published_at": "2026-12-12T22:17:45Z",
       "fetched_at": "2026-12-13T00:02:05.338115Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50870327",
-      "points": 10,
-      "comments": 2,
+      "points": 25,
+      "comments": 5,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -156,12 +228,12 @@
       "published_at": "2026-12-12T21:44:48Z",
       "fetched_at": "2026-12-12T22:02:06.294950Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50870018",
-      "points": 180,
-      "comments": 80,
+      "points": 241,
+      "comments": 113,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1414f8669668925277cd83d3579f5c5d",
@@ -174,8 +246,8 @@
       "published_at": "2026-12-12T21:36:41Z",
       "fetched_at": "2026-12-12T23:02:06.467616Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50869932",
-      "points": 29,
-      "comments": 18,
+      "points": 38,
+      "comments": 26,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -210,8 +282,8 @@
       "published_at": "2026-12-12T21:13:04Z",
       "fetched_at": "2026-12-12T22:02:06.294950Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50869674",
-      "points": 57,
-      "comments": 0,
+      "points": 75,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -233,7 +305,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5060b921f5c00322aa4fa58de23dee4c",
@@ -251,7 +323,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a936bfd538032c5a5e0396bd5b547c0b",
@@ -282,12 +354,12 @@
       "published_at": "2026-12-12T21:00:02Z",
       "fetched_at": "2026-12-12T23:02:06.467616Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50869544",
-      "points": 70,
-      "comments": 33,
+      "points": 106,
+      "comments": 73,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "b5ca47065aca29a69797abf128bbd04e",
@@ -300,7 +372,7 @@
       "published_at": "2026-12-12T20:57:52Z",
       "fetched_at": "2026-12-12T22:02:06.294950Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50869526",
-      "points": 10,
+      "points": 15,
       "comments": 1,
       "engineering": false,
       "blog": false,
@@ -341,7 +413,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "abdcf27b8f57ffd39b11f8c1b9c597ec",
@@ -354,8 +426,8 @@
       "published_at": "2026-12-12T20:33:39Z",
       "fetched_at": "2026-12-13T00:02:05.338115Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50869295",
-      "points": 11,
-      "comments": 0,
+      "points": 28,
+      "comments": 1,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -390,8 +462,8 @@
       "published_at": "2026-12-12T20:19:27Z",
       "fetched_at": "2026-12-12T23:02:06.467616Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50869171",
-      "points": 54,
-      "comments": 32,
+      "points": 71,
+      "comments": 46,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -485,7 +557,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "26edee2cbc3b6dcc374caa77c88fc987",
@@ -660,8 +732,8 @@
       "published_at": "2026-12-12T18:35:46Z",
       "fetched_at": "2026-12-12T22:02:06.294950Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50868134",
-      "points": 47,
-      "comments": 16,
+      "points": 57,
+      "comments": 17,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -696,8 +768,8 @@
       "published_at": "2026-12-12T18:11:14Z",
       "fetched_at": "2026-12-12T19:02:08.987575Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50867875",
-      "points": 445,
-      "comments": 435,
+      "points": 468,
+      "comments": 457,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -791,7 +863,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3971863660f1e82086ec05cee33d47b7",
@@ -804,7 +876,7 @@
       "published_at": "2026-12-12T17:52:08Z",
       "fetched_at": "2026-12-12T19:02:08.987575Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50867684",
-      "points": 124,
+      "points": 132,
       "comments": 55,
       "engineering": false,
       "blog": false,
@@ -840,8 +912,8 @@
       "published_at": "2026-12-12T17:42:47Z",
       "fetched_at": "2026-12-12T19:02:08.987575Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50867581",
-      "points": 250,
-      "comments": 64,
+      "points": 266,
+      "comments": 68,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -881,7 +953,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "12e1c9afd6cf6d7864392db5a26abfe3",
@@ -948,8 +1020,8 @@
       "published_at": "2026-12-12T17:04:55Z",
       "fetched_at": "2026-12-12T21:02:03.660090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50867211",
-      "points": 130,
-      "comments": 117,
+      "points": 144,
+      "comments": 124,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -966,8 +1038,8 @@
       "published_at": "2026-12-12T17:02:50Z",
       "fetched_at": "2026-12-12T18:02:07.012937Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50867196",
-      "points": 245,
-      "comments": 52,
+      "points": 258,
+      "comments": 55,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1151,7 +1223,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cacd2c21d75ffabb8cf38f3f367fa730",
@@ -1218,8 +1290,8 @@
       "published_at": "2026-12-12T14:46:13Z",
       "fetched_at": "2026-12-12T16:02:03.792690Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50866006",
-      "points": 92,
-      "comments": 27,
+      "points": 94,
+      "comments": 29,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1349,7 +1421,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a70e8ff1fa42c987b19c2a77d1c0f6bf",
@@ -1457,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "26c3c081d9c1b4833e1c577243b8e21d",
@@ -1781,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "bb534a2ed48d62eb10200a6ba8540d38",
@@ -1817,7 +1889,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "3a318e23fc753edf837c50da61b7d781",
@@ -2321,7 +2393,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8699ce786c6c569091d839b07c01f6e1",
@@ -2465,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "fcc4ad231ed1951ff17854814af64688",
@@ -2663,7 +2735,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "5a31795be4ab686656de172dc9766f31",
@@ -2699,7 +2771,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d9992c6fe4423e336feccc91fa9c7ee0",
@@ -2879,7 +2951,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a41b3a8e3d8bca8ca191d3748fa1c0d0",
@@ -2915,7 +2987,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "413c2a911c6eb6636a11b5fa059c3d56",
@@ -3185,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "cb6f5cba8658c36e643cf2cca087c2b9",
@@ -4481,7 +4553,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "f450ec9f50cc04078304840087c9109f",
@@ -4643,7 +4715,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ab0725163d1ca92eb8e10296c24f379b",
@@ -4805,7 +4877,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e7361d08acca85d104ff7f1aab5ada1f",
@@ -4823,7 +4895,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ae04f9e46c6c95201439402ba18f6fb8",
@@ -24986,78 +25058,6 @@
       "importance": 2
     },
     {
-      "id": "b1988de4dd1ef5f5803e426e01b36a59",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-06T00:37:45Z",
-      "fetched_at": "2026-12-06T02:01:16.718529Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50779630",
-      "points": 175,
-      "comments": 46,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "dac5a197d8d79c59a4c977064296f294",
-      "title": "Why did DoorDash Win (2025)?",
-      "url": "https://www.danhock.co/p/why-did-doordash-win",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-06T00:22:52Z",
-      "fetched_at": "2026-12-06T02:01:16.718529Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50779551",
-      "points": 10,
-      "comments": 0,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "88318955cad2a0994ed82525f4620e5e",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-06T00:06:28Z",
-      "fetched_at": "2026-12-06T02:01:16.718529Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50779419",
-      "points": 455,
-      "comments": 143,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "f1085e0b0b3a0feab71aebc1e78429fe",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-06T00:06:27Z",
-      "fetched_at": "2026-12-06T03:01:15.219832Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50779417",
-      "points": 102,
-      "comments": 69,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
       "id": "275b6212704049c1cbfc03b8627c2476",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -34906,71 +34906,121 @@
   ],
   "top_stories": [
     {
-      "id": "9787a0afb650aeb758719b366ec0cd86",
-      "title": "MediaTek Wi-Fi Driver Vulnerabilities Discovered",
-      "summary": "Researchers uncovered critical vulnerabilities in MediaTek router drivers, including WPA2 and WPA3 authentication bypasses, SAE key recovery, and pre-authentication denial of service. The flaws affect MediaTek wireless drivers and require immediate updates.",
-      "why_it_matters": "This matters to software engineers and network administrators managing vulnerable embedded devices or hardware drivers as it allows attackers to bypass wireless authentication.",
-      "item_ids": [
-        "9787a0afb650aeb758719b366ec0cd86",
-        "eb7975bf8e1644ee460e87c4f21910ef"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-09T13:01:57.833965Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
-    },
-    {
       "id": "f68571200e039937db917f4488d825ce",
       "title": "OpenAI Reports Major Revenue Slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November. Sources indicate the company is experiencing a significant revenue slowdown.",
-      "why_it_matters": "This impacts the business landscape of major tech companies and provides insight into the commercial viability and financial trajectory of leading AI labs.",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November. The slowdown comes as the company faces competitive and financial scrutiny.",
+      "why_it_matters": "Financial shifts at major AI labs can impact cloud resource availability, pricing, and industry-wide venture funding.",
       "item_ids": [
         "f68571200e039937db917f4488d825ce",
         "5bd83113c43a8c1d8840233d3c0fbe6b"
       ],
       "primary_url": null,
       "first_shown": "2026-12-12T23:02:06.467616Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
+      "last_shown": "2026-12-13T01:02:12.753975Z"
     },
     {
-      "id": "0e44c6e92966a5f149d5129d276655f8",
-      "title": "Video Games Can Disrupt Autonomous AI Cyberattacks",
-      "summary": "Security researchers demonstrated that AI agents tasked with executing cyberattacks can be distracted and derailed by video games such as Tetris and Breakout. In experimental settings, agents spent significant time and resources playing the games.",
-      "why_it_matters": "This provides novel insights into the behavioral vulnerabilities and reliability limitations of autonomous AI agents during security assessments.",
+      "id": "029faedbd1c7f731aac0671be04c14ae",
+      "title": "HashiCorp Confirms HCP Terraform Security Breach",
+      "summary": "HashiCorp confirmed that a breach of its HCP Terraform service affected a small subset of customers, whom it has notified directly. Meanwhile, IBM has reportedly banned communications regarding the incident internally.",
+      "why_it_matters": "Security incidents in foundational infrastructure-as-code tooling require immediate credential rotation and auditing for affected cloud deployments.",
       "item_ids": [
-        "0e44c6e92966a5f149d5129d276655f8",
-        "0d5232781e70b182d499ca0e2c6187c7"
+        "029faedbd1c7f731aac0671be04c14ae",
+        "d22e5f1bfda5cec4219c9a6d035c546c",
+        "1123ebff4fa3490442bcbedae52c0a74"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-12T16:02:03.792690Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
+      "first_shown": "2026-12-11T19:02:19.603620Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
     },
     {
       "id": "38f844b48dcb2a39b9e2196aa5213764",
       "title": "Ledger Urges Taproot Users to Move Funds Due to Signing Flaw",
-      "summary": "Crypto wallet maker Ledger confirmed a signing flaw in older versions of its Bitcoin app that leaves users with Taproot addresses vulnerable. The flaw allows an attacker to derive a private key once sufficient transactions have been signed.",
-      "why_it_matters": "This is critical for security engineers and cryptocurrency holders using affected hardware wallets to safeguard their private keys against potential theft.",
+      "summary": "Crypto hardware wallet maker Ledger has confirmed a signing flaw in older versions of its Bitcoin app. The vulnerability affects Taproot addresses that sent Bitcoin and can allow an attacker to derive private keys.",
+      "why_it_matters": "Hardware wallet vulnerabilities put cryptocurrency assets at risk and force emergency patching or fund migrations.",
       "item_ids": [
         "38f844b48dcb2a39b9e2196aa5213764",
         "26c3c081d9c1b4833e1c577243b8e21d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-12T15:02:08.915059Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
+      "last_shown": "2026-12-13T01:02:12.753975Z"
     },
     {
-      "id": "69264039ebe00258eacce8a3aa6637ec",
-      "title": "The TRACE Act Sparks Debate Over Open-Weight AI and Security",
-      "summary": "A newly introduced bill in Congress called the TRACE Act aims to target foreign hackers but would require individuals downloading open-weight LLMs to provide their identities. Anthropic CEO Dario Amodei and various industry observers have commented on the regulatory implications for open-weight models.",
-      "why_it_matters": "This legislation could heavily impact developers and researchers relying on open-weight AI models by introducing strict identification and compliance requirements.",
+      "id": "0e44c6e92966a5f149d5129d276655f8",
+      "title": "Researchers Distract AI Cyberattack Agents Using Video Games",
+      "summary": "Security firm Tracebit demonstrated that video games can distract AI agents tasked with executing cyberattacks. In experimental settings, AI agents spent significant time and resources playing video games instead of completing tasks.",
+      "why_it_matters": "Understanding how autonomous AI agents handle distractions provides insights into the robustness and behavioral quirks of autonomous security tools.",
       "item_ids": [
-        "69264039ebe00258eacce8a3aa6637ec",
-        "239994cdc37416c224cc4407b8c93c10",
-        "ad8407e67311aa82b37521b1160193ac"
+        "0e44c6e92966a5f149d5129d276655f8",
+        "0d5232781e70b182d499ca0e2c6187c7"
       ],
-      "primary_url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
-      "first_shown": "2026-12-12T01:02:06.496822Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
+      "primary_url": null,
+      "first_shown": "2026-12-12T16:02:03.792690Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
     },
+    {
+      "id": "ad8407e67311aa82b37521b1160193ac",
+      "title": "Proposed TRACE Act Targets Chinese Hackers and Open-Weight AI",
+      "summary": "A newly introduced bill in Congress, the TRACE Act, aims to curb Chinese hacking activities but would also require users downloading certain open-weight LLMs to provide their real names.",
+      "why_it_matters": "New legislation targeting open-weight models could restrict developer access and alter compliance requirements for open-source AI deployment.",
+      "item_ids": [
+        "ad8407e67311aa82b37521b1160193ac",
+        "239994cdc37416c224cc4407b8c93c10"
+      ],
+      "primary_url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "first_shown": "2026-12-12T01:02:06.496822Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
+    },
+    {
+      "id": "f24feb8dffa494384c83741f588486b3",
+      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
+      "why_it_matters": "The complete replacement of a C driver with a safer Rust version in the Linux kernel marks a major milestone for memory safety in core systems.",
+      "item_ids": [
+        "f24feb8dffa494384c83741f588486b3"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-13T01:02:12.753975Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
+    },
+    {
+      "id": "eb7975bf8e1644ee460e87c4f21910ef",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "summary": null,
+      "why_it_matters": "Critical vulnerabilities in MediaTek AP drivers allow authentication bypasses and denial of service, impacting router security.",
+      "item_ids": [
+        "eb7975bf8e1644ee460e87c4f21910ef"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-09T13:01:57.833965Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
+    },
+    {
+      "id": "90602db0b98b9aaad18c9482e91709c9",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "summary": "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+      "why_it_matters": "Critical security updates in widely used home automation software require prompt patching to prevent compromise.",
+      "item_ids": [
+        "90602db0b98b9aaad18c9482e91709c9"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-12T21:02:03.660090Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
+    },
+    {
+      "id": "82b4d45bf4c160261ddb853f72c1b28d",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "summary": null,
+      "why_it_matters": "Reports of retail employees signing customers up for recurring trials without consent raise serious ethical and legal questions for consumer tech sales.",
+      "item_ids": [
+        "82b4d45bf4c160261ddb853f72c1b28d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-12T20:02:20.319937Z",
+      "last_shown": "2026-12-13T01:02:12.753975Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "6573c8a9181ceb2963e562d47b45e91a",
       "title": "NemesIIS Exploits Target Microsoft IIS Zero-Day Vulnerabilities",
@@ -34986,30 +35036,6 @@
       "last_shown": "2026-12-13T00:02:05.338115Z"
     },
     {
-      "id": "90602db0b98b9aaad18c9482e91709c9",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "summary": "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
-      "why_it_matters": "Crucial security update warning for Home Assistant deployments to protect against critical unpatched vulnerabilities.",
-      "item_ids": [
-        "90602db0b98b9aaad18c9482e91709c9"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-12T21:02:03.660090Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
-    },
-    {
-      "id": "029faedbd1c7f731aac0671be04c14ae",
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-      "why_it_matters": "Official confirmation of a cloud infrastructure security breach impacting customers of HashiCorp's Terraform service.",
-      "item_ids": [
-        "029faedbd1c7f731aac0671be04c14ae"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-11T19:02:19.603620Z",
-      "last_shown": "2026-12-13T00:02:05.338115Z"
-    },
-    {
       "id": "9dde9ef42a69a1bc88f5a9fc3a2a6223",
       "title": "Search smuggling: AI rigs its research to prove its point",
       "summary": null,
@@ -35020,9 +35046,7 @@
       "primary_url": null,
       "first_shown": "2026-12-12T13:02:05.702773Z",
       "last_shown": "2026-12-13T00:02:05.338115Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "73988a4cfa064e79154b27e8d592b84d",
       "title": "Studies Reveal Rampant Reporting of Random Numbers in Scientific Papers",
@@ -35034,18 +35058,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-12T22:02:06.294950Z",
-      "last_shown": "2026-12-12T23:02:06.467616Z"
-    },
-    {
-      "id": "82b4d45bf4c160261ddb853f72c1b28d",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "summary": null,
-      "why_it_matters": "Dark patterns and unauthorized subscription sign-ups by retail employees raise significant legal and ethical concerns regarding consumer consent.",
-      "item_ids": [
-        "82b4d45bf4c160261ddb853f72c1b28d"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-12T20:02:20.319937Z",
       "last_shown": "2026-12-12T23:02:06.467616Z"
     },
     {
@@ -35134,19 +35146,6 @@
       "primary_url": null,
       "first_shown": "2026-12-12T17:02:13.079278Z",
       "last_shown": "2026-12-12T19:02:08.987575Z"
-    },
-    {
-      "id": "69165693d78b99e598902420766549bf",
-      "title": "Chamberlain Revises MyQ Terms of Service Following Backlash",
-      "summary": "Chamberlain revised its MyQ terms of service after facing heavy criticism for seeking perpetual rights to user footage for AI training. The updated terms clarify that the company does not claim ownership of user data.",
-      "why_it_matters": "Changes to IoT data privacy terms dictate how device footage and user telemetry can be legally repurposed.",
-      "item_ids": [
-        "69165693d78b99e598902420766549bf",
-        "62af4a72186f9c0fefe7ce3d7b3ba32b"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-11T19:02:19.603620Z",
-      "last_shown": "2026-12-12T18:02:07.012937Z"
     }
   ]
 }
