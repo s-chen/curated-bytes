@@ -1,6 +1,168 @@
 {
-  "generated_at": "2026-12-14T14:01:31.114163Z",
+  "generated_at": "2026-12-14T14:56:36.697986Z",
   "items": [
+    {
+      "id": "0647130f5ec84767f134a85a825e9d16",
+      "title": "The case of the linear key: allkeysgenerator",
+      "url": "https://dram.page/p/allkeysgenerator-weak/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-14T14:44:51Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": "https://lobste.rs/s/4vfj8w/case_linear_key_allkeysgenerator",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "3b8d6c73c02f2247200489aa85604429",
+      "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Netflix previewed ja, a JDK 25+ terminal toolchain for Java that works with module, Maven, and Gradle projects. It bundles standalone tools for resolution, formatting, symbol search, and docs, aimed at developers and coding agents. By A N M Bazlur Rahman",
+      "published_at": "2026-12-14T14:42:00Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "873791062dbfad790ac523a2a8ffdb0a",
+      "title": "Lyft Extends Production Load Testing to Payment Services with Fake Provider",
+      "url": "https://www.infoq.com/news/2026/12/lyft-fake-payment-provider/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Lyft built a fake payment provider to simulate processor failures, retries, and payment scenarios. It extends production load testing to payment services and lets simulated riders validate new workflows without real transactions. It uses token-based scenarios, with plans for record-and-replay and additional payment simulations. By Leela Kumili",
+      "published_at": "2026-12-14T14:41:00Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "eccd08a41ca41d206469372c87fd89b4",
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+      "published_at": "2026-12-14T14:31:00Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "a309544adeedf283e078eaa163c4339b",
+      "title": "An overview of Fedora Release Engineering",
+      "url": "https://lwn.net/Articles/1113837/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "The Fedora Community Blog has a short article with a high-level overview of how Fedora's release process works and how to get in touch with the folks involved. If you have ever wondered what happens behind the scenes to turn thousands of package updates into a finished Fedora release, this article is for you. Fedora Release Engineering is one of the teams involved in that process, responsible for managing build infrastructure, coordinating release milestones, and running the procedures that…",
+      "published_at": "2026-12-14T14:28:05Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "e81829a3672fabafa1211e419e4d6d7c",
+      "title": "The Most Enlightening Words You'll Never Read",
+      "url": "https://www.gurwinder.blog/p/the-most-enlightening-words-youll",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-14T14:22:16Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": "https://lobste.rs/s/vecape/most_enlightening_words_you_ll_never_read",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "ec8486933ee462dc46d33f558e79cf54",
+      "title": "Security updates for Monday",
+      "url": "https://lwn.net/Articles/1113836/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "Security updates have been issued by AlmaLinux (.NET 10.0, .NET 11.0, bluez, cups, dbus, flatpak, gdm, glibc, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd and mod_http2, httpd:2.4, kernel, kernel-rt, libreswan, luksmeta, osbuild-composer, podman, python-urllib3, and redis:7), Debian (chromium, dropbear, gst-plugins-base1.0, gst-plugins-good1.0, jcodings, libheif, libtomcrypt, openvpn, pgbouncer, python-oauthlib, tryton-server, and unbound), Fedora (abrt, chromium, containerd,…",
+      "published_at": "2026-12-14T14:07:36Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "a42c998aacbe88dd8b26c664490be642",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "published_at": "2026-12-14T14:04:56Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "75f69a3a7fb32e30d90783e002807225",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "category": "tech",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "published_at": "2026-12-14T14:00:00Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": true,
+      "blog": true,
+      "review": "kept",
+      "importance": 4
+    },
     {
       "id": "3fd860391220699b8f2a7cb5fbbf8762",
       "title": "Falsehoods programmers believe about fonts (2018)",
@@ -12,12 +174,30 @@
       "published_at": "2026-12-14T13:47:14Z",
       "fetched_at": "2026-12-14T14:01:31.114163Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50889875",
-      "points": 3,
-      "comments": 0,
+      "points": 17,
+      "comments": 17,
       "engineering": false,
       "blog": null,
       "review": "excluded",
       "importance": null
+    },
+    {
+      "id": "224d90091852c20a0e6991dd1cb0d566",
+      "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
+      "url": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition",
+      "published_at": "2026-12-14T13:34:00Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "44339baf836a5d8032ab7e4b86347535",
@@ -92,6 +272,24 @@
       "importance": 2
     },
     {
+      "id": "4129769c73ea22f7c4c3c8c31fe8884e",
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "url": "https://github.com/skillland-io/skill-validator",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you?",
+      "published_at": "2026-12-14T13:06:50Z",
+      "fetched_at": "2026-12-14T14:56:36.697986Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50889337",
+      "points": 4,
+      "comments": 0,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
+      "importance": null
+    },
+    {
       "id": "5e0385666107395344929ff3496fd57c",
       "title": "HashiCorp HCP Terraform is still down after the weekend",
       "url": "https://status.hashicorp.com",
@@ -102,12 +300,12 @@
       "published_at": "2026-12-14T12:58:59Z",
       "fetched_at": "2026-12-14T14:01:31.114163Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50889233",
-      "points": 11,
-      "comments": 1,
+      "points": 65,
+      "comments": 43,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1418575a8ace3e6eb710ea7f54008dd1",
@@ -123,7 +321,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -156,12 +354,12 @@
       "published_at": "2026-12-14T12:40:17Z",
       "fetched_at": "2026-12-14T13:01:37.080648Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50889013",
-      "points": 397,
-      "comments": 173,
+      "points": 593,
+      "comments": 291,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "9722541a8f53aac45965c22552ce8e3e",
@@ -192,8 +390,8 @@
       "published_at": "2026-12-14T12:20:10Z",
       "fetched_at": "2026-12-14T13:01:37.080648Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50888828",
-      "points": 17,
-      "comments": 13,
+      "points": 23,
+      "comments": 24,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -210,8 +408,8 @@
       "published_at": "2026-12-14T12:19:32Z",
       "fetched_at": "2026-12-14T13:01:37.080648Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50888820",
-      "points": 20,
-      "comments": 7,
+      "points": 30,
+      "comments": 10,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -245,7 +443,7 @@
       "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
       "published_at": "2026-12-14T12:00:59Z",
       "fetched_at": "2026-12-14T13:01:37.080648Z",
-      "discussion_url": null,
+      "discussion_url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/#comments",
       "points": null,
       "comments": null,
       "engineering": false,
@@ -287,7 +485,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "24f17347e952254ed7a22d781c6c831b",
@@ -318,8 +516,8 @@
       "published_at": "2026-12-14T11:52:31Z",
       "fetched_at": "2026-12-14T13:01:37.080648Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50888574",
-      "points": 581,
-      "comments": 78,
+      "points": 752,
+      "comments": 109,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -462,8 +660,8 @@
       "published_at": "2026-12-14T10:40:24Z",
       "fetched_at": "2026-12-14T13:01:37.080648Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50888073",
-      "points": 156,
-      "comments": 81,
+      "points": 190,
+      "comments": 97,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -485,7 +683,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7fc255d55b7bce41fc096f62461de982",
@@ -521,7 +719,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6886ee782961c317602c47ee2afe6849",
@@ -627,7 +825,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -647,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "276aecb896093467a753da9ff0f617fc",
@@ -665,7 +863,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9818513568bc4b6bc7b79731806d43b7",
@@ -789,7 +987,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -825,7 +1023,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -863,7 +1061,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "0c1b2087d0aad366f3ebc4cc2f2cbb81",
@@ -899,7 +1097,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c4d5643228e5292d04155fc43c4bbd2a",
@@ -1074,7 +1272,7 @@
       "published_at": "2026-12-14T00:45:48Z",
       "fetched_at": "2026-12-14T02:02:09.997800Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50883499",
-      "points": 103,
+      "points": 107,
       "comments": 14,
       "engineering": false,
       "blog": false,
@@ -1095,7 +1293,7 @@
       "points": 32,
       "comments": 26,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -1110,8 +1308,8 @@
       "published_at": "2026-12-14T00:33:06Z",
       "fetched_at": "2026-12-14T03:02:16.591222Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50883376",
-      "points": 130,
-      "comments": 36,
+      "points": 134,
+      "comments": 37,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -1149,7 +1347,7 @@
       "points": 45,
       "comments": 4,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -1167,7 +1365,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1200,12 +1398,12 @@
       "published_at": "2026-12-13T23:31:19Z",
       "fetched_at": "2026-12-14T01:02:08.337196Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50882876",
-      "points": 535,
-      "comments": 140,
+      "points": 551,
+      "comments": 147,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "dc491c26ed2ec61d98d2fab626f1b833",
@@ -1257,7 +1455,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1313,7 +1511,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "7aae5045f53d7b66f23d2c429e41176c",
@@ -1347,7 +1545,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -1365,7 +1563,7 @@
       "points": 122,
       "comments": 111,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -1398,8 +1596,8 @@
       "published_at": "2026-12-13T19:58:37Z",
       "fetched_at": "2026-12-13T21:02:09.030418Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50880426",
-      "points": 333,
-      "comments": 1087,
+      "points": 341,
+      "comments": 1126,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -1452,8 +1650,8 @@
       "published_at": "2026-12-13T19:39:58Z",
       "fetched_at": "2026-12-13T21:02:09.030418Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50880229",
-      "points": 620,
-      "comments": 296,
+      "points": 629,
+      "comments": 303,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1507,7 +1705,7 @@
       "fetched_at": "2026-12-13T20:02:06.939367Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50879762",
       "points": 259,
-      "comments": 181,
+      "comments": 189,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1547,7 +1745,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "49576c4407731fdad83881ad9042a911",
@@ -1779,7 +1977,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1884,8 +2082,8 @@
       "published_at": "2026-12-13T14:28:14Z",
       "fetched_at": "2026-12-13T15:02:05.898090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876802",
-      "points": 580,
-      "comments": 275,
+      "points": 591,
+      "comments": 279,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -1956,10 +2154,10 @@
       "published_at": "2026-12-13T14:14:38Z",
       "fetched_at": "2026-12-13T15:02:05.898090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876644",
-      "points": 396,
+      "points": 401,
       "comments": 156,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2028,8 +2226,8 @@
       "published_at": "2026-12-13T13:22:22Z",
       "fetched_at": "2026-12-13T15:02:05.898090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876124",
-      "points": 413,
-      "comments": 466,
+      "points": 425,
+      "comments": 473,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -2357,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "76553940447a44fa73f38fa7f556d94b",
@@ -2460,8 +2658,8 @@
       "published_at": "2026-12-13T04:08:35Z",
       "fetched_at": "2026-12-13T21:02:09.030418Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50872748",
-      "points": 200,
-      "comments": 59,
+      "points": 202,
+      "comments": 60,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -2478,8 +2676,8 @@
       "published_at": "2026-12-13T03:53:26Z",
       "fetched_at": "2026-12-14T10:01:21.263308Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50872677",
-      "points": 256,
-      "comments": 188,
+      "points": 269,
+      "comments": 201,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3125,9 +3323,9 @@
       "summary": null,
       "published_at": "2026-12-12T19:49:52Z",
       "fetched_at": "2026-12-12T20:02:20.319937Z",
-      "discussion_url": "https://lobste.rs/s/rqretg/advent_nt_4",
-      "points": null,
-      "comments": null,
+      "discussion_url": "https://news.ycombinator.com/item?id=50888384",
+      "points": 61,
+      "comments": 16,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -24230,258 +24428,6 @@
       "importance": 3
     },
     {
-      "id": "d87582881f1d208119da9c4cb11a627d",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "published_at": "2026-12-07T14:51:42Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "e0c0ef3c4cfdd9b3641a10f48bb10f99",
-      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-      "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
-      "published_at": "2026-12-07T14:45:00Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 5
-    },
-    {
-      "id": "e78c85c223f4b2ff967572c4c90a8621",
-      "title": "A love letter to arcades: How I helped make Arcade Dreams",
-      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
-      "published_at": "2026-12-07T14:37:31Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "e367ed41e38e5531fb7057ef420ab513",
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
-      "published_at": "2026-12-07T14:35:25Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "da0ca818bce3561356ec2ac45ddf77d2",
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
-      "published_at": "2026-12-07T14:33:53Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "38aa0f83a9e89f283892e9702faedfda",
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "url": "https://www.materia-ui.com/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-07T14:32:15Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50795676",
-      "points": 693,
-      "comments": 142,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "5078067191b3ff1928f615724487c3a1",
-      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-      "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili",
-      "published_at": "2026-12-07T14:31:00Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "b56e7e2cd619c63ef8bbe5c82d2a26a6",
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "published_at": "2026-12-07T14:27:44Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "313d06f05359f66266e32d00397d7677",
-      "title": "Security updates for Monday",
-      "url": "https://lwn.net/Articles/1112004/",
-      "source_id": "lwn",
-      "source_name": "LWN.net",
-      "category": "tech",
-      "summary": "Security updates have been issued by AlmaLinux (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird), Debian (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp), Fedora (c-icap, curl, delve, dnsmasq, erlang, gimp, gopass, gopass-hibp, gopass-jsonapi, kernel, libdxfrw, librecad,…",
-      "published_at": "2026-12-07T14:27:24Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "946d27541b9f11e7979b90a8423e59bd",
-      "title": "TiXL V4.4 - Cross Plattform and Much More",
-      "url": "https://www.youtube.com/watch?v=SJ1UA8Czcsk",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": "TiXL is a FOSS TouchDesigner alternative, now finally with linux and mac support Website | Repo | Release Comments",
-      "published_at": "2026-12-07T14:24:03Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": "https://lobste.rs/s/dgvycm/tixl_v4_4_cross_plattform_much_more",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "6236001a8f828a56f34590598707f884",
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
-      "published_at": "2026-12-07T14:18:44Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "d87ceda3ef45d7d554b3dcbbed129772",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "published_at": "2026-12-07T14:09:15Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "b9ac46f19fe5f5d366f1ca7ccf479473",
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-07T14:08:49Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "abdbab6fadab313d2b2093b95faed67a",
-      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-      "url": "https://news.ycombinator.com/item?id=50795410",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.What caught my attention was this statement regarding DoorDash's disclosure:DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\".I've searched my email history and found no such…",
-      "published_at": "2026-12-07T14:06:55Z",
-      "fetched_at": "2026-12-07T15:01:47.537305Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50795410",
-      "points": 456,
-      "comments": 135,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "6f8ded5d80d2f45b4abf6646acc835f4",
       "title": "How I Found an RCE on www.google.com",
       "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
@@ -34385,47 +34331,129 @@
   "top_stories": [
     {
       "id": "305cd11bbda4ec92466037635385363d",
-      "title": "Global Microsoft Azure and M365 Outage Causes Massive Disruptions",
-      "summary": "Microsoft suffered a major global cloud outage affecting Azure storage, HashiCorp HCP Terraform, Microsoft 365, and downstream services due to a bad update. The incident highlighted significant weaknesses in the engineering practices and cloud resilience of Microsoft's infrastructure.",
-      "why_it_matters": "Cloud service outages directly impact infrastructure reliability, deployment pipelines, and operational availability for applications hosted on Azure.",
+      "title": "Global Azure Outage Caused by Storage and Downstream Service Failures",
+      "summary": "Microsoft suffered a global Azure outage that affected Azure storage and a dozen downstream services. Reports indicate that a bad software update was the cause of the disruption.",
+      "why_it_matters": "Global cloud provider outages disrupt dependent infrastructure, CI/CD pipelines, and hosted application availability.",
       "item_ids": [
         "305cd11bbda4ec92466037635385363d",
-        "dfdd7fcf61e22ad0a94f42f7a34aff90",
-        "422e0bb2d0ddff76d1c0d2f8f1832735",
-        "5e0385666107395344929ff3496fd57c"
+        "dfdd7fcf61e22ad0a94f42f7a34aff90"
       ],
       "primary_url": null,
       "first_shown": "2026-12-13T23:02:08.833281Z",
-      "last_shown": "2026-12-14T14:01:31.114163Z"
-    },
-    {
-      "id": "1d9f6b4c9f6af7678a89daee30d026c9",
-      "title": "Cloudflare and Cisco OpenDNS to Withdraw Services in Belgium Over Copyright Ruling",
-      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium following a court order to block copyright-infringing websites. Cisco similarly announced it will pull OpenDNS services in Belgium, criticizing the local copyright law for weakening DNS resilience.",
-      "why_it_matters": "DNS infrastructure changes and local court-ordered blocks affect resolver availability and regional network routing for developers.",
-      "item_ids": [
-        "1d9f6b4c9f6af7678a89daee30d026c9",
-        "76c4e393b2330225bccc1c4c648bb90b",
-        "cc0c48e3064243312febba5d2ef148e9"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-13T16:02:04.495373Z",
-      "last_shown": "2026-12-14T14:01:31.114163Z"
+      "last_shown": "2026-12-14T14:56:36.697986Z"
     },
     {
       "id": "112b657097d8a8e70366623e1efd3903",
-      "title": "Australian Supermarket Woolworths and UK Nuclear Fusion Agency Hit by Cyberattacks",
-      "summary": "Australian supermarket Woolworths resorted to manual procedures to restock stores following cyberattacks, while Britain's national fusion lab severed its connection to Microsoft services after a breach. Both organizations confirmed ongoing response and containment efforts.",
-      "why_it_matters": "Cybersecurity incidents targeting large supply chain and research organizations underline risks to enterprise and critical infrastructure.",
+      "title": "Woolworths Group Uses Manual Procedures Following Cyberattacks",
+      "summary": "Australian supermarket Woolworths has been forced to use manual procedures to get food into stores following recent cyberattacks. The company provided an operational update regarding the ongoing security incident.",
+      "why_it_matters": "Supply chain disruptions and cyber incidents impacting retail operations highlight operational resilience risks.",
       "item_ids": [
         "112b657097d8a8e70366623e1efd3903",
-        "fa84756dfe31830746200da31d490892",
-        "9722541a8f53aac45965c22552ce8e3e"
+        "fa84756dfe31830746200da31d490892"
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T11:01:38.511293Z",
-      "last_shown": "2026-12-14T14:01:31.114163Z"
+      "last_shown": "2026-12-14T14:56:36.697986Z"
     },
+    {
+      "id": "cc0c48e3064243312febba5d2ef148e9",
+      "title": "Cisco and Cloudflare to Withdraw DNS Services in Belgium Due to Copyright Ruling",
+      "summary": "Cisco is pulling OpenDNS and Cloudflare is withdrawing its 1.1.1.1 public DNS resolver from Belgium. The actions follow a Belgian court order requiring DNS providers to block access to copyright-infringing websites, which officials warn weakens European DNS resilience.",
+      "why_it_matters": "Changes to public DNS availability and regional legal blocks can impact name resolution architecture and network connectivity.",
+      "item_ids": [
+        "cc0c48e3064243312febba5d2ef148e9",
+        "76c4e393b2330225bccc1c4c648bb90b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-13T16:02:04.495373Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "fd3feaf82e1eb3d9b849ece778378e22",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "summary": null,
+      "why_it_matters": "A timing leak vulnerability in Dropbear SSH allows the extraction of ECDSA private keys, requiring immediate patching for secure shell infrastructure.",
+      "item_ids": [
+        "fd3feaf82e1eb3d9b849ece778378e22"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T02:02:09.997800Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "a42c998aacbe88dd8b26c664490be642",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "why_it_matters": "A vulnerability in Microsoft 365 dubbed SoftSeal allowed attackers to spoof over 100 brands in phishing emails that successfully bypassed email authentication checks.",
+      "item_ids": [
+        "a42c998aacbe88dd8b26c664490be642"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T14:56:36.697986Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "a76ae775d5d9b0974e6247fa15740e77",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+      "why_it_matters": "Etherscan disclosed that its servers were breached after attackers exploited recently disclosed security flaws in Microsoft ASP.NET and IIS.",
+      "item_ids": [
+        "a76ae775d5d9b0974e6247fa15740e77"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T11:01:38.511293Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "3a5daf25d5277bdb404f9be2101f21bd",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+      "why_it_matters": "Threat actors are exploiting a critical Vite bug to plant backdoors targeting AI coding tools like Claude Code and Codex.",
+      "item_ids": [
+        "3a5daf25d5277bdb404f9be2101f21bd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T09:01:24.746682Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "10642eb424185a8640861848435593ae",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+      "why_it_matters": "Security researchers identified Kryptos Logic as the supplier of zero-day exploits used in Intellexa Predator spyware attacks.",
+      "item_ids": [
+        "10642eb424185a8640861848435593ae"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T14:56:36.697986Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "ea47b0171256fde795ef560aa0206fec",
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+      "why_it_matters": "The official Zotero MCP Python package repository was compromised to deliver malware targeting Windows and macOS systems.",
+      "item_ids": [
+        "ea47b0171256fde795ef560aa0206fec"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T14:01:31.114163Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    },
+    {
+      "id": "102354799938a32d9c4ecf1a58775523",
+      "title": "Why I Am Leaving Canonical",
+      "summary": null,
+      "why_it_matters": "High-profile departures from canonical maintainer teams impact open-source governance and community project roadmaps.",
+      "item_ids": [
+        "102354799938a32d9c4ecf1a58775523"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T04:02:06.791053Z",
+      "last_shown": "2026-12-14T14:56:36.697986Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "5124b4f082bd09c1822cb28b5759b863",
       "title": "DeepSeek-v4.1-Flash-1214",
@@ -34436,42 +34464,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T14:01:31.114163Z",
-      "last_shown": "2026-12-14T14:01:31.114163Z"
-    },
-    {
-      "id": "fd3feaf82e1eb3d9b849ece778378e22",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "summary": null,
-      "why_it_matters": "Details a critical timing leak vulnerability in Dropbear SSH that permits the extraction of ECDSA private keys.",
-      "item_ids": [
-        "fd3feaf82e1eb3d9b849ece778378e22"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T02:02:09.997800Z",
-      "last_shown": "2026-12-14T14:01:31.114163Z"
-    },
-    {
-      "id": "ea47b0171256fde795ef560aa0206fec",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
-      "why_it_matters": "Highlights supply chain risks involving malicious code injection within AI integration packages for developer tooling.",
-      "item_ids": [
-        "ea47b0171256fde795ef560aa0206fec"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T14:01:31.114163Z",
-      "last_shown": "2026-12-14T14:01:31.114163Z"
-    },
-    {
-      "id": "3a5daf25d5277bdb404f9be2101f21bd",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
-      "why_it_matters": "Warns of active exploitation targeting Vite build tools to compromise AI coding assistants like Claude Code and Codex.",
-      "item_ids": [
-        "3a5daf25d5277bdb404f9be2101f21bd"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T09:01:24.746682Z",
       "last_shown": "2026-12-14T14:01:31.114163Z"
     },
     {
@@ -34509,9 +34501,7 @@
       "primary_url": null,
       "first_shown": "2026-12-13T20:02:06.939367Z",
       "last_shown": "2026-12-14T14:01:31.114163Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "b4ae82241da41e607399fcd32aa78eb2",
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
@@ -34525,36 +34515,12 @@
       "last_shown": "2026-12-14T13:01:37.080648Z"
     },
     {
-      "id": "102354799938a32d9c4ecf1a58775523",
-      "title": "Why I Am Leaving Canonical",
-      "summary": null,
-      "why_it_matters": "High-profile departures from major Linux and open-source entities impact project governance and community leadership.",
-      "item_ids": [
-        "102354799938a32d9c4ecf1a58775523"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T04:02:06.791053Z",
-      "last_shown": "2026-12-14T13:01:37.080648Z"
-    },
-    {
       "id": "f7b55bc4c7e8eb1f42c7a4bdde53328b",
       "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
       "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
       "why_it_matters": "Government mandates requiring instant messaging apps to bind accounts to SIM cards alter authentication and onboarding requirements for developers.",
       "item_ids": [
         "f7b55bc4c7e8eb1f42c7a4bdde53328b"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T11:01:38.511293Z",
-      "last_shown": "2026-12-14T13:01:37.080648Z"
-    },
-    {
-      "id": "a76ae775d5d9b0974e6247fa15740e77",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-      "why_it_matters": "Exploitation of ASP.NET and IIS vulnerabilities emphasizes the constant need to patch web server infrastructure against active threats.",
-      "item_ids": [
-        "a76ae775d5d9b0974e6247fa15740e77"
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T11:01:38.511293Z",
@@ -34606,30 +34572,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-13T16:02:04.495373Z",
-      "last_shown": "2026-12-14T09:01:24.746682Z"
-    },
-    {
-      "id": "29e53ec016f47088f3eb382a9e17b4ab",
-      "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
-      "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
-      "why_it_matters": "Enables in-place repair for unbootable Windows Azure virtual machines without needing external recovery VMs.",
-      "item_ids": [
-        "29e53ec016f47088f3eb382a9e17b4ab"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T09:01:24.746682Z",
-      "last_shown": "2026-12-14T09:01:24.746682Z"
-    },
-    {
-      "id": "9818513568bc4b6bc7b79731806d43b7",
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-      "why_it_matters": "Delivers an emergency out-of-band fix for Bluetooth hands-free calling issues introduced in a Windows 11 update.",
-      "item_ids": [
-        "9818513568bc4b6bc7b79731806d43b7"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T09:01:24.746682Z",
       "last_shown": "2026-12-14T09:01:24.746682Z"
     }
   ]
