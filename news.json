@@ -1,6 +1,114 @@
 {
-  "generated_at": "2026-12-14T08:02:11.155386Z",
+  "generated_at": "2026-12-14T09:01:24.746682Z",
   "items": [
+    {
+      "id": "276aecb896093467a753da9ff0f617fc",
+      "title": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+      "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Buoyant, the company behind the Linkerd service mesh, has announced the general availability of Kinference, an open source inference control plane for Kubernetes. The project, pronounced \"kay-inference\", sits on top of the vLLM inference engine and adds routing, load balancing and policy-driven control to self-hosted inference. By Matt Saunders",
+      "published_at": "2026-12-14T09:00:00Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "9818513568bc4b6bc7b79731806d43b7",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "published_at": "2026-12-14T08:44:29Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "29e53ec016f47088f3eb382a9e17b4ab",
+      "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+      "url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
+      "published_at": "2026-12-14T08:38:00Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "acefb6ee7a10e25fc7f97ac4f3424e6c",
+      "title": "Analyzing the Buildkite incident on Nov 11, 2026",
+      "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-14T08:23:27Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": "https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "3a5daf25d5277bdb404f9be2101f21bd",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+      "published_at": "2026-12-14T07:57:25Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "009693601b8eebd846d9e0cd32cb6ac1",
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+      "published_at": "2026-12-14T07:48:35Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "2fbb47997f514f0cb5793dfde1c21e07",
       "title": "Poor man’s dynamic derivations",
@@ -110,6 +218,24 @@
       "importance": 4
     },
     {
+      "id": "afb2df580290e6c473fd66e1ed516397",
+      "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
+      "url": "https://metastatus.com/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "https://www.reuters.com/technology/metas-instagram-facebook-...",
+      "published_at": "2026-12-14T05:34:22Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50885734",
+      "points": 49,
+      "comments": 33,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
       "id": "c4d5643228e5292d04155fc43c4bbd2a",
       "title": "TortoiseGit for Everyone",
       "url": "https://github.com/TurkeyMan/tortilla",
@@ -164,6 +290,24 @@
       "importance": 4
     },
     {
+      "id": "80447796dd2cbbbb506b8d8a50882fee",
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "url": "https://github.com/JustDashboard/Just-Dashboard",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-14T04:45:40Z",
+      "fetched_at": "2026-12-14T09:01:24.746682Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50885345",
+      "points": 8,
+      "comments": 1,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
+      "importance": null
+    },
+    {
       "id": "d40b859ac4cf924116feca24f4803542",
       "title": "MIT professors envision a new university to address engineer shortage",
       "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
@@ -210,8 +354,8 @@
       "published_at": "2026-12-14T01:37:28Z",
       "fetched_at": "2026-12-14T03:02:16.591222Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50883914",
-      "points": 453,
-      "comments": 527,
+      "points": 478,
+      "comments": 573,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -264,8 +408,8 @@
       "published_at": "2026-12-14T00:45:48Z",
       "fetched_at": "2026-12-14T02:02:09.997800Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50883499",
-      "points": 74,
-      "comments": 11,
+      "points": 79,
+      "comments": 12,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -300,12 +444,12 @@
       "published_at": "2026-12-14T00:33:06Z",
       "fetched_at": "2026-12-14T03:02:16.591222Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50883376",
-      "points": 63,
-      "comments": 19,
+      "points": 65,
+      "comments": 21,
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "fd3feaf82e1eb3d9b849ece778378e22",
@@ -318,8 +462,8 @@
       "published_at": "2026-12-14T00:31:21Z",
       "fetched_at": "2026-12-14T02:02:09.997800Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50883369",
-      "points": 263,
-      "comments": 89,
+      "points": 285,
+      "comments": 98,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -377,7 +521,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "102354799938a32d9c4ecf1a58775523",
@@ -390,8 +534,8 @@
       "published_at": "2026-12-13T23:31:19Z",
       "fetched_at": "2026-12-14T01:02:08.337196Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50882876",
-      "points": 319,
-      "comments": 75,
+      "points": 362,
+      "comments": 85,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -447,7 +591,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -480,8 +624,8 @@
       "published_at": "2026-12-13T21:00:41Z",
       "fetched_at": "2026-12-13T22:02:05.407878Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50881180",
-      "points": 177,
-      "comments": 73,
+      "points": 182,
+      "comments": 74,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -539,7 +683,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cc8103e58455904eaa250b474159d344",
@@ -552,8 +696,8 @@
       "published_at": "2026-12-13T20:14:45Z",
       "fetched_at": "2026-12-13T22:02:05.407878Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50880582",
-      "points": 78,
-      "comments": 65,
+      "points": 98,
+      "comments": 95,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -588,8 +732,8 @@
       "published_at": "2026-12-13T19:58:37Z",
       "fetched_at": "2026-12-13T21:02:09.030418Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50880426",
-      "points": 252,
-      "comments": 807,
+      "points": 264,
+      "comments": 852,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -642,8 +786,8 @@
       "published_at": "2026-12-13T19:39:58Z",
       "fetched_at": "2026-12-13T21:02:09.030418Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50880229",
-      "points": 489,
-      "comments": 210,
+      "points": 513,
+      "comments": 219,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -696,8 +840,8 @@
       "published_at": "2026-12-13T18:56:23Z",
       "fetched_at": "2026-12-13T20:02:06.939367Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50879762",
-      "points": 231,
-      "comments": 167,
+      "points": 238,
+      "comments": 171,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -755,7 +899,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c0a66b047cb367a7054f71f5c5cc5e57",
@@ -861,7 +1005,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -1043,7 +1187,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "86110cd3b357ec59a1a1817a83e13c31",
@@ -1074,8 +1218,8 @@
       "published_at": "2026-12-13T14:28:14Z",
       "fetched_at": "2026-12-13T15:02:05.898090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876802",
-      "points": 491,
-      "comments": 234,
+      "points": 507,
+      "comments": 239,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -1092,7 +1236,7 @@
       "published_at": "2026-12-13T14:26:20Z",
       "fetched_at": "2026-12-13T17:02:03.562761Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876782",
-      "points": 288,
+      "points": 292,
       "comments": 42,
       "engineering": false,
       "blog": null,
@@ -1146,8 +1290,8 @@
       "published_at": "2026-12-13T14:14:38Z",
       "fetched_at": "2026-12-13T15:02:05.898090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876644",
-      "points": 349,
-      "comments": 148,
+      "points": 356,
+      "comments": 150,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1218,8 +1362,8 @@
       "published_at": "2026-12-13T13:22:22Z",
       "fetched_at": "2026-12-13T15:02:05.898090Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50876124",
-      "points": 316,
-      "comments": 375,
+      "points": 330,
+      "comments": 379,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -1326,8 +1470,8 @@
       "published_at": "2026-12-13T11:30:43Z",
       "fetched_at": "2026-12-13T13:02:08.873463Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50875205",
-      "points": 293,
-      "comments": 130,
+      "points": 296,
+      "comments": 131,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -1455,7 +1599,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -1650,8 +1794,8 @@
       "published_at": "2026-12-13T04:08:35Z",
       "fetched_at": "2026-12-13T21:02:09.030418Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50872748",
-      "points": 158,
-      "comments": 42,
+      "points": 164,
+      "comments": 47,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -1869,7 +2013,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -2033,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f1c16a3d1df6d7283f177265f3d0c345",
@@ -24572,150 +24716,6 @@
       "importance": 2
     },
     {
-      "id": "7607d4462f6d3ea855e3ac832818a310",
-      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New […]",
-      "published_at": "2026-12-07T09:00:02Z",
-      "fetched_at": "2026-12-07T09:01:49.355450Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "b19f2d4630109bc80853a29efed32f59",
-      "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
-      "url": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for efficient AI operation",
-      "published_at": "2026-12-07T09:00:00Z",
-      "fetched_at": "2026-12-07T09:01:49.355450Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "6020228078b5333c5e6b298b32a1a0e7",
-      "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
-      "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-07T08:50:45Z",
-      "fetched_at": "2026-12-07T09:01:49.355450Z",
-      "discussion_url": "https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "8891c685b1e59812bc49d37057242e3f",
-      "title": "So all software is free as in money now?",
-      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-07T08:43:46Z",
-      "fetched_at": "2026-12-07T12:01:59.648704Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50792816",
-      "points": 323,
-      "comments": 261,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "7daa256ae9cbd9ab7f9b9a1229b579f2",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "published_at": "2026-12-07T08:30:41Z",
-      "fetched_at": "2026-12-07T09:01:49.355450Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 5
-    },
-    {
-      "id": "c27802840acd29f709a0a5752c59ea2a",
-      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-07T08:28:33Z",
-      "fetched_at": "2026-12-07T11:01:49.883940Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50792703",
-      "points": 100,
-      "comments": 33,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "10502c710e062ab0772cb40aac3dbf67",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "tech",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "published_at": "2026-12-07T08:28:10Z",
-      "fetched_at": "2026-12-07T09:01:49.355450Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "231093b112f7fa4f82aef2f6030eb37e",
-      "title": "Steadfast Update III - It's Coming Together",
-      "url": "https://noteflakes.com/articles/2026-12-07-steadfast-update-3",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-07T08:18:16Z",
-      "fetched_at": "2026-12-07T09:01:49.355450Z",
-      "discussion_url": "https://lobste.rs/s/e9pgdz/steadfast_update_iii_it_s_coming_together",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
       "id": "6ea67d70e3e9cef75eedee556d12ce03",
       "title": "How we sped up Forester by 10x",
       "url": "https://www.forester-notes.org/K9UX/",
@@ -34601,54 +34601,128 @@
   "top_stories": [
     {
       "id": "305cd11bbda4ec92466037635385363d",
-      "title": "Microsoft Azure Suffers Global Storage Outage Affecting Downstream Services",
-      "summary": "Microsoft has experienced a global outage affecting Azure storage and a dozen downstream services. The incident appears to have been caused by a bad update rather than an AI-powered cyberattack.",
-      "why_it_matters": "Engineers relying on Azure cloud infrastructure and connected dependent services experienced downtime or degraded availability.",
+      "title": "Bad Update Causes Global Microsoft Azure Storage Outage",
+      "summary": "Microsoft suffered a global outage affecting Azure storage and a dozen downstream services. The disruption was attributed to a bad update rather than an external cyberattack.",
+      "why_it_matters": "Engineers hosting infrastructure on Azure experienced outages across dependent cloud services.",
       "item_ids": [
         "305cd11bbda4ec92466037635385363d",
         "dfdd7fcf61e22ad0a94f42f7a34aff90"
       ],
       "primary_url": null,
       "first_shown": "2026-12-13T23:02:08.833281Z",
-      "last_shown": "2026-12-14T08:02:11.155386Z"
+      "last_shown": "2026-12-14T09:01:24.746682Z"
     },
     {
       "id": "cc0c48e3064243312febba5d2ef148e9",
-      "title": "Cisco to Shut Down OpenDNS in Belgium Following Copyright Dispute",
-      "summary": "Cisco announced it will pull OpenDNS service in Belgium on December 17 following domestic copyright rulings. The service has become unavailable to users located in Belgium.",
-      "why_it_matters": "Engineers and networks operating in Belgium can no longer use OpenDNS for public resolution or DNS filtering.",
+      "title": "Cisco to Pull OpenDNS from Belgium Following Copyright Court Order",
+      "summary": "Cisco announced it will shut down OpenDNS services in Belgium on December 17. The move comes in response to local copyright law enforcement and court rulings requiring DNS-level blocking.",
+      "why_it_matters": "Developers and network administrators in Belgium will no longer be able to resolve DNS queries using OpenDNS.",
       "item_ids": [
         "cc0c48e3064243312febba5d2ef148e9",
         "1d9f6b4c9f6af7678a89daee30d026c9"
       ],
       "primary_url": null,
       "first_shown": "2026-12-13T16:02:04.495373Z",
-      "last_shown": "2026-12-14T08:02:11.155386Z"
+      "last_shown": "2026-12-14T09:01:24.746682Z"
+    },
+    {
+      "id": "3a5daf25d5277bdb404f9be2101f21bd",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+      "why_it_matters": "Threat actors are weaponizing a critical Vite flaw to extract credentials and tokens for developer tools like Claude Code and Codex.",
+      "item_ids": [
+        "3a5daf25d5277bdb404f9be2101f21bd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T09:01:24.746682Z",
+      "last_shown": "2026-12-14T09:01:24.746682Z"
     },
     {
       "id": "fd3feaf82e1eb3d9b849ece778378e22",
       "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "summary": null,
-      "why_it_matters": "Exposes an ECDSA private key timing leak vulnerability (CVE-2026-146431) in the widely used Dropbear SSH server.",
+      "why_it_matters": "A timing leak vulnerability in Dropbear SSH permits extraction of private ECDSA host keys.",
       "item_ids": [
         "fd3feaf82e1eb3d9b849ece778378e22"
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T02:02:09.997800Z",
-      "last_shown": "2026-12-14T08:02:11.155386Z"
+      "last_shown": "2026-12-14T09:01:24.746682Z"
     },
     {
       "id": "b4ae82241da41e607399fcd32aa78eb2",
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "summary": null,
-      "why_it_matters": "Brings Vulkan 1.4 support to Apple Silicon M4 Macs alongside the release of Gravity Linux for desktop Linux users.",
+      "why_it_matters": "Adds Vulkan 1.4 support for Apple M4 silicon and announces a new Linux distribution release.",
       "item_ids": [
         "b4ae82241da41e607399fcd32aa78eb2"
       ],
       "primary_url": null,
       "first_shown": "2026-12-13T23:02:08.833281Z",
-      "last_shown": "2026-12-14T08:02:11.155386Z"
+      "last_shown": "2026-12-14T09:01:24.746682Z"
     },
+    {
+      "id": "52ce7294c3dcb8ec048e8ee76b2e1a05",
+      "title": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales",
+      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński",
+      "why_it_matters": "Provides distributed analytics query execution across multiple nodes for DuckDB workloads.",
+      "item_ids": [
+        "52ce7294c3dcb8ec048e8ee76b2e1a05"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-13T16:02:04.495373Z",
+      "last_shown": "2026-12-14T09:01:24.746682Z"
+    },
+    {
+      "id": "276aecb896093467a753da9ff0f617fc",
+      "title": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+      "summary": "Buoyant, the company behind the Linkerd service mesh, has announced the general availability of Kinference, an open source inference control plane for Kubernetes. The project, pronounced \"kay-inference\", sits on top of the vLLM inference engine and adds routing, load balancing and policy-driven control to self-hosted inference. By Matt Saunders",
+      "why_it_matters": "Introduces an open-source inference control plane specifically for orchestrating AI models on Kubernetes.",
+      "item_ids": [
+        "276aecb896093467a753da9ff0f617fc"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T09:01:24.746682Z",
+      "last_shown": "2026-12-14T09:01:24.746682Z"
+    },
+    {
+      "id": "29e53ec016f47088f3eb382a9e17b4ab",
+      "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+      "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
+      "why_it_matters": "Enables in-place repair for unbootable Windows Azure virtual machines without needing external recovery VMs.",
+      "item_ids": [
+        "29e53ec016f47088f3eb382a9e17b4ab"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T09:01:24.746682Z",
+      "last_shown": "2026-12-14T09:01:24.746682Z"
+    },
+    {
+      "id": "9818513568bc4b6bc7b79731806d43b7",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "why_it_matters": "Delivers an emergency out-of-band fix for Bluetooth hands-free calling issues introduced in a Windows 11 update.",
+      "item_ids": [
+        "9818513568bc4b6bc7b79731806d43b7"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T09:01:24.746682Z",
+      "last_shown": "2026-12-14T09:01:24.746682Z"
+    },
+    {
+      "id": "009693601b8eebd846d9e0cd32cb6ac1",
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+      "why_it_matters": "Addresses actively exploited vulnerabilities across Mitel MiCollab and MiVoice virtual appliances.",
+      "item_ids": [
+        "009693601b8eebd846d9e0cd32cb6ac1"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T09:01:24.746682Z",
+      "last_shown": "2026-12-14T09:01:24.746682Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "76c4e393b2330225bccc1c4c648bb90b",
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -34671,18 +34745,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T08:02:11.155386Z",
-      "last_shown": "2026-12-14T08:02:11.155386Z"
-    },
-    {
-      "id": "52ce7294c3dcb8ec048e8ee76b2e1a05",
-      "title": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales",
-      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński",
-      "why_it_matters": "Enables engineers to execute DuckDB SQL queries across multi-node clusters via the new DuckDB Scales extension.",
-      "item_ids": [
-        "52ce7294c3dcb8ec048e8ee76b2e1a05"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-13T16:02:04.495373Z",
       "last_shown": "2026-12-14T08:02:11.155386Z"
     },
     {
@@ -34720,9 +34782,7 @@
       "primary_url": null,
       "first_shown": "2026-12-14T06:02:12.417393Z",
       "last_shown": "2026-12-14T08:02:11.155386Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "bed1a079fd787964482a011937545e37",
       "title": "Researchers find video games can distract and hinder AI cyberattacks",
@@ -34783,66 +34843,6 @@
       "primary_url": null,
       "first_shown": "2026-12-13T15:02:05.898090Z",
       "last_shown": "2026-12-14T05:02:17.513071Z"
-    },
-    {
-      "id": "ec0774e579a78fe80a1a29e6386e09be",
-      "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-      "summary": null,
-      "why_it_matters": "Tech companies are rolling back non-disclosure agreements under mounting pressure, shifting transparency norms across the industry.",
-      "item_ids": [
-        "ec0774e579a78fe80a1a29e6386e09be"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-13T18:02:15.051365Z",
-      "last_shown": "2026-12-14T03:02:16.591222Z"
-    },
-    {
-      "id": "c84fba5315b5be1340b9dfa8578ebf95",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "why_it_matters": "Highlights advanced image manipulation capabilities in newer generative AI editing models.",
-      "item_ids": [
-        "c84fba5315b5be1340b9dfa8578ebf95"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-13T17:02:03.562761Z",
-      "last_shown": "2026-12-14T02:02:09.997800Z"
-    },
-    {
-      "id": "2de6c1f19e8ad6f41fa7f9f8e34d6234",
-      "title": "Voyager 1 resumes talking to engineers after a computer reset",
-      "summary": "Have you tried turning it off and on again? Allow two days for a reply",
-      "why_it_matters": "Details remote deep-space systems recovery procedures following computer resets.",
-      "item_ids": [
-        "2de6c1f19e8ad6f41fa7f9f8e34d6234"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T00:02:13.731764Z",
-      "last_shown": "2026-12-14T02:02:09.997800Z"
-    },
-    {
-      "id": "dee90b6e6f12e6722698ee9192105099",
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "summary": null,
-      "why_it_matters": "Seagate selling out its entire upcoming year's HDD supply and raising prices highlights severe hardware supply constraints.",
-      "item_ids": [
-        "dee90b6e6f12e6722698ee9192105099"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-13T04:02:06.204848Z",
-      "last_shown": "2026-12-14T01:02:08.337196Z"
-    },
-    {
-      "id": "afa7a56bd4acd762eb17655eaa2656b4",
-      "title": "Installing PWA just became way easier",
-      "summary": null,
-      "why_it_matters": "Simplifies progressive web app installation flows, improving user acquisition for web developers.",
-      "item_ids": [
-        "afa7a56bd4acd762eb17655eaa2656b4"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-13T09:02:13.594896Z",
-      "last_shown": "2026-12-14T00:02:13.731764Z"
     }
   ]
 }
