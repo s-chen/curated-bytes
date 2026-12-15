@@ -1,23 +1,95 @@
 {
-  "generated_at": "2026-12-15T09:01:27.597529Z",
+  "generated_at": "2026-12-15T10:01:22.047824Z",
   "items": [
     {
-      "id": "d65376e11d48ef5b3a99fc6391e2f9a2",
-      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
-      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
+      "id": "44a5431404fe4847e2d494fff74ea3a0",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
       "category": "tech",
-      "summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server. However, it keeps native tests for anything that happens below the UI, and adds a few guardrails so a green test result actually means something. By Shoumik Chakravarty",
-      "published_at": "2026-12-15T09:00:00Z",
-      "fetched_at": "2026-12-15T09:01:27.597529Z",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "published_at": "2026-12-15T09:54:27Z",
+      "fetched_at": "2026-12-15T10:01:22.047824Z",
       "discussion_url": null,
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
-      "review": "kept",
-      "importance": 3
+      "blog": null,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "9095f81372ec9b5321ed2acb3b3611dd",
+      "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-15T09:34:54Z",
+      "fetched_at": "2026-12-15T10:01:22.047824Z",
+      "discussion_url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": null,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "a0ff039d7e99fb5d849fd4c34cf5e957",
+      "title": "AJ Bell admits intruder accessed customer account information",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Another British investment platform falls victim to a security breach in less than a week",
+      "published_at": "2026-12-15T09:28:00Z",
+      "fetched_at": "2026-12-15T10:01:22.047824Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": null,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "db9115961bf9603fc54541570e500c78",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+      "published_at": "2026-12-15T09:27:30Z",
+      "fetched_at": "2026-12-15T10:01:22.047824Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": null,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "9b5428827cc05cd2248fce347e9f0f63",
+      "title": "I Already Had OpenSSH",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-15T09:23:00Z",
+      "fetched_at": "2026-12-15T10:01:22.047824Z",
+      "discussion_url": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": null,
+      "review": "pending",
+      "importance": null
     },
     {
       "id": "698528082027db755de61e549218c3d9",
@@ -36,6 +108,24 @@
       "blog": false,
       "review": "kept",
       "importance": 4
+    },
+    {
+      "id": "d65376e11d48ef5b3a99fc6391e2f9a2",
+      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server. However, it keeps native tests for anything that happens below the UI, and adds a few guardrails so a green test result actually means something. By Shoumik Chakravarty",
+      "published_at": "2026-12-15T09:00:00Z",
+      "fetched_at": "2026-12-15T09:01:27.597529Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "dcb15416fed23c6c4303c9b3696eb765",
@@ -72,6 +162,24 @@
       "blog": false,
       "review": "kept",
       "importance": 4
+    },
+    {
+      "id": "ee2b966ff74f191c303a88d1444fa4c7",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
+      "published_at": "2026-12-15T08:46:42Z",
+      "fetched_at": "2026-12-15T10:01:22.047824Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": null,
+      "review": "pending",
+      "importance": null
     },
     {
       "id": "1bb967ae190126c84ab29f0530d49232",
@@ -24752,114 +24860,6 @@
       "importance": 2
     },
     {
-      "id": "4f0d4ee0dce7ea8622629d0e126b8894",
-      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
-      "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu",
-      "published_at": "2026-12-08T10:00:00Z",
-      "fetched_at": "2026-12-08T11:01:46.292184Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "422d9d28454419e3f2224a03cd8323e1",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-      "published_at": "2026-12-08T09:57:06Z",
-      "fetched_at": "2026-12-08T10:02:02.502484Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "442e666b8ef5d045187e01b45f3f92c1",
-      "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
-      "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enforce distributional guarantees, and emit content-addressed sealed decision manifests for auditable, EU AI Act-ready production workflows. By Agnivesh Middela, Pradeep Gunjala, Pierre Vassal",
-      "published_at": "2026-12-08T09:30:00Z",
-      "fetched_at": "2026-12-08T10:02:02.502484Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "83b19f31f38c26a669f334a5762fcf99",
-      "title": "How is ARM so cheap??",
-      "url": "https://blog.costgraph.ai/how-is-arm-so-cheap/",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-08T09:28:09Z",
-      "fetched_at": "2026-12-08T10:02:02.502484Z",
-      "discussion_url": "https://lobste.rs/s/qstuhc/how_is_arm_so_cheap",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "dc8ce9a74ae4f1c6b00bdc0b603f1c2a",
-      "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
-      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
-      "published_at": "2026-12-08T09:14:00Z",
-      "fetched_at": "2026-12-08T10:02:02.502484Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "fe2fb8f645814dff4bf9d035550fe4dc",
-      "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
-      "url": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call",
-      "published_at": "2026-12-08T09:04:00Z",
-      "fetched_at": "2026-12-08T10:02:02.502484Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "9784a781ddaed9231b6d8220667b7d60",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -34863,7 +34863,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-15T05:01:24.933939Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "47a279a0061e5693fbfac296a338fa5a",
@@ -34879,7 +34879,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-13T23:02:08.833281Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "cd7ffc6ba24992ee22cdc5e2dc456ca3",
@@ -34893,7 +34893,7 @@
       ],
       "primary_url": "https://diicot.ro/mass-media/6861-comunicat-de-presa-14-12-2026",
       "first_shown": "2026-12-14T18:01:36.646979Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "7f95edc1fb2b37c5d13519223cb16eea",
@@ -34908,7 +34908,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T20:01:25.598191Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "192c179b9b7f020b36a8d7e951416574",
@@ -34923,7 +34923,7 @@
       ],
       "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
       "first_shown": "2026-12-14T17:01:39.014613Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "2b806612694e3dd4b4da68c9e9f20a38",
@@ -34936,7 +34936,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T23:01:28.164717Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "752dae91f911939cea4bbc668b345a0d",
@@ -34949,7 +34949,7 @@
       ],
       "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
       "first_shown": "2026-12-14T14:56:36.697986Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "a2a4f7079fd2e8ac402d6ea97bbb0ae7",
@@ -34962,7 +34962,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T16:01:23.812361Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "ebf1f240e618810cd1d09d99b7f2d4e6",
@@ -34976,7 +34976,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-14T14:56:36.697986Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     },
     {
       "id": "d6b68538fb912db2c28aa2a1f02213e8",
@@ -34989,7 +34989,7 @@
       ],
       "primary_url": "https://www.getmailbird.com/mailbird-next-release-notes",
       "first_shown": "2026-12-14T21:01:26.238552Z",
-      "last_shown": "2026-12-15T09:01:27.597529Z"
+      "last_shown": "2026-12-15T10:01:22.047824Z"
     }
   ],
   "past_top_stories": [
