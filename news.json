@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-16T21:01:39.839360Z",
+  "generated_at": "2026-12-16T21:25:36.810345Z",
   "items": [
+    {
+      "id": "abe46fc338191696a3879fb84996dad9",
+      "title": "Faster Program Loading on Linux",
+      "url": "https://arxiv.org/abs/2612.23814",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": "Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process often uses only a fraction of that image. We speed up loading by changing how the linker, the…",
+      "published_at": "2026-12-16T21:17:52Z",
+      "fetched_at": "2026-12-16T21:25:36.810345Z",
+      "discussion_url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "05848e6d764412a54fbd67e820558b81",
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-16T21:10:20Z",
+      "fetched_at": "2026-12-16T21:25:36.810345Z",
+      "discussion_url": "https://lobste.rs/s/0tev1o/feed_readers_have_design_issues",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "58d3cc07c781158d4192dcdc13c40186",
+      "title": "OpenCode – Degraded Performance",
+      "url": "https://opencode.ai/status/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-16T20:58:30Z",
+      "fetched_at": "2026-12-16T21:25:36.810345Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50926021",
+      "points": 7,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "54d6accff2522b67f7312861b93a79f8",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -17,7 +71,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "0ec6905ed7e2d532a68fa012c52cb6a0",
@@ -107,7 +161,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dbbb6c23ede1d0061b17ae5b50298155",
@@ -125,7 +179,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "1e9a9ecd4e626dbe519e2d25019a8f8d",
@@ -156,8 +210,8 @@
       "published_at": "2026-12-16T20:31:53Z",
       "fetched_at": "2026-12-16T21:01:39.839360Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50925648",
-      "points": 5,
-      "comments": 1,
+      "points": 18,
+      "comments": 9,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -215,7 +269,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6fbb6e4ca2d4f3123ffe2c0f298f346f",
@@ -228,8 +282,8 @@
       "published_at": "2026-12-16T20:07:25Z",
       "fetched_at": "2026-12-16T21:01:39.839360Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50925298",
-      "points": 45,
-      "comments": 2,
+      "points": 92,
+      "comments": 28,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -282,8 +336,8 @@
       "published_at": "2026-12-16T19:55:58Z",
       "fetched_at": "2026-12-16T21:01:39.839360Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50925118",
-      "points": 20,
-      "comments": 1,
+      "points": 41,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -305,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8f9fae992fb2d519cf049d7b408d6f7c",
@@ -390,8 +444,8 @@
       "published_at": "2026-12-16T19:22:42Z",
       "fetched_at": "2026-12-16T20:01:31.967133Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50924605",
-      "points": 79,
-      "comments": 33,
+      "points": 89,
+      "comments": 48,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -408,12 +462,12 @@
       "published_at": "2026-12-16T19:19:40Z",
       "fetched_at": "2026-12-16T20:01:31.967133Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50924548",
-      "points": 106,
-      "comments": 18,
+      "points": 145,
+      "comments": 45,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c9d1508ae9a6bcdf22e97fc7832f00d3",
@@ -426,8 +480,8 @@
       "published_at": "2026-12-16T19:15:05Z",
       "fetched_at": "2026-12-16T20:01:31.967133Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50924467",
-      "points": 57,
-      "comments": 14,
+      "points": 69,
+      "comments": 20,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -498,7 +552,7 @@
       "published_at": "2026-12-16T19:01:09Z",
       "fetched_at": "2026-12-16T20:01:31.967133Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50924255",
-      "points": 28,
+      "points": 33,
       "comments": 7,
       "engineering": false,
       "blog": false,
@@ -516,12 +570,12 @@
       "published_at": "2026-12-16T18:58:40Z",
       "fetched_at": "2026-12-16T20:01:31.967133Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50924202",
-      "points": 925,
-      "comments": 216,
+      "points": 1192,
+      "comments": 278,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "91823ca33d682fbebe64d9c33f3647ec",
@@ -539,7 +593,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "b7cd9ba1914b9a3927b178f61a2f1e40",
@@ -588,12 +642,12 @@
       "published_at": "2026-12-16T18:45:47Z",
       "fetched_at": "2026-12-16T20:01:31.967133Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50923985",
-      "points": 91,
-      "comments": 21,
+      "points": 119,
+      "comments": 30,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a4c95b780e74041ab5364ba88c1ae838",
@@ -611,7 +665,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "c850ab94234b2be8bb372582667c5057",
@@ -719,7 +773,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c907bd2cad31d6103fa489460f55dc61",
@@ -737,7 +791,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "8aa7311e149954463e8777b2d8206ab1",
@@ -791,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "aa17e795bc063f42dc5c986561b10150",
@@ -822,8 +876,8 @@
       "published_at": "2026-12-16T17:54:12Z",
       "fetched_at": "2026-12-16T19:01:27.777037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50923155",
-      "points": 55,
-      "comments": 17,
+      "points": 68,
+      "comments": 21,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -894,8 +948,8 @@
       "published_at": "2026-12-16T17:40:07Z",
       "fetched_at": "2026-12-16T19:01:27.777037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50922922",
-      "points": 51,
-      "comments": 5,
+      "points": 53,
+      "comments": 6,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -935,7 +989,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6b4211a8101901de1874cf9a3815a266",
@@ -1115,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "a313d68f6fd8f284ef1c50cbfacd9ddb",
@@ -1128,12 +1182,12 @@
       "published_at": "2026-12-16T16:53:55Z",
       "fetched_at": "2026-12-16T18:01:25.003704Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50922254",
-      "points": 170,
-      "comments": 58,
+      "points": 183,
+      "comments": 63,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c327c1fae07a7304763467704a8d95a3",
@@ -1205,7 +1259,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a76f31395f4db49532ce7fb886e8512c",
@@ -1218,8 +1272,8 @@
       "published_at": "2026-12-16T16:24:50Z",
       "fetched_at": "2026-12-16T17:01:24.175446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50921838",
-      "points": 159,
-      "comments": 155,
+      "points": 172,
+      "comments": 162,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1236,8 +1290,8 @@
       "published_at": "2026-12-16T16:23:17Z",
       "fetched_at": "2026-12-16T18:01:25.003704Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50921804",
-      "points": 215,
-      "comments": 93,
+      "points": 234,
+      "comments": 102,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1254,8 +1308,8 @@
       "published_at": "2026-12-16T16:22:03Z",
       "fetched_at": "2026-12-16T17:01:24.175446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50921788",
-      "points": 320,
-      "comments": 245,
+      "points": 331,
+      "comments": 258,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1308,8 +1362,8 @@
       "published_at": "2026-12-16T16:03:28Z",
       "fetched_at": "2026-12-16T17:01:24.175446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50921547",
-      "points": 542,
-      "comments": 247,
+      "points": 558,
+      "comments": 260,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1421,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "627e4c4b5e5968d0b908b0dcf93138e3",
@@ -1475,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a585fc52b7295819b0426a6dfabf0ad1",
@@ -1529,7 +1583,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1c62b805dd5de14803651073d88b0233",
@@ -1601,7 +1655,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "09a4efc743988f42d79ae370ca00bc25",
@@ -1745,7 +1799,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b32d6f5ac0ed6185047a1ee04a8fc587",
@@ -1835,7 +1889,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "15e4442157f95f9f5c89594db4be1871",
@@ -1907,7 +1961,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "02dd5b30244cbbb7a4457072680b069e",
@@ -1943,7 +1997,25 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
+    },
+    {
+      "id": "2bf2b85cdff32eddedbcd64ce31c84e4",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "published_at": "2026-12-16T14:00:00Z",
+      "fetched_at": "2026-12-16T15:01:24.154109Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "a9690528ba665540156174f5f36a3f57",
@@ -1961,7 +2033,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "412cc97aeed771a08e923779f0a45e1d",
@@ -1982,24 +2054,6 @@
       "importance": 3
     },
     {
-      "id": "2bf2b85cdff32eddedbcd64ce31c84e4",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "published_at": "2026-12-16T14:00:00Z",
-      "fetched_at": "2026-12-16T15:01:24.154109Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "96acf7b0a1349c50b6d7e98fb240eb53",
       "title": "Security updates for Wednesday",
       "url": "https://lwn.net/Articles/1114412/",
@@ -2015,7 +2069,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "da06b1d95f92a2de017dc67c28b3e753",
@@ -2051,7 +2105,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "24d6555a50f2469a280515636b42cebf",
@@ -2087,7 +2141,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "361529c72a0372c52845662136b766c5",
@@ -2159,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "10d25232c282e200b2f844b48ea1684d",
@@ -2555,7 +2609,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5a8311fee232bf210be8c328aa5d00b3",
@@ -2879,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5d23da41c210a457ccd1a78920fb47c5",
@@ -2933,7 +2987,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f663fb54f2bdeff5cbc370f263dae254",
@@ -3473,7 +3527,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4f3067943e86835d9d4f977440d5dce2",
@@ -3671,7 +3725,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9af389c798232155b25e40359bc53245",
@@ -3977,7 +4031,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "58c75202089a8c3785b667103da9b7b0",
@@ -4229,7 +4283,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "98ab21c8e408767395ceeb0cb79d0444",
@@ -4354,8 +4408,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "07808f421548bcfd63bad456c1714bc5",
@@ -4463,7 +4517,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "1b64151bcfa96e25190b1e837eec2cb0",
@@ -4481,7 +4535,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9ab7471c8d0e9edb7e3b30ad05b30b3b",
@@ -4571,7 +4625,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "839acb219d9740d3087e4f23b07f0f51",
@@ -4607,7 +4661,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "712c7c0342556644da4749c81aa1e662",
@@ -4697,7 +4751,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "92d8105e3dfa54b9a4571bea06e4c8cc",
@@ -4859,7 +4913,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6a0835f04dce0238b9e9a8c2f3a6f04e",
@@ -4877,7 +4931,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ce202e96c57824beacd9c2ca638b50e6",
@@ -5183,7 +5237,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "838fbb5e3b843d1a51f26df0d79b0277",
@@ -5327,7 +5381,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "48e839381166faf8f92c85198e19f657",
@@ -5471,7 +5525,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ed794cb6b117fbf9bd22086d7554676c",
@@ -5757,9 +5811,9 @@
       "points": null,
       "comments": null,
       "engineering": true,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "bc4abbd9e2de877e329d69aecf2e4047",
@@ -5777,7 +5831,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "f2cc550cf54d9a5c257758774f1d4060",
@@ -24896,132 +24950,6 @@
       "importance": 2
     },
     {
-      "id": "12adb3ba7367e9f4efbcd330fe45a38e",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "published_at": "2026-12-09T21:17:22Z",
-      "fetched_at": "2026-12-09T22:01:49.619904Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "c5c8d13930e8385f63d0618c80350fd5",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T21:16:45Z",
-      "fetched_at": "2026-12-09T23:01:49.320498Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50828982",
-      "points": 683,
-      "comments": 317,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "65ae2181e22137455cae69b3d5429020",
-      "title": "Dynamicland at Eyeo (2018)",
-      "url": "https://dynamicland.org/2018/Dynamicland_at_Eyeo/",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T21:15:59Z",
-      "fetched_at": "2026-12-09T22:01:49.619904Z",
-      "discussion_url": "https://lobste.rs/s/dles2i/dynamicland_at_eyeo_2018",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "b3367a235e8e88f94587f6fe7733b17e",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "published_at": "2026-12-09T21:15:28Z",
-      "fetched_at": "2026-12-09T22:01:49.619904Z",
-      "discussion_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "2391b25c107f8885f262b3d7d2923737",
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T21:04:49Z",
-      "fetched_at": "2026-12-09T22:01:49.619904Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50828826",
-      "points": 39,
-      "comments": 23,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "e7cd4c5c2de474d107af2d5c1ae62dcd",
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T21:03:04Z",
-      "fetched_at": "2026-12-10T00:01:48.427544Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50828804",
-      "points": 317,
-      "comments": 120,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 5
-    },
-    {
-      "id": "9194c86a087a3e7cd3eb4113b4d8d974",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T21:02:22Z",
-      "fetched_at": "2026-12-09T22:01:49.619904Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50828791",
-      "points": 209,
-      "comments": 236,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "ad49d74809e3d28df5fdc128b70a895f",
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -35194,48 +35122,140 @@
   ],
   "top_stories": [
     {
-      "id": "0eb02c85fc4266e550220f72f410f0bd",
-      "title": "Google to pay $1B FTC settlement and allow schools to disable AI search",
-      "summary": "Google has agreed to a $1 billion settlement with the Federal Trade Commission regarding AI integration in school-focused products. As part of the agreement, Google will reverse its policy and allow schools to turn off AI overviews and search features.",
-      "why_it_matters": "Changes compliance and deployment options for educational institutions managing Google software tools.",
+      "id": "7966f8eb653575b1f5cdf35d392ee69c",
+      "title": "Google reaches $1B FTC settlement over AI in school search products",
+      "summary": "Google will pay a $1 billion FTC settlement and reverse its policy requiring AI overviews in school-focused products. The settlement allows schools to switch off AI in Search after previously claiming the features were too deeply integrated.",
+      "why_it_matters": "This impacts educational software deployments and administrative control over AI features in school environments.",
       "item_ids": [
-        "0eb02c85fc4266e550220f72f410f0bd",
         "7966f8eb653575b1f5cdf35d392ee69c",
         "392f9472171dace6558a0633f48cec8c",
         "ee6c646d0493244aa90eedf3d1c79d8c"
       ],
-      "primary_url": null,
+      "primary_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
+      "last_shown": "2026-12-16T21:25:36.810345Z"
     },
     {
-      "id": "b7cd9ba1914b9a3927b178f61a2f1e40",
-      "title": "Cisco warns of actively exploited CVSS 10.0 vulnerability in ASA and FTD firewalls",
-      "summary": "Cisco has issued warnings regarding a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software. The critical flaw, tracked as CVE-2026-131524, is being actively exploited in the wild.",
-      "why_it_matters": "Requires immediate patching for security engineers managing corporate network infrastructure and firewalls.",
+      "id": "15b5d8cbd83527fe74f26ec2cd94671e",
+      "title": "Cisco warns of critical ASA and FTD firewall vulnerability actively exploited",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software. The flaw, tracked as CVE-2026-131524 with a CVSS score of 10.0, is being actively exploited in the wild.",
+      "why_it_matters": "Infrastructure and security engineers must patch immediately to prevent remote attackers from taking complete control of vulnerable firewalls.",
       "item_ids": [
-        "b7cd9ba1914b9a3927b178f61a2f1e40",
-        "15b5d8cbd83527fe74f26ec2cd94671e"
+        "15b5d8cbd83527fe74f26ec2cd94671e",
+        "b7cd9ba1914b9a3927b178f61a2f1e40"
       ],
       "primary_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
       "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
+      "last_shown": "2026-12-16T21:25:36.810345Z"
     },
     {
-      "id": "91b6b241bbe4394d7d494a4a32f29516",
-      "title": "CISA and security agencies flag critical VMware vCenter authentication bypass exploited in attacks",
-      "summary": "CISA has warned that attackers are actively exploiting critical authentication bypass vulnerabilities in VMware vCenter Server. The flaws allow unauthorized actors to gain access, hijack directories, and steal secrets.",
-      "why_it_matters": "Demands urgent patching to prevent system compromise across enterprise virtualized environments.",
+      "id": "11313d91d3abeda1fd2b96749da88666",
+      "title": "Critical Fortinet FortiWeb authentication bypass flaw under active attack",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts and access internal systems. Security researchers spotted exploitation in the wild following the vendor's disclosure.",
+      "why_it_matters": "Administrators managing FortiWeb deployments face immediate compromise risks from active exploitation of backdoor authentication bypasses.",
       "item_ids": [
-        "91b6b241bbe4394d7d494a4a32f29516",
-        "1c62b805dd5de14803651073d88b0233",
+        "11313d91d3abeda1fd2b96749da88666",
+        "e804ba2452fdba8c9594dba0f378ebde"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T21:01:39.839360Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    },
+    {
+      "id": "710555aff98c0adee78f43da625b43ff",
+      "title": "Google gives researchers early access to Gemini Titanium",
+      "summary": "Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access to Gemini Titanium. The model launch has drawn substantial discussion among developers and security analysts.",
+      "why_it_matters": "Highlights the security auditing results and capabilities of next-generation foundational models.",
+      "item_ids": [
+        "710555aff98c0adee78f43da625b43ff",
+        "a51bf48cb23ca0606a598cf8231a322a"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T21:25:36.810345Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    },
+    {
+      "id": "7b7b88f843923f533a003bf277eec20e",
+      "title": "Report: North Korean hackers stole record cryptocurrency in 2026",
+      "summary": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026, according to a new report. The activity accounts for the vast majority of global crypto theft during the year.",
+      "why_it_matters": null,
+      "item_ids": [
+        "7b7b88f843923f533a003bf277eec20e",
+        "4f13b74353ef9bfbb3199f69c6a2970c"
+      ],
+      "primary_url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+      "first_shown": "2026-12-16T21:01:39.839360Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    },
+    {
+      "id": "22c18b56137e5426426aeaa374f3d912",
+      "title": "Adobe lets users disable generative AI across Creative Cloud apps",
+      "summary": "Adobe is introducing a new setting that lets users completely turn off generative AI features like Generative Fill in Photoshop and Lightroom. The move follows complaints from photographers over AI editing tools and image authenticity concerns.",
+      "why_it_matters": "Gives creative professionals and developers more granular control over application features and software behavior.",
+      "item_ids": [
+        "22c18b56137e5426426aeaa374f3d912",
+        "2bf2b85cdff32eddedbcd64ce31c84e4"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T21:25:36.810345Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    },
+    {
+      "id": "8b173c14d47f1038842785ac7bcba469",
+      "title": "Meta adds teen safety limits and scrolling restrictions following settlement",
+      "summary": "Following a settlement with state attorneys general, Meta will limit teens to two hours of daily usage across Instagram and Facebook starting next year. The company is also adding 15-minute break reminders and restricting app use at night and during school.",
+      "why_it_matters": null,
+      "item_ids": [
+        "8b173c14d47f1038842785ac7bcba469",
+        "191956c625c5e30cfc30455307994e63"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T21:25:36.810345Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    },
+    {
+      "id": "6dc81d13d884a8253e8dc47a844ef4e0",
+      "title": "Allstate attributes continuous service disruptions to AI-driven cyberattacks",
+      "summary": "Allstate Corporation stated that service disruptions beginning in mid-November were caused by continuous, AI-driven cyberattacks. The insurance giant insists it is still investigating the scope and impact but does not expect a material financial impact.",
+      "why_it_matters": "Demonstrates the scale and persistence of automated, AI-augmented cyber threats targeting major corporate infrastructure.",
+      "item_ids": [
+        "6dc81d13d884a8253e8dc47a844ef4e0",
+        "eaf4fd2a16632bc6ed096375f92dd4a0",
+        "a1390fd3c689e9d6eb13c95236528d35"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T05:01:21.291857Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    },
+    {
+      "id": "fd9215367de7d4eb15bfd0c97161c6f0",
+      "title": "CISA warns of actively exploited VMware vCenter and ONLYOFFICE flaws",
+      "summary": "CISA has added critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog. Ransomware gangs and threat actors are actively exploiting the flaws to gain unauthorized access.",
+      "why_it_matters": "Security teams must prioritize patching VMware vCenter and ONLYOFFICE instances to block active ransomware deployment.",
+      "item_ids": [
         "fd9215367de7d4eb15bfd0c97161c6f0",
+        "1c62b805dd5de14803651073d88b0233",
         "cb8a27e0fc3a47524dbd725ca30af863"
       ],
-      "primary_url": "https://www.kaseya.com/resource/when-backup-meets-security-in-the-msp-stack",
+      "primary_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce",
       "first_shown": "2026-12-16T08:50:43.942763Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
+      "last_shown": "2026-12-16T21:25:36.810345Z"
     },
+    {
+      "id": "9fdf0b49afbd529a39eecef07831ef6a",
+      "title": "24-year-old Oracle Database flaw allows remote command execution without login",
+      "summary": "A critical pre-authentication remote code execution vulnerability hidden for 24 years in Oracle Database's default configuration allows attackers to run operating system commands with system privileges without an account. Oracle has released security patches for the flaw.",
+      "why_it_matters": "Database administrators must apply updates immediately to prevent unauthenticated remote code execution across network-accessible databases.",
+      "item_ids": [
+        "9fdf0b49afbd529a39eecef07831ef6a",
+        "4219cfbd337dcba9368a90b1e1e4c5a9"
+      ],
+      "primary_url": "https://xint.io/blog/oracle24shell-remote-code-execution",
+      "first_shown": "2026-12-16T08:01:23.126028Z",
+      "last_shown": "2026-12-16T21:25:36.810345Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "e3fb8da4dab3676adc2107fc176a676c",
       "title": "Police recover over $200 million of stolen Nvidia chips from cargo heist",
@@ -35247,59 +35267,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
-    },
-    {
-      "id": "6dc81d13d884a8253e8dc47a844ef4e0",
-      "title": "Allstate blames recent service disruptions on ongoing AI-driven cyberattacks",
-      "summary": "Insurance giant Allstate has confirmed that recent service disruptions were caused by continuous AI-driven cyberattacks. The company stated it is investigating the scope of the incident but does not expect a material financial impact.",
-      "why_it_matters": "Demonstrates real-world impacts of automated, AI-powered threat campaigns targeting enterprise infrastructure.",
-      "item_ids": [
-        "6dc81d13d884a8253e8dc47a844ef4e0",
-        "eaf4fd2a16632bc6ed096375f92dd4a0",
-        "a1390fd3c689e9d6eb13c95236528d35"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T05:01:21.291857Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
-    },
-    {
-      "id": "7b7b88f843923f533a003bf277eec20e",
-      "title": "Report shows North Korea behind majority of global cryptocurrency theft in 2026",
-      "summary": "Reports indicate that North Korean hackers stole a record $7.4 billion in cryptocurrency, accounting for 83% of global crypto theft. The funds are reportedly used to support state initiatives.",
-      "why_it_matters": "Signals escalating security threats from nation-state actors targeting cryptocurrency infrastructure and exchanges.",
-      "item_ids": [
-        "7b7b88f843923f533a003bf277eec20e",
-        "4f13b74353ef9bfbb3199f69c6a2970c"
-      ],
-      "primary_url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
-      "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
-    },
-    {
-      "id": "e804ba2452fdba8c9594dba0f378ebde",
-      "title": "Hackers exploit critical FortiWeb authentication bypass flaw to create rogue accounts",
-      "summary": "Threat actors are actively exploiting a critical authentication bypass vulnerability in Fortinet FortiWeb devices. The exploit allows attackers to create backdoor administrator accounts and access internal networks.",
-      "why_it_matters": "Poses severe security risks for enterprise networks relying on affected Fortinet security appliances.",
-      "item_ids": [
-        "e804ba2452fdba8c9594dba0f378ebde",
-        "11313d91d3abeda1fd2b96749da88666"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-16T21:01:39.839360Z"
-    },
-    {
-      "id": "9fdf0b49afbd529a39eecef07831ef6a",
-      "title": "24-year-old Oracle database flaw allows unauthenticated remote command execution",
-      "summary": "A critical pre-authentication remote code execution vulnerability hidden for 24 years in Oracle Database's default configuration allows attackers to run operating system commands without an account. Oracle has released patches to address the issue.",
-      "why_it_matters": "Exposes long-standing database installations to severe remote takeover risks requiring immediate remediation.",
-      "item_ids": [
-        "9fdf0b49afbd529a39eecef07831ef6a",
-        "4219cfbd337dcba9368a90b1e1e4c5a9"
-      ],
-      "primary_url": "https://xint.io/blog/oracle24shell-remote-code-execution",
-      "first_shown": "2026-12-16T08:01:23.126028Z",
       "last_shown": "2026-12-16T21:01:39.839360Z"
     },
     {
@@ -35325,9 +35292,7 @@
       "primary_url": null,
       "first_shown": "2026-12-16T21:01:39.839360Z",
       "last_shown": "2026-12-16T21:01:39.839360Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "f6f0e8b8d0e0d201ad9e3fae91fb3e12",
       "title": "NemesIIS Worm Exploits Critical Vulnerability to Target Unpatched IIS Servers",
@@ -35419,44 +35384,6 @@
       "primary_url": null,
       "first_shown": "2026-12-15T19:01:26.795206Z",
       "last_shown": "2026-12-16T19:01:27.777037Z"
-    },
-    {
-      "id": "83fb83d1df8140401edaac57b22bdc19",
-      "title": "Google Announces Lyria 4 Music AI with Structured Generation",
-      "summary": "Google has announced Lyria 4, the latest iteration of its music-generation AI model developed by DeepMind. The system introduces enhanced creative controls by laying out a structured song outline—ranging from intros and verses to choruses and bridges—before generating audio.",
-      "why_it_matters": null,
-      "item_ids": [
-        "83fb83d1df8140401edaac57b22bdc19",
-        "d899a509eb41bed4994698ad9154e516"
-      ],
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
-      "first_shown": "2026-12-15T20:01:32.514171Z",
-      "last_shown": "2026-12-16T18:01:25.003704Z"
-    },
-    {
-      "id": "1b486cdf9ba125db65a20fb87b52500d",
-      "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
-      "summary": "The UK's Competition and Markets Authority ordered Meta to allow rival AI agents back onto WhatsApp while its investigation continues. Meta faces potential hefty fines if it keeps competitors locked out of the messaging platform.",
-      "why_it_matters": "Regulatory intervention in platform access rules directly impacts how developers and competing AI services distribute conversational models.",
-      "item_ids": [
-        "1b486cdf9ba125db65a20fb87b52500d",
-        "f68d20b311009eab2e2f734820aba9a0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-15T18:01:26.255516Z",
-      "last_shown": "2026-12-16T11:01:28.098346Z"
-    },
-    {
-      "id": "5d23da41c210a457ccd1a78920fb47c5",
-      "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
-      "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads. By Matt Saunders",
-      "why_it_matters": "Distributed tracing tools incorporating generative observability features change how engineers debug microservices.",
-      "item_ids": [
-        "5d23da41c210a457ccd1a78920fb47c5"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T11:01:28.098346Z",
-      "last_shown": "2026-12-16T11:01:28.098346Z"
     }
   ]
 }
