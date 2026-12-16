@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-16T05:01:21.291857Z",
+  "generated_at": "2026-12-16T06:01:25.596193Z",
   "items": [
+    {
+      "id": "c208967fb613d017df496a1386d45379",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the…",
+      "published_at": "2026-12-16T05:30:37Z",
+      "fetched_at": "2026-12-16T06:01:25.596193Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "3c8a1b1d499e1ab7e91528013b9b8ce2",
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-16T04:54:00Z",
+      "fetched_at": "2026-12-16T06:01:25.596193Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50915069",
+      "points": 25,
+      "comments": 16,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 1
+    },
+    {
+      "id": "4f3067943e86835d9d4f977440d5dce2",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully…",
+      "published_at": "2026-12-16T04:43:43Z",
+      "fetched_at": "2026-12-16T06:01:25.596193Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914988",
+      "points": 8,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "f6f0e8b8d0e0d201ad9e3fae91fb3e12",
       "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
@@ -17,7 +71,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "6fc40c3053e038e2ef7759b22ad869d2",
@@ -30,11 +84,29 @@
       "published_at": "2026-12-16T03:48:44Z",
       "fetched_at": "2026-12-16T05:01:21.291857Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50914597",
-      "points": 23,
-      "comments": 4,
+      "points": 72,
+      "comments": 38,
       "engineering": false,
       "blog": false,
-      "review": "pending",
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "a49829347296e86d464522940b02eb56",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-16T03:48:24Z",
+      "fetched_at": "2026-12-16T06:01:25.596193Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914594",
+      "points": 10,
+      "comments": 3,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
       "importance": null
     },
     {
@@ -71,7 +143,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "71a6962d2ebe97eb088d326e095b7276",
@@ -102,8 +174,8 @@
       "published_at": "2026-12-16T01:42:12Z",
       "fetched_at": "2026-12-16T03:01:24.777855Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50913660",
-      "points": 61,
-      "comments": 19,
+      "points": 83,
+      "comments": 30,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -174,8 +246,8 @@
       "published_at": "2026-12-16T00:36:57Z",
       "fetched_at": "2026-12-16T01:01:26.765690Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50913048",
-      "points": 510,
-      "comments": 222,
+      "points": 595,
+      "comments": 235,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -197,7 +269,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7d2de0eb80d1ceb4fc1c7257d32e0973",
@@ -233,7 +305,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "cb701220ea508d444e016bb2ed9d0761",
@@ -246,8 +318,8 @@
       "published_at": "2026-12-16T00:03:43Z",
       "fetched_at": "2026-12-16T01:01:26.765690Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50912733",
-      "points": 72,
-      "comments": 57,
+      "points": 82,
+      "comments": 64,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -305,7 +377,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "2d2b4af3649d1ba4cdc033eb4b7079a4",
@@ -341,7 +413,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "91ba2646e43161daef85b41d5fa55a78",
@@ -449,7 +521,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "91b6b241bbe4394d7d494a4a32f29516",
@@ -480,8 +552,8 @@
       "published_at": "2026-12-15T22:07:20Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50911482",
-      "points": 283,
-      "comments": 91,
+      "points": 318,
+      "comments": 93,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -521,7 +593,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ef68a29d7defbd8e07c2d8ab100404d0",
@@ -534,8 +606,8 @@
       "published_at": "2026-12-15T21:57:34Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50911359",
-      "points": 137,
-      "comments": 183,
+      "points": 153,
+      "comments": 198,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -575,7 +647,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f39e94dcf381356d984bf6ceea8d6aff",
@@ -624,8 +696,8 @@
       "published_at": "2026-12-15T21:21:36Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50910904",
-      "points": 82,
-      "comments": 23,
+      "points": 89,
+      "comments": 24,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -665,7 +737,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "80be8a4561ffb67c5a4b917d745ff9b0",
@@ -701,7 +773,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "e609eb11a55ddafd6befd33b2324b26e",
@@ -732,8 +804,8 @@
       "published_at": "2026-12-15T20:48:44Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50910525",
-      "points": 352,
-      "comments": 101,
+      "points": 356,
+      "comments": 102,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -827,7 +899,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "205bdc5c9f53106bf19ce602f3d91f78",
@@ -899,7 +971,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "9ab7471c8d0e9edb7e3b30ad05b30b3b",
@@ -917,7 +989,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "3aefb0fba7907fdb290acc98b01e3747",
@@ -971,7 +1043,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b52ad551526a46d4d695db4cb7187a03",
@@ -1002,8 +1074,8 @@
       "published_at": "2026-12-15T19:14:36Z",
       "fetched_at": "2026-12-15T20:01:32.514171Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50909348",
-      "points": 688,
-      "comments": 264,
+      "points": 729,
+      "comments": 277,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1097,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "303912afebe010f9f2d4285f01d9ca46",
@@ -1115,7 +1187,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "92d8105e3dfa54b9a4571bea06e4c8cc",
@@ -1218,8 +1290,8 @@
       "published_at": "2026-12-15T18:36:08Z",
       "fetched_at": "2026-12-15T20:01:32.514171Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50908817",
-      "points": 85,
-      "comments": 85,
+      "points": 90,
+      "comments": 90,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1259,7 +1331,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "a8b4e3773a44a6465687f9e0195a6dcf",
@@ -1308,8 +1380,8 @@
       "published_at": "2026-12-15T18:02:09Z",
       "fetched_at": "2026-12-15T19:01:26.795206Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50908326",
-      "points": 269,
-      "comments": 235,
+      "points": 294,
+      "comments": 248,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1547,7 +1619,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "58bc4cba929cff47279f8624821ca3e8",
@@ -1560,8 +1632,8 @@
       "published_at": "2026-12-15T17:26:23Z",
       "fetched_at": "2026-12-15T18:01:26.255516Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50907779",
-      "points": 156,
-      "comments": 47,
+      "points": 159,
+      "comments": 49,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1619,7 +1691,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "0f0dfee58dcf4a18e57d77aee6537269",
@@ -1709,7 +1781,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "b08a8a25061b1a6e04dc6f77f022fae5",
@@ -1830,7 +1902,7 @@
       "published_at": "2026-12-15T16:32:53Z",
       "fetched_at": "2026-12-15T18:01:26.255516Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50906969",
-      "points": 123,
+      "points": 125,
       "comments": 82,
       "engineering": false,
       "blog": false,
@@ -1853,7 +1925,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6b76a274f0839c7ac8217c54083131b9",
@@ -1889,7 +1961,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ed794cb6b117fbf9bd22086d7554676c",
@@ -1907,7 +1979,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "d6b9fd5629179d2b6409cddab841e6fd",
@@ -1925,7 +1997,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "0e0a9c66be7b70b0688c873671f89f70",
@@ -1974,12 +2046,12 @@
       "published_at": "2026-12-15T16:19:24Z",
       "fetched_at": "2026-12-15T18:01:26.255516Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50906767",
-      "points": 177,
-      "comments": 107,
+      "points": 187,
+      "comments": 111,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3e7df33cba556a490d171378b0ac66a8",
@@ -1997,7 +2069,25 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
+    },
+    {
+      "id": "042637a50837f22347daab17184cf5e5",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "published_at": "2026-12-15T16:18:25Z",
+      "fetched_at": "2026-12-16T06:01:25.596193Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "308a727b52efe7fdaf46bb39ef7665f7",
@@ -2064,8 +2154,8 @@
       "published_at": "2026-12-15T16:03:32Z",
       "fetched_at": "2026-12-15T18:01:26.255516Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50906571",
-      "points": 1923,
-      "comments": 991,
+      "points": 1979,
+      "comments": 1025,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -2267,7 +2357,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "1bb693924bf805e22a3d49775e630660",
@@ -2429,7 +2519,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "9f1ad18e9ca8d1da564926963c22430b",
@@ -2447,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "02f9f713485215b377f89a65f2dbfff7",
@@ -2537,7 +2627,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "23f217161e181cd72c6ca88b8b934176",
@@ -2771,7 +2861,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "185856d909e065b0d9519b3d87a68724",
@@ -2807,7 +2897,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8fcf02bfea2b5a4b3f94db156191d6a8",
@@ -2825,7 +2915,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "629164bfaa40036c47058b805835101e",
@@ -2843,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "31019f78680a34c8636d8f6b1efcfb5f",
@@ -2861,7 +2951,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "8343d37c7b9f691aab0622672f2a96c8",
@@ -2897,7 +2987,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "df0c9ea85bde782deb2e5a55a75337bc",
@@ -2987,7 +3077,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b55cf1df982384ce0cbbe46b99da1899",
@@ -3095,7 +3185,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "045e673a631673f76702e9afa2b48a04",
@@ -3113,7 +3203,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "c8e3ff5d6bc7541885f527575b01fd4b",
@@ -3239,7 +3329,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8d9ed7ba184d1d24ab5c8b6cc8d988cc",
@@ -3419,7 +3509,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6dce556a73b27f1b3331206233954d22",
@@ -3455,7 +3545,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2eeaa6893221bd894bd427112275b6a2",
@@ -3473,7 +3563,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "595443ff7d3d00884b57ec862776fc12",
@@ -3527,7 +3617,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "36219e500c97f800f1c3b1a38db3574b",
@@ -3563,7 +3653,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "09cbbd693c34430edea21a6e1f4937e2",
@@ -3599,7 +3689,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9095f81372ec9b5321ed2acb3b3611dd",
@@ -3653,7 +3743,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "9b5428827cc05cd2248fce347e9f0f63",
@@ -3743,7 +3833,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ee2b966ff74f191c303a88d1444fa4c7",
@@ -4229,7 +4319,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b5427c81643f28aadaed2b414c041a68",
@@ -4463,7 +4553,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9624448045064cc93a1b16a44cd3b4bf",
@@ -4481,7 +4571,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6b2b25024ddef968ec5ec4a1d81c5411",
@@ -4931,7 +5021,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7d0a59788838a5f00f0c9af7bd370f34",
@@ -5003,7 +5093,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "742473a5a8262d797018d9a47ee4eca0",
@@ -5075,7 +5165,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "63feb8842347d625fcc430a24dd179cc",
@@ -5183,7 +5273,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f3a97638b8dbbb0bb5187349a0f59ab0",
@@ -5255,7 +5345,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d7646e49f29ffe2477e78c79cd8f0ba1",
@@ -5399,7 +5489,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "efd824ae6af7861ec23472aa34210379",
@@ -24590,240 +24680,6 @@
       "importance": 3
     },
     {
-      "id": "201b223e7e4f8de9b1cd5f6309d04f1c",
-      "title": "Rover Promo Codes and Referral Deals for December 2026",
-      "url": "https://www.wired.com/story/rover-promo-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Score your Rover promo code for December 2026.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "3c20245e16c822a15921f2dd38ab9a31",
-      "title": "Walmart Promo Codes: 20% Off for December 2026",
-      "url": "https://www.wired.com/story/top-walmart-promo-codes/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "5acd91069a7ef031edcedf2d4b844964",
-      "title": "Udemy Coupon Codes: 20% Off December 2026",
-      "url": "https://www.wired.com/story/udemy-promo-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "6c938ca382cdbcbd44b6aafd4d75fa37",
-      "title": "Instacart Promo Code: $15 Off | December 2026",
-      "url": "https://www.wired.com/story/instacart-promo/code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Find the best Instacart promo code for massive savings in December 2026.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "c5562982ef91d789f0499a05b006739a",
-      "title": "Expedia Coupons: 50% Off",
-      "url": "https://www.wired.com/story/expedia-coupon/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "ce0cdeac21bd08d2438f30f7602cac18",
-      "title": "Best Buy Discount Codes: 60% Off",
-      "url": "https://www.wired.com/story/best-buy-discount-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "ec1132bcc27cd287fd1305a483e0a0f9",
-      "title": "HP Coupon Codes and Deals December 2026",
-      "url": "https://www.wired.com/story/hp-coupon-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "053d3eb5cbc64d55f8fae50e173d658e",
-      "title": "Whoop Promo Codes: 20% Off This December 2026",
-      "url": "https://www.wired.com/story/whoop-promo-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "2d8fd4751bfdda912cbf8c3a3014ba73",
-      "title": "eBay Coupons: 20% Off in December 2026",
-      "url": "https://www.wired.com/story/ebay-coupon-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "a469fb0b5ed4479cea7eb86137517d5e",
-      "title": "Casetify Promo Codes | 15% Off December 2026",
-      "url": "https://www.wired.com/story/casetify-promo-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Keep your phone protected and your wallet happy with these proven strategies to secure a Casetify promo code, student discount, and sitewide deals.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "96505f2cfb026464e765f4a244f5dc53",
-      "title": "Braun Promo Codes: 15% Off December 2026",
-      "url": "https://www.wired.com/story/braun-promo-code/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Unlock exclusive savings on Braun IPL, shavers, and grooming products. Find verified Braun promo codes and expert tips to maximize your discounts.",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "751cc5efc7eb17132ba39df0c9fcd38d",
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR. A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static…",
-      "published_at": "2026-12-09T05:52:48Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "8cd608686e6a2a04addb56a444337eaa",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T05:08:06Z",
-      "fetched_at": "2026-12-09T07:01:53.126828Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50818663",
-      "points": 451,
-      "comments": 226,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "8f59f25bf6c95c1a7474d73cb8b51a76",
       "title": "Secure your repository in two minutes with gh secure",
       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
@@ -34852,6 +34708,21 @@
   ],
   "top_stories": [
     {
+      "id": "f6f0e8b8d0e0d201ad9e3fae91fb3e12",
+      "title": "Critical NemesIIS vulnerability targeted by self-spreading worms",
+      "summary": "Security vendor Trend Micro's Japanese operation and other organizations suffered data breaches after threat actors exploited the NemesIIS vulnerability affecting Microsoft IIS and ASP.NET servers. Self-spreading worms and cyberattackers are actively utilizing automated exploitation kits to breach unpatched systems.",
+      "why_it_matters": "Rampant exploitation of a critical web server vulnerability demands immediate patching and review of server infrastructure security postures.",
+      "item_ids": [
+        "f6f0e8b8d0e0d201ad9e3fae91fb3e12",
+        "1b64151bcfa96e25190b1e837eec2cb0",
+        "dcb15416fed23c6c4303c9b3696eb765",
+        "462bf11c439ea6ad22961031b77e0e42"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-15T23:01:26.832837Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
       "id": "91b6b241bbe4394d7d494a4a32f29516",
       "title": "Critical VMware and Windows Update Issues Cause Authentication and Performance Flaws",
       "summary": "A critical VMware vCenter auth-bypass vulnerability is being actively exploited to hijack SSO directories and steal secrets. Meanwhile, Microsoft warned that recent security updates cause performance freezes and TPM-related boot and sign-in issues on unsupported or specific systems.",
@@ -34863,104 +34734,119 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-16T05:01:21.291857Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
+      "id": "738af882bb5a1db15255e6d442b97d76",
+      "title": "Google brings free computer use to macOS Gemini app",
+      "summary": "Google is making computer use available for free in the macOS Gemini app, allowing the model to handle tedious or repetitive desktop tasks in a background window with a live preview. Apple also released iOS 27.3, introducing expanded capabilities for Siri AI.",
+      "why_it_matters": "Integration of free computer use into desktop operating systems expands the reach of agentic workflows directly onto user workstations.",
+      "item_ids": [
+        "738af882bb5a1db15255e6d442b97d76",
+        "e133ed5ff50be5384e0fa866fe520c08",
+        "8b8b32663045b557b8cc53704b63a0bd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T04:01:22.086864Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
+      "id": "dca0137ef91cfcead1a3e42477b4d373",
+      "title": "The New York Times strikes AI licensing deal with Google",
+      "summary": "The New York Times has struck a multiyear AI content licensing agreement with Google, allowing Google to train its AI models on the publisher's articles. Disney+ is also partnering to include fan videos and creator content starting with Avengers Doomsday.",
+      "why_it_matters": "Content licensing deals set precedents for how media publishers monetize and protect their intellectual property in AI training pipelines.",
+      "item_ids": [
+        "dca0137ef91cfcead1a3e42477b4d373",
+        "c112754b17ccdd7982c6a166c41131f1"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T06:01:25.596193Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
+      "id": "e258d7400ff601600c3628adf0e24340",
+      "title": "Tesla's assisted driving software approved in Europe under new name",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, clearing a regulatory hurdle for the automaker. Because the feature cannot drive itself, it is being rolled out in Europe under the name \"Assisted Driving\".",
+      "why_it_matters": "Regulatory approval in the EU shifts how autonomous and assisted driving features are legally classified and deployed across international markets.",
+      "item_ids": [
+        "e258d7400ff601600c3628adf0e24340",
+        "f3cc5b521338fef56ba5da8934dd3a75",
+        "173a731c5dd7422bdd0b6f5e206c80d3"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-15T19:01:26.795206Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
     },
     {
       "id": "63071376a490f675610da1fad425ceef",
-      "title": "Google Announces Lyria 4 Music Generation AI with Structural Outlines",
-      "summary": "Google has announced Lyria 4, the latest version of its DeepMind music-making AI. The model begins song generation by laying out a structured outline before producing audio tracks.",
-      "why_it_matters": "This provides developers and creators with enhanced structural control over AI-generated audio and music production.",
+      "title": "Google announces Lyria 4 music generation AI",
+      "summary": "Google has announced Lyria 4, the latest version of its music-making AI from DeepMind. The tool starts with an outline and layout of a song's structure before generating audio sections from intro to outro.",
+      "why_it_matters": "Advancements in structured generative audio give creators more granular control over AI-generated music production pipelines.",
       "item_ids": [
         "63071376a490f675610da1fad425ceef",
-        "d899a509eb41bed4994698ad9154e516",
-        "83fb83d1df8140401edaac57b22bdc19"
+        "83fb83d1df8140401edaac57b22bdc19",
+        "d899a509eb41bed4994698ad9154e516"
       ],
       "primary_url": null,
       "first_shown": "2026-12-15T20:01:32.514171Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
+      "id": "63a4b712880ec8a923e6104543f3ff19",
+      "title": "Apple delays Siri Recap and Live Rewind features",
+      "summary": "Apple is delaying the public release of Siri Recap and Live Rewind, two features that would have turned devices like the Apple Watch into always-listening tools. The company states it is continuing to refine its Audio Intelligence features while addressing privacy concerns.",
+      "why_it_matters": "Delays in privacy-sensitive AI features highlight ongoing regulatory and technical challenges around continuous recording on consumer hardware.",
+      "item_ids": [
+        "63a4b712880ec8a923e6104543f3ff19",
+        "8873161742c6d826409a67beaac713cf",
+        "efd824ae6af7861ec23472aa34210379"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T20:01:25.598191Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
+      "id": "7f03b4f76ae75ccca07d0623ed2cddd4",
+      "title": "Mailbird discloses supply chain attack on official downloads",
+      "summary": "Email client maker Mailbird suffered a supply chain compromise after malicious modifications were introduced to official installers and update packages. The breach delivered malware that provided attackers with access to Windows systems.",
+      "why_it_matters": "Compromised update distribution channels emphasize the critical risks inherent in software supply chains and official binary downloads.",
+      "item_ids": [
+        "7f03b4f76ae75ccca07d0623ed2cddd4",
+        "d6b68538fb912db2c28aa2a1f02213e8"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T21:01:26.238552Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    },
+    {
+      "id": "92d8105e3dfa54b9a4571bea06e4c8cc",
+      "title": "Wikimedia Foundation reports tripled hardware costs from AI data centers",
+      "summary": "The Wikimedia Foundation stated that price hikes from the ongoing shortage of RAM and other components driven by AI data centers have tripled its hardware costs. The nonprofit must now pay significantly more to operate its thousands of servers.",
+      "why_it_matters": "Surging hardware costs driven by AI infrastructure demand threaten the operational budgets of large-scale open web services.",
+      "item_ids": [
+        "92d8105e3dfa54b9a4571bea06e4c8cc",
+        "48e839381166faf8f92c85198e19f657"
+      ],
+      "primary_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond",
+      "first_shown": "2026-12-15T19:01:26.795206Z",
+      "last_shown": "2026-12-16T06:01:25.596193Z"
     },
     {
       "id": "128486f9815edc20b863d3984872f888",
-      "title": "Regulators Press Meta to Open WhatsApp to Rival AI Agents as Apps Expand",
-      "summary": "UK competition authorities have ordered Meta to allow rival AI agents back onto WhatsApp while investigations continue after Instinct was blocked. Concurrently, Meta is expanding availability of its Muse AI app with new Indian and Windows platform releases.",
-      "why_it_matters": "Regulatory interventions on messaging platforms directly impact how competing AI agent developers distribute conversational tools to consumers.",
+      "title": "Meta rolls out Muse app while facing regulatory pressure over WhatsApp",
+      "summary": "Meta is rolling out its Muse AI agent app on iOS in India and releasing a Windows app via the Microsoft Store. Meanwhile, the UK's Competition and Markets Authority ordered WhatsApp to allow rival AI agents after Meta blocked Instinct.",
+      "why_it_matters": "Regulatory interventions into messaging platform interoperability impact how AI assistant ecosystems distribute their features.",
       "item_ids": [
         "128486f9815edc20b863d3984872f888",
         "c8b9e62971f147d9d095db9e57d16a20",
-        "f68d20b311009eab2e2f734820aba9a0",
         "1b486cdf9ba125db65a20fb87b52500d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-15T18:01:26.255516Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
-    },
-    {
-      "id": "173a731c5dd7422bdd0b6f5e206c80d3",
-      "title": "Tesla Driver Assistance Software Approved and Rebranded in Europe",
-      "summary": "The European Union has approved Tesla's advanced driving system, clearing regulatory hurdles across member states. Alongside the approval, the driver assistance feature has been renamed to 'Assisted Driving' in Europe.",
-      "why_it_matters": "Regulatory approval opens up European markets for advanced driver-assistance features under revised compliance terms.",
-      "item_ids": [
-        "173a731c5dd7422bdd0b6f5e206c80d3",
-        "e258d7400ff601600c3628adf0e24340",
-        "f3cc5b521338fef56ba5da8934dd3a75"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-15T19:01:26.795206Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
-    },
-    {
-      "id": "efd824ae6af7861ec23472aa34210379",
-      "title": "Apple Delays Siri Recap and Live Rewind Features",
-      "summary": "Apple is delaying the public release of Siri Recap and Live Rewind features for its Apple Watch. The tools remain in beta as regulators review consent and always-on audio privacy concerns.",
-      "why_it_matters": "Delays in privacy-sensitive AI features impact deployment schedules for edge-based device intelligence.",
-      "item_ids": [
-        "efd824ae6af7861ec23472aa34210379",
-        "63a4b712880ec8a923e6104543f3ff19",
-        "8873161742c6d826409a67beaac713cf"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T20:01:25.598191Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
-    },
-    {
-      "id": "d6b68538fb912db2c28aa2a1f02213e8",
-      "title": "Mailbird Supply Chain Attack Compromises Official Installers with Malware",
-      "summary": "The official installer and update packages for the Mailbird email client were modified in a supply chain attack to deliver malware. The compromise provided attackers with unauthorized system access, prompting warnings for users to reinstall operating systems.",
-      "why_it_matters": "Software supply chain compromises in trusted desktop apps underscore the risks of compromised update distribution networks.",
-      "item_ids": [
-        "d6b68538fb912db2c28aa2a1f02213e8",
-        "7f03b4f76ae75ccca07d0623ed2cddd4"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T21:01:26.238552Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
-    },
-    {
-      "id": "e133ed5ff50be5384e0fa866fe520c08",
-      "title": "Apple Releases iOS 27.3 with Expanded Siri AI and iCloud Private Relay Fix",
-      "summary": "Apple has released iOS 27.3, introducing expanded capabilities for Siri AI alongside Safari and Health app updates. The release also includes security fixes and reintroduces an iCloud Private Relay bug that exposes real IP addresses.",
-      "why_it_matters": "OS updates combining major feature expansions with regression bugs require immediate security evaluation by developers and users.",
-      "item_ids": [
-        "e133ed5ff50be5384e0fa866fe520c08",
-        "8fcf02bfea2b5a4b3f94db156191d6a8"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T04:01:22.086864Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
-    },
-    {
-      "id": "48e839381166faf8f92c85198e19f657",
-      "title": "Wikimedia Foundation Reports Tripled Hardware Costs Driven by RAM Shortages and Bot Traffic",
-      "summary": "The Wikimedia Foundation announced that ongoing component shortages and hardware price hikes have tripled its server operational costs over the past year. The organization noted that heavy AI bot traffic is further compounding infrastructure pressures.",
-      "why_it_matters": "Escalating hardware and bandwidth expenses highlight the infrastructure burden that automated AI scraping and component shortages place on large-scale web hosts.",
-      "item_ids": [
-        "48e839381166faf8f92c85198e19f657",
-        "92d8105e3dfa54b9a4571bea06e4c8cc"
-      ],
-      "primary_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond",
-      "first_shown": "2026-12-15T19:01:26.795206Z",
-      "last_shown": "2026-12-16T05:01:21.291857Z"
-    },
+      "last_shown": "2026-12-16T06:01:25.596193Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "31019f78680a34c8636d8f6b1efcfb5f",
       "title": "Spotify Expands Audiobooks with 30-Hour Add-On and New Subscription Plans",
@@ -34985,22 +34871,6 @@
       "primary_url": null,
       "first_shown": "2026-12-16T05:01:21.291857Z",
       "last_shown": "2026-12-16T05:01:21.291857Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "dcb15416fed23c6c4303c9b3696eb765",
-      "title": "Self-spreading malware exploits critical NemesIIS vulnerability",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits a critical Microsoft ASP.NET and IIS vulnerability. Attackers are using the automated malware to scan for and breach vulnerable servers.",
-      "why_it_matters": "This critical vulnerability requires immediate emergency patching and monitoring for enterprise web infrastructure.",
-      "item_ids": [
-        "dcb15416fed23c6c4303c9b3696eb765",
-        "db9115961bf9603fc54541570e500c78",
-        "1b64151bcfa96e25190b1e837eec2cb0"
-      ],
-      "primary_url": "https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war",
-      "first_shown": "2026-12-15T23:01:26.832837Z",
-      "last_shown": "2026-12-16T04:01:22.086864Z"
     },
     {
       "id": "a872d5016d2147a5bad9f092d9dba9ad",
@@ -35025,21 +34895,6 @@
       "primary_url": null,
       "first_shown": "2026-12-16T01:01:26.765690Z",
       "last_shown": "2026-12-16T04:01:22.086864Z"
-    },
-    {
-      "id": "192c179b9b7f020b36a8d7e951416574",
-      "title": "Google launches Gemini Agent with free Mac computer use",
-      "summary": "Google has launched Gemini Agent, a free assistant that lives in a continuous thread and runs in a background window on macOS. The computer use feature is now available for free in the desktop app to handle repetitive tasks.",
-      "why_it_matters": "It brings integrated desktop automation tools directly to developers and general users at no cost.",
-      "item_ids": [
-        "192c179b9b7f020b36a8d7e951416574",
-        "f98f5829bfabf67ab596b8fac3ebc2ec",
-        "738af882bb5a1db15255e6d442b97d76",
-        "acf71eb61ce2eb2bc99c44f5364eb589"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T17:01:39.014613Z",
-      "last_shown": "2026-12-16T03:01:24.777855Z"
     },
     {
       "id": "6b2b25024ddef968ec5ec4a1d81c5411",
