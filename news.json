@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-16T08:01:23.126028Z",
+  "generated_at": "2026-12-16T08:50:43.942763Z",
   "items": [
+    {
+      "id": "2fc77162fef1b949495cdd53bca7f3a7",
+      "title": "Security through obscurity is over: All software must now be open source",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Until we adopt radical transparency, the security beatings will continue",
+      "published_at": "2026-12-16T08:32:00Z",
+      "fetched_at": "2026-12-16T08:50:43.942763Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "cb8a27e0fc3a47524dbd725ca30af863",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "published_at": "2026-12-16T08:29:14Z",
+      "fetched_at": "2026-12-16T08:50:43.942763Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
     {
       "id": "01d71b7dd7afb2bae3df9492e27856be",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
@@ -20,6 +56,24 @@
       "importance": 4
     },
     {
+      "id": "2f7a862604c650f611aea62c84438c93",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+      "published_at": "2026-12-16T07:14:09Z",
+      "fetched_at": "2026-12-16T08:50:43.942763Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
       "id": "2b52d13c6655531302261ea54e856458",
       "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
       "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -33,7 +87,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 4
     },
@@ -53,7 +107,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "9fdf0b49afbd529a39eecef07831ef6a",
@@ -102,8 +156,8 @@
       "published_at": "2026-12-16T06:03:57Z",
       "fetched_at": "2026-12-16T08:01:23.126028Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50915552",
-      "points": 5,
-      "comments": 0,
+      "points": 8,
+      "comments": 2,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -426,8 +480,8 @@
       "published_at": "2026-12-16T04:54:00Z",
       "fetched_at": "2026-12-16T06:01:25.596193Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50915069",
-      "points": 193,
-      "comments": 80,
+      "points": 287,
+      "comments": 169,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -444,12 +498,30 @@
       "published_at": "2026-12-16T04:43:43Z",
       "fetched_at": "2026-12-16T06:01:25.596193Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50914988",
-      "points": 34,
+      "points": 43,
       "comments": 10,
       "engineering": false,
       "blog": false,
       "review": "kept",
       "importance": 2
+    },
+    {
+      "id": "b8e9b42614d641ce46da113d8e01ce0d",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-16T04:35:52Z",
+      "fetched_at": "2026-12-16T08:50:43.942763Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914919",
+      "points": 4,
+      "comments": 0,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
+      "importance": null
     },
     {
       "id": "f6f0e8b8d0e0d201ad9e3fae91fb3e12",
@@ -467,7 +539,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "6fc40c3053e038e2ef7759b22ad869d2",
@@ -498,8 +570,8 @@
       "published_at": "2026-12-16T03:48:24Z",
       "fetched_at": "2026-12-16T06:01:25.596193Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50914594",
-      "points": 58,
-      "comments": 17,
+      "points": 84,
+      "comments": 18,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -570,8 +642,8 @@
       "published_at": "2026-12-16T01:42:12Z",
       "fetched_at": "2026-12-16T03:01:24.777855Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50913660",
-      "points": 115,
-      "comments": 40,
+      "points": 126,
+      "comments": 48,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -606,8 +678,8 @@
       "published_at": "2026-12-16T01:02:34Z",
       "fetched_at": "2026-12-16T03:01:24.777855Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50913292",
-      "points": 52,
-      "comments": 52,
+      "points": 59,
+      "comments": 55,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -642,12 +714,12 @@
       "published_at": "2026-12-16T00:36:57Z",
       "fetched_at": "2026-12-16T01:01:26.765690Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50913048",
-      "points": 698,
-      "comments": 250,
+      "points": 742,
+      "comments": 256,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "739f51c8a696e13b25dac981fac0276e",
@@ -714,8 +786,8 @@
       "published_at": "2026-12-16T00:03:43Z",
       "fetched_at": "2026-12-16T01:01:26.765690Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50912733",
-      "points": 103,
-      "comments": 70,
+      "points": 112,
+      "comments": 75,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -737,7 +809,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "acdf6337e6c778b38aa956a673d9fc69",
@@ -755,7 +827,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a1390fd3c689e9d6eb13c95236528d35",
@@ -773,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "2d2b4af3649d1ba4cdc033eb4b7079a4",
@@ -917,7 +989,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "91b6b241bbe4394d7d494a4a32f29516",
@@ -948,8 +1020,8 @@
       "published_at": "2026-12-15T22:07:20Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50911482",
-      "points": 378,
-      "comments": 108,
+      "points": 390,
+      "comments": 112,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -989,7 +1061,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ef68a29d7defbd8e07c2d8ab100404d0",
@@ -1002,8 +1074,8 @@
       "published_at": "2026-12-15T21:57:34Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50911359",
-      "points": 200,
-      "comments": 243,
+      "points": 214,
+      "comments": 260,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1025,7 +1097,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "584239eeb8427e9c6a8e8a1e86ec0b15",
@@ -1043,7 +1115,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f39e94dcf381356d984bf6ceea8d6aff",
@@ -1092,8 +1164,8 @@
       "published_at": "2026-12-15T21:21:36Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50910904",
-      "points": 97,
-      "comments": 28,
+      "points": 101,
+      "comments": 30,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1200,7 +1272,7 @@
       "published_at": "2026-12-15T20:48:44Z",
       "fetched_at": "2026-12-15T23:01:26.832837Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50910525",
-      "points": 366,
+      "points": 367,
       "comments": 103,
       "engineering": false,
       "blog": false,
@@ -1313,7 +1385,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1910e19b0d3369306c3b0d9fa8f967d2",
@@ -1367,7 +1439,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9ab7471c8d0e9edb7e3b30ad05b30b3b",
@@ -1470,12 +1542,12 @@
       "published_at": "2026-12-15T19:14:36Z",
       "fetched_at": "2026-12-15T20:01:32.514171Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50909348",
-      "points": 800,
-      "comments": 299,
+      "points": 823,
+      "comments": 302,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b64c8a123d479f3b2f1daa2af14ef004",
@@ -1493,7 +1565,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "712c7c0342556644da4749c81aa1e662",
@@ -1686,12 +1758,12 @@
       "published_at": "2026-12-15T18:36:08Z",
       "fetched_at": "2026-12-15T20:01:32.514171Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50908817",
-      "points": 106,
-      "comments": 100,
+      "points": 110,
+      "comments": 103,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "83fb83d1df8140401edaac57b22bdc19",
@@ -1745,7 +1817,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "6a0835f04dce0238b9e9a8c2f3a6f04e",
@@ -1763,7 +1835,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ce202e96c57824beacd9c2ca638b50e6",
@@ -1776,8 +1848,8 @@
       "published_at": "2026-12-15T18:02:09Z",
       "fetched_at": "2026-12-15T19:01:26.795206Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50908326",
-      "points": 322,
-      "comments": 267,
+      "points": 335,
+      "comments": 272,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1797,9 +1869,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d899a509eb41bed4994698ad9154e516",
@@ -1853,7 +1925,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d270f1b1fec651bbd0cb805ae1326558",
@@ -1871,7 +1943,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "35f47b28debf68d07ce5511d77b7393c",
@@ -2028,7 +2100,7 @@
       "published_at": "2026-12-15T17:26:23Z",
       "fetched_at": "2026-12-15T18:01:26.255516Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50907779",
-      "points": 170,
+      "points": 171,
       "comments": 50,
       "engineering": false,
       "blog": null,
@@ -2298,8 +2370,8 @@
       "published_at": "2026-12-15T16:32:53Z",
       "fetched_at": "2026-12-15T18:01:26.255516Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50906969",
-      "points": 139,
-      "comments": 87,
+      "points": 141,
+      "comments": 88,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2645,7 +2717,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "bc4abbd9e2de877e329d69aecf2e4047",
@@ -2681,7 +2753,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f1a19d10a5d4f0128abfbdf24d1ec245",
@@ -2735,7 +2807,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "dd006bacb44b5c8d465784e13d5bde81",
@@ -2913,9 +2985,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9f1ad18e9ca8d1da564926963c22430b",
@@ -3329,7 +3401,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "31019f78680a34c8636d8f6b1efcfb5f",
@@ -3383,7 +3455,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "df0c9ea85bde782deb2e5a55a75337bc",
@@ -3437,7 +3509,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5b49d3d4f2c3df6c58069b53acd5847a",
@@ -3653,7 +3725,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "5546fb0fa6ebaee52045b0115361a6f2",
@@ -3743,7 +3815,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "fde3844c07e02d3ac62c94f4ba49050b",
@@ -3887,7 +3959,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b1361d04740874ea22d5d1e5c25d97be",
@@ -4049,7 +4121,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "09cbbd693c34430edea21a6e1f4937e2",
@@ -4121,7 +4193,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "db9115961bf9603fc54541570e500c78",
@@ -4247,7 +4319,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "501a0f934ddfa93d275b996deca584a5",
@@ -4733,7 +4805,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "738b2922e0c0593dda9c88646d70c506",
@@ -4875,9 +4947,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8f57464107e584ac2a2ed5db62f97e08",
@@ -4893,7 +4965,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -5021,7 +5093,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b16721f1a6b3a9f6075041f9ad1e1b54",
@@ -5181,7 +5253,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -24914,60 +24986,6 @@
       "importance": 3
     },
     {
-      "id": "1a63b7999b7420b3477af7a13eba71c9",
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-      "published_at": "2026-12-09T08:25:38Z",
-      "fetched_at": "2026-12-09T09:01:47.649906Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "050835371ef2c49ea23ca1789c99f34d",
-      "title": "We Are All Playable Characters",
-      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T08:25:08Z",
-      "fetched_at": "2026-12-09T10:01:45.824213Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50820041",
-      "points": 88,
-      "comments": 75,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "f1c5442d84823692b6fd7137e90acd17",
-      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-      "url": "https://www.slcyber.io/research/nemesiis-writeup",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-09T08:15:30Z",
-      "fetched_at": "2026-12-09T09:01:47.649906Z",
-      "discussion_url": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "8f59f25bf6c95c1a7474d73cb8b51a76",
       "title": "Secure your repository in two minutes with gh secure",
       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
@@ -34997,17 +35015,133 @@
   "top_stories": [
     {
       "id": "01d71b7dd7afb2bae3df9492e27856be",
-      "title": "Insurance giant MetLife confirms data breach impacting group benefits portals",
-      "summary": "MetLife confirmed that it was forced to take some of its systems offline following a breach of its US group benefits portals. The financial services giant has over 100 million customers worldwide.",
-      "why_it_matters": "Security incidents at major financial providers can expose sensitive customer data and disrupt dependent enterprise services.",
+      "title": "Financial Services Giant MetLife Discloses Data Breach",
+      "summary": "MetLife confirmed that it was forced to take some of its systems offline after a breach of its US group benefits portals. The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "why_it_matters": "Highlights ongoing security threats and data breaches impacting major financial infrastructure and enterprise networks.",
       "item_ids": [
         "01d71b7dd7afb2bae3df9492e27856be",
         "185856d909e065b0d9519b3d87a68724"
       ],
       "primary_url": null,
       "first_shown": "2026-12-16T08:01:23.126028Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
+      "last_shown": "2026-12-16T08:50:43.942763Z"
     },
+    {
+      "id": "7f03b4f76ae75ccca07d0623ed2cddd4",
+      "title": "Official Mailbird Installer Compromised to Deliver Malware",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. Email client maker Mailbird patched the supply chain compromise but warned users to reinstall their OS as data theft cannot be ruled out.",
+      "why_it_matters": "Alerts developers and users to software supply chain compromises affecting official update channels.",
+      "item_ids": [
+        "7f03b4f76ae75ccca07d0623ed2cddd4",
+        "d6b68538fb912db2c28aa2a1f02213e8"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-14T21:01:26.238552Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "e258d7400ff601600c3628adf0e24340",
+      "title": "EU Approves Tesla's Assisted Driving Software Rollout",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, clearing a regulatory hurdle for deployment across the bloc. Following the regulatory approval, the automaker's 'Full Self-Driving (Supervised)' feature is being renamed to 'Assisted Driving' in Europe.",
+      "why_it_matters": "Demonstrates major regulatory shifts for autonomous driving software compliance and deployment across international markets.",
+      "item_ids": [
+        "e258d7400ff601600c3628adf0e24340",
+        "f3cc5b521338fef56ba5da8934dd3a75",
+        "173a731c5dd7422bdd0b6f5e206c80d3"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-15T19:01:26.795206Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "83fb83d1df8140401edaac57b22bdc19",
+      "title": "Google Announces Lyria 4 Music AI with Structural Outlines",
+      "summary": "Google has announced Lyria 4, the latest version of its music-making AI, which starts by laying out a song's structure before generating it. The DeepMind team believes the new model provides increased creative control and can serve as an element of creative expression.",
+      "why_it_matters": "Shows advancements in generative AI capabilities and structured code or asset generation models.",
+      "item_ids": [
+        "83fb83d1df8140401edaac57b22bdc19",
+        "d899a509eb41bed4994698ad9154e516"
+      ],
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+      "first_shown": "2026-12-15T20:01:32.514171Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "1b486cdf9ba125db65a20fb87b52500d",
+      "title": "UK Competition Regulators Order Meta to Allow Rival AI Agents on WhatsApp",
+      "summary": "The UK’s Competition and Markets Authority ordered Meta to allow rival AI agents back into WhatsApp while its antitrust investigation continues. Zuckercorp faces hefty fines if it keeps competitors locked out of the messaging platform.",
+      "why_it_matters": "Impacts platform accessibility, antitrust regulations, and integration requirements for conversational AI systems.",
+      "item_ids": [
+        "1b486cdf9ba125db65a20fb87b52500d",
+        "f68d20b311009eab2e2f734820aba9a0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-15T18:01:26.255516Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "92d8105e3dfa54b9a4571bea06e4c8cc",
+      "title": "Wikimedia Foundation Reports Tripled Hardware Costs Due to AI Data Center Pressures",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, stated that its hardware costs have tripled over the past year. The organization now has to pay significantly more to operate its servers due to ongoing component shortages driven by AI data centers.",
+      "why_it_matters": "Highlights how heavy infrastructure and hardware demands from AI data centers are driving up operational costs for large-scale web services.",
+      "item_ids": [
+        "92d8105e3dfa54b9a4571bea06e4c8cc",
+        "48e839381166faf8f92c85198e19f657"
+      ],
+      "primary_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond",
+      "first_shown": "2026-12-15T19:01:26.795206Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "cb8a27e0fc3a47524dbd725ca30af863",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "why_it_matters": "Critical security warning regarding active ransomware exploitation of VMware authentication bypass flaws.",
+      "item_ids": [
+        "cb8a27e0fc3a47524dbd725ca30af863"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T08:50:43.942763Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "2b52d13c6655531302261ea54e856458",
+      "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
+      "summary": "Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand. By Matt Foster",
+      "why_it_matters": "Deep engineering dive into scaling Git infrastructure to 40 million repositories.",
+      "item_ids": [
+        "2b52d13c6655531302261ea54e856458"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T08:01:23.126028Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "93e781eeb0beffc2b764a3bdc08391db",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "why_it_matters": "Major tech company layoff announcement reflecting macroeconomic adjustments.",
+      "item_ids": [
+        "93e781eeb0beffc2b764a3bdc08391db"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T08:50:43.942763Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    },
+    {
+      "id": "9fdf0b49afbd529a39eecef07831ef6a",
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+      "why_it_matters": "Details a severe long-standing database vulnerability allowing unauthenticated server command execution.",
+      "item_ids": [
+        "9fdf0b49afbd529a39eecef07831ef6a"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-16T08:01:23.126028Z",
+      "last_shown": "2026-12-16T08:50:43.942763Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "fd9215367de7d4eb15bfd0c97161c6f0",
       "title": "CISA adds critical VMware vCenter authentication bypass flaw to exploited list",
@@ -35035,99 +35169,6 @@
       "first_shown": "2026-12-15T23:01:26.832837Z",
       "last_shown": "2026-12-16T08:01:23.126028Z"
     },
-    {
-      "id": "e258d7400ff601600c3628adf0e24340",
-      "title": "Tesla driver assistance software approved for use in the EU under new name",
-      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, clearing a regulatory hurdle. The feature will be marketed under the name 'Assisted Driving' in Europe.",
-      "why_it_matters": "Regulatory approval for autonomous and driver-assistance features significantly impacts automotive software deployment rules in Europe.",
-      "item_ids": [
-        "e258d7400ff601600c3628adf0e24340",
-        "f3cc5b521338fef56ba5da8934dd3a75",
-        "173a731c5dd7422bdd0b6f5e206c80d3"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-15T19:01:26.795206Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    },
-    {
-      "id": "7f03b4f76ae75ccca07d0623ed2cddd4",
-      "title": "Official Mailbird installer compromised to distribute malware",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply chain attack to deliver malware. The developer patched the compromise but noted they cannot rule out data theft.",
-      "why_it_matters": "Compromised official update channels present high-severity software supply-chain risks to end users and corporate networks.",
-      "item_ids": [
-        "7f03b4f76ae75ccca07d0623ed2cddd4",
-        "d6b68538fb912db2c28aa2a1f02213e8"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-14T21:01:26.238552Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    },
-    {
-      "id": "92d8105e3dfa54b9a4571bea06e4c8cc",
-      "title": "Wikimedia Foundation reports hardware costs tripled due to AI data centers",
-      "summary": "The Wikimedia Foundation stated that price hikes from the ongoing component shortage have tripled its hardware costs over the past year. The nonprofit must now pay significantly more to operate its servers.",
-      "why_it_matters": "Hardware and RAM pricing spikes driven by AI data center demand directly impact the operating costs of large-scale web infrastructure.",
-      "item_ids": [
-        "92d8105e3dfa54b9a4571bea06e4c8cc",
-        "48e839381166faf8f92c85198e19f657"
-      ],
-      "primary_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond",
-      "first_shown": "2026-12-15T19:01:26.795206Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    },
-    {
-      "id": "f68d20b311009eab2e2f734820aba9a0",
-      "title": "UK competition regulators order Meta to allow rival AI agents on WhatsApp",
-      "summary": "The UK's Competition and Markets Authority ordered Meta to allow rival AI agents onto WhatsApp while its investigation continues. Meta faces heavy financial penalties if it maintains restrictions against competitors.",
-      "why_it_matters": "Regulatory antitrust rulings on messaging platforms dictate whether competitors can integrate AI assistant features.",
-      "item_ids": [
-        "f68d20b311009eab2e2f734820aba9a0",
-        "1b486cdf9ba125db65a20fb87b52500d"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-15T18:01:26.255516Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    },
-    {
-      "id": "63071376a490f675610da1fad425ceef",
-      "title": "Google announces Lyria 4 music AI with structured outline generation",
-      "summary": "Google has announced Lyria 4, the latest version of its DeepMind music-making AI. The model starts by outlining a song's structure before generating audio across various sections.",
-      "why_it_matters": "New generative audio model architectures provide developers and creators with advanced programmatic control over song composition.",
-      "item_ids": [
-        "63071376a490f675610da1fad425ceef",
-        "83fb83d1df8140401edaac57b22bdc19",
-        "d899a509eb41bed4994698ad9154e516"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-15T20:01:32.514171Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    },
-    {
-      "id": "2b52d13c6655531302261ea54e856458",
-      "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
-      "summary": "Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand. By Matt Foster",
-      "why_it_matters": "Cloudflare details the engineering scaling architecture required to support 40 million Git repositories.",
-      "item_ids": [
-        "2b52d13c6655531302261ea54e856458"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T08:01:23.126028Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    },
-    {
-      "id": "9fdf0b49afbd529a39eecef07831ef6a",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
-      "why_it_matters": "A long-standing database command execution flaw highlights deep risks in enterprise database server security.",
-      "item_ids": [
-        "9fdf0b49afbd529a39eecef07831ef6a"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T08:01:23.126028Z",
-      "last_shown": "2026-12-16T08:01:23.126028Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "63a4b712880ec8a923e6104543f3ff19",
       "title": "Apple delays Siri Recap and Live Rewind features",
@@ -35230,31 +35271,6 @@
       "primary_url": null,
       "first_shown": "2026-12-16T04:01:22.086864Z",
       "last_shown": "2026-12-16T04:01:22.086864Z"
-    },
-    {
-      "id": "e3284dc164ff2ce31c350743ab0a542b",
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "summary": "Meet 'dynamic weird machine programming'",
-      "why_it_matters": "Exposes an advanced offensive technique where exploits dynamically adapt and grow more effective during execution.",
-      "item_ids": [
-        "e3284dc164ff2ce31c350743ab0a542b"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T01:01:26.765690Z",
-      "last_shown": "2026-12-16T04:01:22.086864Z"
-    },
-    {
-      "id": "1cb7f2654b14c7b1b6fb62d3e1b46b04",
-      "title": "Cyberattacks cause multi-million dollar disruptions for British and Australian retailers",
-      "summary": "Retailer Sainsbury's suffered customer data exposure following an intruder access incident, while Australian giant Woolworths reported $180 million in sales losses after a cyberattack forced online shopping shutdowns.",
-      "why_it_matters": "These attacks highlight ongoing vulnerabilities and substantial financial risks facing retail infrastructure.",
-      "item_ids": [
-        "1cb7f2654b14c7b1b6fb62d3e1b46b04",
-        "3216b26230dcf22611680dc6b49ce329"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T02:01:34.657974Z",
-      "last_shown": "2026-12-16T02:01:34.657974Z"
     }
   ]
 }
