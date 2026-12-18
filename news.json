@@ -1,6 +1,186 @@
 {
-  "generated_at": "2026-12-18T14:02:18.059365Z",
+  "generated_at": "2026-12-18T15:01:58.969064Z",
   "items": [
+    {
+      "id": "0538e7fbe6b08241b01a89b3712d9515",
+      "title": "[$] Git prepares for its 3.0 release",
+      "url": "https://lwn.net/Articles/1113183/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "Junio C. Hamano announced the second release candidate for Git v2.98.0 on December 15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0, which has been planned for some time. That plan includes making SHA-256 hashes the default, a change that the ecosystem may not be ready for.",
+      "published_at": "2026-12-18T14:53:37Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "4da28c98c40ab26dcb7d225077e9d074",
+      "title": "The Snap Specs are a disaster",
+      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
+      "published_at": "2026-12-18T14:39:32Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "c69e821c144a1cbc50a79c109e798fc7",
+      "title": "Linux Mint 27 released",
+      "url": "https://lwn.net/Articles/1115134/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "Linux Mint 27 (\"Adrien\") has been released. This is a long-term-support release that will be updated through 2031. Notable changes include a new calendar application called \"Clockenstein\", a number of new tools for system administration, resurrection of hibernation mode, the Cinnamon 6.8 desktop, and more. See the \"New features\" article for more on this release.",
+      "published_at": "2026-12-18T14:35:11Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "5d45f6446434fb36f8b966a4035de928",
+      "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
+      "url": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
+      "source_id": "wired",
+      "source_name": "Wired",
+      "category": "tech",
+      "summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
+      "published_at": "2026-12-18T14:34:03Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": null,
+      "review": "excluded",
+      "importance": null
+    },
+    {
+      "id": "41f620f9a1df7168349de1986fb6e656",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "published_at": "2026-12-18T14:27:00Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
+    {
+      "id": "2789be363e76eda1249bb0fb24f8e5b6",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
+      "published_at": "2026-12-18T14:21:39Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "e1c6a8ce9236886d9da3c53c697aa0d1",
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1115133/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "Security updates have been issued by AlmaLinux (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), Debian (dropbear, libtomcrypt, php8.2, and php8.4), Fedora (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, python3.15, rust-serde_json, shadow-utils, sudo, and valkey), Slackware (php), SUSE (acl, attr, aliyun-cli,…",
+      "published_at": "2026-12-18T14:20:01Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "1e87c934c1f3b90f79b372aed8641d7c",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+      "published_at": "2026-12-18T14:18:28Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "1f37829782e1e91a1dac9673b826511e",
+      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+      "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and feature flags to preserve read-after-write consistency while gradually moving live traffic. By Leela Kumili",
+      "published_at": "2026-12-18T14:16:00Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "a7b594b795a5a5c8818ab0706d6bce3d",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-18T14:10:45Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50951711",
+      "points": 6,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "380df3a80269ddf5f0d1d23690563302",
       "title": "Silksong’s first expansion feels like a grand pirate adventure",
@@ -20,6 +200,24 @@
       "importance": null
     },
     {
+      "id": "d12b5534164020434d8f5333f154653a",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-18T13:52:56Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50951473",
+      "points": 19,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
       "id": "f94a00ae75398de5c08158e587d4a769",
       "title": "Long Live Anna's Archive",
       "url": "https://murugappan.com/long-live-annas-archive/",
@@ -30,12 +228,30 @@
       "published_at": "2026-12-18T13:33:32Z",
       "fetched_at": "2026-12-18T14:02:18.059365Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50951237",
-      "points": 6,
-      "comments": 0,
+      "points": 165,
+      "comments": 49,
       "engineering": false,
       "blog": false,
       "review": "kept",
       "importance": 4
+    },
+    {
+      "id": "44c5c8d7597d608343f6e8dad72f45ea",
+      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
+      "published_at": "2026-12-18T13:29:00Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "9e448470265bb3c50c3841a6c69bef30",
@@ -51,7 +267,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -70,8 +286,8 @@
       "comments": 4,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "c01a068382a8daeb3ba04fcadad5f8f4",
@@ -107,7 +323,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a76f35cf4431a88a4a8e7b52ddf72b1f",
@@ -125,7 +341,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "17f182a79e504c1c9ea4bc49fcbbfeed",
@@ -143,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "59de574e26186ef30594b8df31d444e3",
@@ -161,7 +377,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "67a9373907239d991584706e697f3402",
@@ -174,8 +390,8 @@
       "published_at": "2026-12-18T12:25:18Z",
       "fetched_at": "2026-12-18T13:02:01.253378Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50950472",
-      "points": 53,
-      "comments": 41,
+      "points": 109,
+      "comments": 60,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -192,12 +408,12 @@
       "published_at": "2026-12-18T12:24:05Z",
       "fetched_at": "2026-12-18T13:02:01.253378Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50950460",
-      "points": 334,
-      "comments": 152,
+      "points": 606,
+      "comments": 309,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "c3c0f0e52588f7e41edd9a15860878fb",
@@ -232,8 +448,8 @@
       "comments": 0,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "1e1b348d745c0ab68bc51db9344390bb",
@@ -251,7 +467,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e4027a98f6fdd214a8200335375626ee",
@@ -408,8 +624,8 @@
       "published_at": "2026-12-18T11:30:32Z",
       "fetched_at": "2026-12-18T12:02:12.097552Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50950000",
-      "points": 233,
-      "comments": 171,
+      "points": 286,
+      "comments": 205,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -611,7 +827,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "91080f1c125c1763bbacc0241bb8291b",
@@ -664,8 +880,8 @@
       "comments": 1,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "965919789a8e073d51585ab81f7261a7",
@@ -717,7 +933,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -737,7 +953,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5d0822bfa00cf2b657b6a7b4b7cc141a",
@@ -790,8 +1006,8 @@
       "comments": 4,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "84079d5e57d1713ee80b6c39d3eee61c",
@@ -899,7 +1115,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "17fc33e10c62eefd57ee7e2583c03626",
@@ -930,8 +1146,8 @@
       "published_at": "2026-12-18T08:48:20Z",
       "fetched_at": "2026-12-18T10:01:59.771013Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50948678",
-      "points": 32,
-      "comments": 26,
+      "points": 36,
+      "comments": 29,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -948,8 +1164,8 @@
       "published_at": "2026-12-18T08:44:07Z",
       "fetched_at": "2026-12-18T10:01:59.771013Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50948647",
-      "points": 204,
-      "comments": 79,
+      "points": 247,
+      "comments": 93,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1023,7 +1239,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1060,8 +1276,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "c03e43bbd536cac78904123cdd2fb272",
@@ -1077,7 +1293,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1169,7 +1385,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "2bf3e29d8fa56c77474c649c037e293d",
@@ -1187,7 +1403,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "db13f65e9a740a0b34590ac919a09c4b",
@@ -1200,8 +1416,8 @@
       "published_at": "2026-12-18T05:40:48Z",
       "fetched_at": "2026-12-18T07:01:58.362757Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50947421",
-      "points": 386,
-      "comments": 108,
+      "points": 429,
+      "comments": 125,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1218,8 +1434,8 @@
       "published_at": "2026-12-18T05:30:04Z",
       "fetched_at": "2026-12-18T06:02:09.705926Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50947359",
-      "points": 176,
-      "comments": 89,
+      "points": 191,
+      "comments": 91,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1259,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "440f5302eacbc9762f5b50c68e29d104",
@@ -1313,7 +1529,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "71f46681f67a25b98e981c4658ef82a8",
@@ -1326,12 +1542,12 @@
       "published_at": "2026-12-18T04:55:30Z",
       "fetched_at": "2026-12-18T05:57:38.708734Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50947153",
-      "points": 572,
-      "comments": 204,
+      "points": 613,
+      "comments": 219,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dc9903cf9a88388c466ce7a62c874e97",
@@ -1347,7 +1563,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1362,8 +1578,8 @@
       "published_at": "2026-12-18T04:32:10Z",
       "fetched_at": "2026-12-18T05:57:38.708734Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50946994",
-      "points": 89,
-      "comments": 35,
+      "points": 100,
+      "comments": 37,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1380,12 +1596,12 @@
       "published_at": "2026-12-18T03:26:32Z",
       "fetched_at": "2026-12-18T08:02:21.530543Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50946561",
-      "points": 158,
-      "comments": 69,
+      "points": 176,
+      "comments": 73,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d7d574e60bf2d558e12168d56739e4f4",
@@ -1547,7 +1763,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "13391963736691bd8e88cd6569caf7a3",
@@ -1601,7 +1817,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "baa0c157a25649033dd95d3b42aa94cf",
@@ -1833,7 +2049,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 2
     },
@@ -1884,8 +2100,8 @@
       "published_at": "2026-12-17T22:46:08Z",
       "fetched_at": "2026-12-18T01:01:31.705874Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50944080",
-      "points": 264,
-      "comments": 199,
+      "points": 274,
+      "comments": 215,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1905,7 +2121,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -1943,7 +2159,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "9765e4d72d57ee0f4d36c6026fd2ae42",
@@ -1979,7 +2195,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "82f9680324f7610f107f795ffcb64370",
@@ -1997,7 +2213,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "72896f6cc28d0a86fe47a5b4de2227d9",
@@ -2126,6 +2342,24 @@
       "importance": 3
     },
     {
+      "id": "3ea081d1a2e9dedcf916535c641d6f56",
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-17T21:25:56Z",
+      "fetched_at": "2026-12-18T15:01:58.969064Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50942995",
+      "points": 11,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
       "id": "76ab1ffc133c674209b87b8b0d457df7",
       "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
       "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
@@ -2175,7 +2409,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2231,7 +2465,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e708b6c9cee42d32483f647400f85bad",
@@ -2249,7 +2483,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8da9f95109b21e0f9aba4b05c8d72898",
@@ -2370,8 +2604,8 @@
       "published_at": "2026-12-17T20:44:55Z",
       "fetched_at": "2026-12-17T22:01:23.040919Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50942394",
-      "points": 414,
-      "comments": 129,
+      "points": 422,
+      "comments": 130,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -2429,7 +2663,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "561b018c60c2a80934b8b3c28573ee7a",
@@ -2446,8 +2680,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "46535d4e94d63aa77e9554f1f19f00bc",
@@ -2537,7 +2771,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "82746cbd4799e49463a91143a955515a",
@@ -2609,7 +2843,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c5de798e7d96391a64c8a60bc5db17c9",
@@ -2643,7 +2877,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2699,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a18f661b898613d4698f988c1cff6637",
@@ -2771,7 +3005,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "172cb3e71743ca7acd75dbc7d67efb37",
@@ -2787,7 +3021,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -2931,9 +3165,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "fc54c10d98c0896e2405ab5230fe60f9",
@@ -3059,7 +3293,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "9645423af1dbaad581741799dbb01d17",
@@ -3113,7 +3347,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "5070aa3e3b2c56326eed98938ff3fd8a",
@@ -3167,7 +3401,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "82072e0b3347b007ea998651732a582c",
@@ -3185,7 +3419,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "5691e80fa082253b4ee428732d197884",
@@ -3329,7 +3563,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "60cee5adfae0528184384c2faba8355e",
@@ -3401,7 +3635,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "74d9d3042ad3b61678975577c29298a3",
@@ -3473,7 +3707,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "46721e8684d0a26e89c242bc783a6585",
@@ -3489,9 +3723,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "33f05d7767bc698010ad91c149287e40",
@@ -3543,7 +3777,7 @@
       "points": 81,
       "comments": 59,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -3563,7 +3797,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "4014e1b7bf86e3353bfda4d8a36da228",
@@ -3599,7 +3833,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "82ac385dbfb573b4895d99ecd742b032",
@@ -3669,7 +3903,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": true,
+      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -3725,7 +3959,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "03739304bf04914777e49de007e37803",
@@ -3797,7 +4031,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "732d7ea4117a988b2f02e709359a77f7",
@@ -3833,7 +4067,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "43eae02b67dd790bcd263d1f2f2c4178",
@@ -4067,7 +4301,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7d5ec1676312d69a0161e98503cbcc64",
@@ -4085,7 +4319,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "18b937d4b246ebc7d9e46f586e71059c",
@@ -4191,7 +4425,7 @@
       "points": 33,
       "comments": 9,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -4283,7 +4517,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "1dd971f7c9e24bd790ae5792d3b76101",
@@ -4319,7 +4553,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "814a543f33d18acc9a5db58c28771f89",
@@ -4389,9 +4623,9 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b494ab596d3cc7acf0b507a25a7177b9",
@@ -4409,7 +4643,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a530c880d3de13cd2285ddbe791592c6",
@@ -4427,7 +4661,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dc872c02e3331d7a33e14729c653ee62",
@@ -4499,7 +4733,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9b574b7a902e187ab8411f1629d3b43a",
@@ -4517,7 +4751,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "896ebb47555999e94a9c6ba50e191efc",
@@ -4535,7 +4769,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ccd0b6d1a3fc8f7975707296ca097220",
@@ -4733,7 +4967,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "fb68862265d870e1b008d8a6185e1f12",
@@ -4823,7 +5057,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "cd9023590d81bec2ba65dce3d2dfcd84",
@@ -4931,7 +5165,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "044aa08cbf6a151000cbc84266300a14",
@@ -5165,7 +5399,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "aa15b41e642ff89eb4b3f112844a013f",
@@ -5183,7 +5417,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "794d82965fbd31dc0c9a9023bbe10e5b",
@@ -5273,7 +5507,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a1bb16ed6634327e19d6ca0351fb07e3",
@@ -5291,7 +5525,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "53bbe7895aeb260ecfa7a03f91a30b02",
@@ -5327,7 +5561,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "fa495c0443ceeac7fc8f0b7fde88eaca",
@@ -24230,240 +24464,6 @@
       "importance": null
     },
     {
-      "id": "673f2b519fb2d550d388b8e9e7bd402d",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "published_at": "2026-12-11T15:01:11Z",
-      "fetched_at": "2026-12-11T15:52:06.604607Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 3
-    },
-    {
-      "id": "a7b57fc0a15be0201664806ad3d7d9fb",
-      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-      "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his Boktai vampire hunting games into a solar-powered analog button for my PC. […]",
-      "published_at": "2026-12-11T15:00:00Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 2
-    },
-    {
-      "id": "71126cebbb0572dcd17b7ae74dcdb950",
-      "title": "The minimalist phones are starting to figure it out",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-      "published_at": "2026-12-11T15:00:00Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 2
-    },
-    {
-      "id": "f11589740c05fc473797fb81dbbcbb66",
-      "title": "Loading the dice in SQLite",
-      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-11T14:58:39Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": "https://lobste.rs/s/d2cea3/loading_dice_sqlite",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "e4022970483f737fb72659d63ae819c1",
-      "title": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-11T14:57:28Z",
-      "fetched_at": "2026-12-11T15:52:06.604607Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50853931",
-      "points": 306,
-      "comments": 212,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "6ba1216822d71e321e6c9b2a5031801c",
-      "title": "Android Auto’s big redesign is starting to roll out",
-      "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "category": "tech",
-      "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's infotainment system, featuring Google's Material 3 Expressive design, full-screen navigation, and a media player that you can […]",
-      "published_at": "2026-12-11T14:52:05Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": 2
-    },
-    {
-      "id": "b6b0f0d4b1906b0829fee079b0ea1fd6",
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-11T14:46:17Z",
-      "fetched_at": "2026-12-12T18:02:07.012937Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50853798",
-      "points": 78,
-      "comments": 11,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "3c3ef80bf8f67ac02c9d203aa3801f59",
-      "title": "A critical Home Assistant bug",
-      "url": "https://lwn.net/Articles/1113166/",
-      "source_id": "lwn",
-      "source_name": "LWN.net",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-11T14:45:49Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50867211",
-      "points": 25,
-      "comments": 23,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "788a6237de1c39faedaaf7c04ab67df3",
-      "title": "Inko 0.22.0 released",
-      "url": "https://inko-lang.org/news/inko-0-22-0-released/",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-11T14:35:35Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "f450ec9f50cc04078304840087c9109f",
-      "title": "Why curated and hardened container images must be part of the software supply chain",
-      "url": "https://thenewstack.io/curated-hardened-container-images/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "Modern software security has a scale problem, in addition to a visibility problem. Organizations today scan container images and find The post Why curated and hardened container images must be part of the software supply chain appeared first on The New Stack.",
-      "published_at": "2026-12-11T14:30:00Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "3809df27025c5e5264e8e56271ac1081",
-      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
-      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
-      "published_at": "2026-12-11T14:26:56Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "7c706c1838382510e109153687de600a",
-      "title": "OpenWRT changes its security policy",
-      "url": "https://lwn.net/Articles/1112900/",
-      "source_id": "lwn",
-      "source_name": "LWN.net",
-      "category": "tech",
-      "summary": "The OpenWrt project has announced that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like Debian's long-term support service with actual funding. Maintaining older releases requires significant effort. OpenWrt release management is handled by a small group of volunteers…",
-      "published_at": "2026-12-11T14:06:23Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "1e01eec4a1f01dfbbead401141a2b2df",
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1113163/",
-      "source_id": "lwn",
-      "source_name": "LWN.net",
-      "category": "tech",
-      "summary": "Security updates have been issued by AlmaLinux (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), Debian (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), Fedora (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia-octopus-librnp, rust-sequoia-sq, rust-sequoia-wot, rust-sqz, spoofdpi, and thunderbird), Mageia (libalsa2,…",
-      "published_at": "2026-12-11T14:06:15Z",
-      "fetched_at": "2026-12-11T15:02:08.875102Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "7cf2463f2586e8b624ae22b700360027",
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/",
@@ -34924,49 +34924,146 @@
   ],
   "top_stories": [
     {
+      "id": "38c9fe0c365b878ca4b22fb5de6c96c8",
+      "title": "1Password Discloses Security Breach Stemming from Fake Job Interview Malware",
+      "summary": "1Password has revealed that a November security breach leading to customer data theft began when a developer's personal computer was infected with malware via a fake job interview. Attackers utilized a stolen developer token to push unreviewed code and download customer records before the service was rolled back.",
+      "why_it_matters": "Highlights severe risks in supply chain security, endpoint compromises, and developer credential management.",
+      "item_ids": [
+        "38c9fe0c365b878ca4b22fb5de6c96c8",
+        "41f620f9a1df7168349de1986fb6e656",
+        "cf1d5fa7077f11121eefc15b33005d61",
+        "0d14d561361457af96e78ff8fae8557c"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-18T07:01:58.362757Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    },
+    {
+      "id": "e30c9b7e7563cafaa06747f1a5df21e1",
+      "title": "OpenCode Replaces Electron with Native Rust Desktop App",
+      "summary": "OpenCode has released version 2.6.0, ditching Electron in favor of a native Rust desktop application built on Rune. The project claims dramatic performance improvements, including speeds up to 100x faster and a footprint of 40 MB RAM.",
+      "why_it_matters": "Demonstrates the ongoing shift away from resource-heavy web technologies toward native systems languages for desktop tooling performance.",
+      "item_ids": [
+        "e30c9b7e7563cafaa06747f1a5df21e1",
+        "afe5173785e963b8c486bfbbb91b2898"
+      ],
+      "primary_url": "https://github.com/anomalyco/opencode/pull/70839",
+      "first_shown": "2026-12-17T22:01:23.040919Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    },
+    {
       "id": "23fcf17a3540b93e4bcba9520181b431",
-      "title": "TikTok fined €1.91 billion by European Commission under Digital Services Act",
-      "summary": "The European Commission has fined TikTok a record €1.91 billion for breaching the EU's Digital Services Act by neglecting the harmful impact of its addictive design. Regulators are demanding changes to features such as infinite scrolling and autoplay.",
-      "why_it_matters": "This major regulatory enforcement action forces large social platforms to alter core product design, user engagement features, and compliance models within the EU market.",
+      "title": "TikTok Fined Record $2 Billion by European Commission Over Addictive Design",
+      "summary": "The European Commission has fined TikTok approximately $2 billion under the Digital Services Act for failing to address the harmful impact of its addictive design features on minors and vulnerable users. Regulators are demanding specific changes to infinite scrolling and autoplay mechanisms.",
+      "why_it_matters": "Enforces regulatory compliance standards regarding user interface design patterns and youth safety across tech platforms.",
       "item_ids": [
         "23fcf17a3540b93e4bcba9520181b431",
-        "2125ccdc408dea245e994f41076a0479",
         "ae496218eaa78daf56be47b6c0ead0de",
         "3d4a0fce41ddaaf03216b99d84b768c7",
-        "0971c1af4283be3cf9a91255b5e47399"
+        "2125ccdc408dea245e994f41076a0479"
       ],
       "primary_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
       "first_shown": "2026-12-17T16:02:30.467307Z",
-      "last_shown": "2026-12-18T14:02:18.059365Z"
+      "last_shown": "2026-12-18T15:01:58.969064Z"
     },
     {
       "id": "96f02348b07eae23242681ad7665ebdf",
-      "title": "Google agrees to $1 billion FTC settlement over children's Gemini privacy",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission over charges that it violated the Children's Online Privacy Protection Rule and the FTC Act. The proposed settlement follows an under-13 rollout that bypassed parental consent and promises a chatbot-free Search option.",
-      "why_it_matters": "This massive penalty and mandated product adjustment directly impacts how tech companies deploy consumer AI features to minors and manage regulatory compliance.",
+      "title": "Google Agrees to $1 Billion Settlement With FTC Over Child Privacy Violations",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission over allegations that its rollout of Gemini and search features for children bypassed parental consent and violated the Children's Online Privacy Protection Rule. The settlement includes commitments to provide a chatbot-free search option.",
+      "why_it_matters": "Sets major legal precedents and financial penalties for deploying AI features to minors without proper consent mechanisms.",
       "item_ids": [
         "96f02348b07eae23242681ad7665ebdf",
         "ea1847bb83624d3e7b3cb11e43f38eb1",
         "a40c1de971334f01ee5a92d239c67a06",
         "4675534f869dc132190b5132635ab7bf"
       ],
-      "primary_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls",
+      "primary_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
       "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-18T14:02:18.059365Z"
+      "last_shown": "2026-12-18T15:01:58.969064Z"
     },
     {
-      "id": "afe5173785e963b8c486bfbbb91b2898",
-      "title": "OpenCode 2.6.0 ditches Electron for native Rust desktop application",
-      "summary": "OpenCode has released version 2.6.0, replacing its Electron framework with a native Rust desktop application built on Rune. The project claims performance improvements of up to 100x faster and a reduced memory footprint.",
-      "why_it_matters": "Demonstrates a growing trend of migrating complex desktop apps from Electron to native systems languages for major performance and resource efficiency gains.",
+      "id": "3d3ee6e3240e1d2ad6f94980a905367d",
+      "title": "Zero-Click WeChat Vulnerabilities Exploited in Targeted Spyware Attacks",
+      "summary": "Security researchers have disclosed zero-click vulnerabilities in WeChat for Android and cross-platform clients that allowed attackers to execute code via unaccepted friend requests. Linked to spyware vendor Candiru and Iranian threat actors using fake news pages, the flaws exposed messaging infrastructure.",
+      "why_it_matters": "Exposes dangerous attack surfaces in widely used consumer messaging applications exploited by commercial spyware vendors.",
       "item_ids": [
-        "afe5173785e963b8c486bfbbb91b2898",
-        "e30c9b7e7563cafaa06747f1a5df21e1"
+        "3d3ee6e3240e1d2ad6f94980a905367d",
+        "9b574b7a902e187ab8411f1629d3b43a",
+        "e821672f2b4f42df80e702830ec7812e"
       ],
-      "primary_url": "https://github.com/anomalyco/opencode/pull/71503",
-      "first_shown": "2026-12-17T22:01:23.040919Z",
-      "last_shown": "2026-12-18T14:02:18.059365Z"
+      "primary_url": null,
+      "first_shown": "2026-12-17T16:02:30.467307Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
     },
+    {
+      "id": "02a3acb6100ba17e6ae2e6ad48518254",
+      "title": "Barracuda Email Security Gateway Zero-Day Exploited in Attacks",
+      "summary": "Barracuda Networks has issued patches for an Email Security Gateway vulnerability actively exploited in zero-day command injection attacks. Attackers gained root access, installed persistent files, and erased logs, prompting CISA to add the flaw to its known exploited vulnerabilities list.",
+      "why_it_matters": "Underscores critical perimeter security risks in enterprise email appliances facing active automated exploitation.",
+      "item_ids": [
+        "02a3acb6100ba17e6ae2e6ad48518254",
+        "17fc33e10c62eefd57ee7e2583c03626",
+        "8e320fa91ce9772955c180dd3cb9fc3a"
+      ],
+      "primary_url": "https://trust.barracuda.com/security/cve-2026-151754",
+      "first_shown": "2026-12-18T10:01:59.771013Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    },
+    {
+      "id": "7d5ec1676312d69a0161e98503cbcc64",
+      "title": "PHP Patches Multiple Critical Vulnerabilities Including Long-Standing Apache Module Flaws",
+      "summary": "The PHP development team has released critical security patches addressing multiple vulnerabilities, including two decades-old remote code execution bugs in Apache mod_php. The updates cover various supported language versions.",
+      "why_it_matters": "Demands prompt patching across web servers running vulnerable PHP and Apache configurations to prevent unauthenticated RCE.",
+      "item_ids": [
+        "7d5ec1676312d69a0161e98503cbcc64",
+        "84e0334ed9877381586798dc9fc8094e"
+      ],
+      "primary_url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q",
+      "first_shown": "2026-12-17T17:01:31.865671Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    },
+    {
+      "id": "4aec09b08f9c9d079a14caaa2634eb73",
+      "title": "SonicWall Warns of Critical SMA 1000 Authentication Bypass Vulnerability",
+      "summary": "SonicWall has warned customers that attackers are targeting a critical authentication bypass vulnerability impacting SMA 1000 Series appliances. Security updates have been released to address the flaws believed to be under active exploitation.",
+      "why_it_matters": "Highlights urgent patching requirements for enterprise VPN gateways frequently targeted by credential and access bypass actors.",
+      "item_ids": [
+        "4aec09b08f9c9d079a14caaa2634eb73",
+        "440f5302eacbc9762f5b50c68e29d104"
+      ],
+      "primary_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+      "first_shown": "2026-12-18T10:01:59.771013Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    },
+    {
+      "id": "0783a799c95c1e8f03a1de40fcf9bd4b",
+      "title": "Broadcom Patches Critical VMware Flaws Enabling VM Escape and Code Execution",
+      "summary": "Broadcom has released updates addressing multiple security vulnerabilities impacting VMware ESX, vCenter, Workstation, and Fusion, including four critical issues. The flaws include a virtual machine escape vulnerability caused by a virtual SVGA device.",
+      "why_it_matters": "Requires immediate hypervisor patching to prevent guest-to-host escapes and full infrastructure takeovers.",
+      "item_ids": [
+        "0783a799c95c1e8f03a1de40fcf9bd4b",
+        "4f37e30981c331a119a611b81115431b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-18T15:01:58.969064Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    },
+    {
+      "id": "3212fd084d288693d98c74851a55f408",
+      "title": "Mistral Releases New Open-Weight AI Models Aiming for Efficiency",
+      "summary": "Mistral has introduced new open-weight AI models, including smaller flash and nano variants designed to compete with Chinese open models on efficiency and price. The French lab emphasizes cost-effectiveness and high performance at lower operational scales.",
+      "why_it_matters": "Expands options for engineers seeking cost-effective, open-weight language models for local deployment and integration.",
+      "item_ids": [
+        "3212fd084d288693d98c74851a55f408",
+        "f95dad75c46c6854eef8fd3ef312acd4",
+        "b4412868bc82442aa19b1d47bb9be926"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-17T19:01:32.959167Z",
+      "last_shown": "2026-12-18T15:01:58.969064Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "a76f35cf4431a88a4a8e7b52ddf72b1f",
       "title": "Anthropic launches $100 million program for scientists to test Claude's biology conjectures",
@@ -34978,47 +35075,6 @@
       ],
       "primary_url": "https://www.anthropic.com/conjectures",
       "first_shown": "2026-12-18T14:02:18.059365Z",
-      "last_shown": "2026-12-18T14:02:18.059365Z"
-    },
-    {
-      "id": "3d3ee6e3240e1d2ad6f94980a905367d",
-      "title": "Spyware linked to Candiru exploits WeChat zero-click vulnerability via friend requests",
-      "summary": "A suspected Candiru-linked spyware campaign exploited now-patched vulnerabilities in WeChat to enable zero-click code execution on Android and iOS via unaccepted friend requests. Researchers observed spyware developers utilizing commercial LLMs to help develop attack chains.",
-      "why_it_matters": "Exposes critical remote code execution attack vectors in massive chat applications and highlights the emerging use of generative AI in weaponizing exploits.",
-      "item_ids": [
-        "3d3ee6e3240e1d2ad6f94980a905367d",
-        "9b574b7a902e187ab8411f1629d3b43a",
-        "37eadbf5c55de9a6d91a8eba44cad990"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-17T16:02:30.467307Z",
-      "last_shown": "2026-12-18T14:02:18.059365Z"
-    },
-    {
-      "id": "440f5302eacbc9762f5b50c68e29d104",
-      "title": "SonicWall warns of critical SMA 1000 vulnerability under active exploitation",
-      "summary": "SonicWall has warned customers that attackers are targeting a critical SMA 1000 Series authentication bypass vulnerability. Security fixes have been released to address the flaws following suspected exploitation attempts in the wild.",
-      "why_it_matters": "Critical perimeter appliance vulnerabilities require immediate patching to prevent unauthenticated remote takeover of enterprise security gateways.",
-      "item_ids": [
-        "440f5302eacbc9762f5b50c68e29d104",
-        "4aec09b08f9c9d079a14caaa2634eb73"
-      ],
-      "primary_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
-      "first_shown": "2026-12-18T10:01:59.771013Z",
-      "last_shown": "2026-12-18T14:02:18.059365Z"
-    },
-    {
-      "id": "3212fd084d288693d98c74851a55f408",
-      "title": "Mistral releases new open-weight AI models, Mistral 5 Flash and Nano",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models, Mistral 5 Flash and Nano, designed to offer high efficiency and competitive pricing. The lab emphasizes their low cost as a counterpoint to larger rival offerings.",
-      "why_it_matters": "Provides developers with cost-efficient, open-weight deployment options that alter the economics of running local and edge AI workloads.",
-      "item_ids": [
-        "3212fd084d288693d98c74851a55f408",
-        "f95dad75c46c6854eef8fd3ef312acd4",
-        "b4412868bc82442aa19b1d47bb9be926"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-17T19:01:32.959167Z",
       "last_shown": "2026-12-18T14:02:18.059365Z"
     },
     {
@@ -35058,22 +35114,6 @@
       "primary_url": null,
       "first_shown": "2026-12-18T14:02:18.059365Z",
       "last_shown": "2026-12-18T14:02:18.059365Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "38c9fe0c365b878ca4b22fb5de6c96c8",
-      "title": "1Password Discloses Customer Data Breach Stemming From Fake Interview Malware",
-      "summary": "1Password revealed that a customer data breach in November originated when attackers infected a developer's personal computer with malware during a fake job interview. The attackers used a stolen developer token to push unreviewed code and download customer account records before the service was rolled back.",
-      "why_it_matters": "Highlights supply chain risks and credential compromise vectors targeting software engineering teams through social engineering.",
-      "item_ids": [
-        "38c9fe0c365b878ca4b22fb5de6c96c8",
-        "0d14d561361457af96e78ff8fae8557c",
-        "cf1d5fa7077f11121eefc15b33005d61"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-18T07:01:58.362757Z",
-      "last_shown": "2026-12-18T13:26:46.231038Z"
     },
     {
       "id": "1a038c2df1850ba2c5eff07309517ee5",
@@ -35103,19 +35143,6 @@
       "last_shown": "2026-12-18T13:26:46.231038Z"
     },
     {
-      "id": "84e0334ed9877381586798dc9fc8094e",
-      "title": "PHP and Apache Developers Patch Multiple Critical RCE Vulnerabilities",
-      "summary": "The PHP development team has released critical security updates addressing multiple vulnerabilities, including two decades-old remote code execution flaws in Apache mod_php modules.",
-      "why_it_matters": "Demands immediate patching of PHP installations to eliminate long-standing remote code execution risks on web servers.",
-      "item_ids": [
-        "84e0334ed9877381586798dc9fc8094e",
-        "7d5ec1676312d69a0161e98503cbcc64"
-      ],
-      "primary_url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q",
-      "first_shown": "2026-12-17T17:01:31.865671Z",
-      "last_shown": "2026-12-18T13:26:46.231038Z"
-    },
-    {
       "id": "fc3cadf8b7d62c957794f7f15eccc824",
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
       "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
@@ -35125,18 +35152,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-18T05:57:38.708734Z",
-      "last_shown": "2026-12-18T11:02:02.411399Z"
-    },
-    {
-      "id": "17fc33e10c62eefd57ee7e2583c03626",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-      "why_it_matters": "CISA tracking active exploitation of enterprise software flaws helps prioritize emergency patching schedules.",
-      "item_ids": [
-        "17fc33e10c62eefd57ee7e2583c03626"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-18T10:01:59.771013Z",
       "last_shown": "2026-12-18T11:02:02.411399Z"
     },
     {
@@ -35176,19 +35191,6 @@
       "primary_url": null,
       "first_shown": "2026-12-16T21:25:36.810345Z",
       "last_shown": "2026-12-18T09:02:03.081114Z"
-    },
-    {
-      "id": "a2b620e66e09a286f28a82660612de71",
-      "title": "Critical Cisco ASA and FTD Firewall Flaw Under Active Attack",
-      "summary": "Cisco has disclosed a maximum-severity, 10.0-rated remote code execution vulnerability in its Secure Firewall ASA and FTD software. Attackers are actively exploiting the flaw in the wild to gain root access and take complete control of affected systems.",
-      "why_it_matters": "Engineering teams managing network perimeters and Cisco firewalls must patch immediately to prevent full system compromise by active attackers.",
-      "item_ids": [
-        "a2b620e66e09a286f28a82660612de71",
-        "b7cd9ba1914b9a3927b178f61a2f1e40"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-16T21:01:39.839360Z",
-      "last_shown": "2026-12-18T06:02:09.705926Z"
     }
   ]
 }
