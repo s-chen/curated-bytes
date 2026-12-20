@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:57:47.278531Z",
+  "generated_at": "2026-12-20T22:02:14.286044Z",
   "items": [
     {
       "id": "d0f3194da3e4eba9eec9f7c56237631e",
@@ -35,7 +35,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "07f081c4f2e93a9184e47768708e316a",
@@ -89,7 +89,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "d8839ba410b0bd3f1fd07eb39782fbe5",
@@ -269,7 +269,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "812b76d6703ad5862918b69d2b9d2346",
@@ -1115,7 +1115,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c2c50aac4124c7c1b1425f0b6c413aef",
@@ -1259,7 +1259,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ed679e6fda5012649dec11ee90ff9b1d",
@@ -1403,7 +1403,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7bed5a05b4410f75eb14274d0f34b519",
@@ -1475,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0c8c70a2af9bbbbb232b190253799e08",
@@ -1529,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 5
     },
     {
       "id": "7cb0dafee5c9a8dbf4957867e9d66884",
@@ -1547,7 +1547,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6d09823af534d59efcd5e895e0b0ee82",
@@ -1835,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "736bf61170a9166efe31091035583de2",
@@ -1871,7 +1871,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "70613ab72e1978c30f1dee927aa9d341",
@@ -2069,7 +2069,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d66321bf5f6667d28829d8f5c1b41d4b",
@@ -2123,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f787326536e514636ea34f95ee9293ae",
@@ -2213,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7133f01d8641e7c89d82c0cb25928104",
@@ -34765,13 +34765,73 @@
       "id": "394f54f1729deb06fba0d4e3970fb084",
       "title": "The 7.4 kernel has been released",
       "summary": "Linus has released the 7.4 kernel. \"Ok, a pretty big final week to cap off a big release\". This release was a record breaker on many fronts; it brought in nearly 24,000 non-merge changesets from nearly 3,500 contributors, over 1,000 of whom were first-time contributors. Significant changes in this release include: a couple of new close_range() options, support for lazy preemption and proxy execution in sched-ext schedulers, the steal-time-based governor for virtual-machine scheduling, improved…",
-      "why_it_matters": "Kernel releases define the baseline platform and driver support for systems software development.",
+      "why_it_matters": "The Linux 7.4 kernel release brings nearly 24,000 non-merge changesets, impacting system performance and kernel development.",
       "item_ids": [
         "394f54f1729deb06fba0d4e3970fb084"
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T21:57:47.278531Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
+      "last_shown": "2026-12-20T22:02:14.286044Z"
+    },
+    {
+      "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "why_it_matters": "Solving a Millennium Prize math problem would be a major milestone for automated reasoning and mathematical proof systems.",
+      "item_ids": [
+        "e3c49bf4f5297d4edb1c37b2ec46e6f5"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T12:01:59.503996Z",
+      "last_shown": "2026-12-20T22:02:14.286044Z"
+    },
+    {
+      "id": "3a8550e1438ad84c83951adc83b921cd",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": null,
+      "why_it_matters": "Cloudflare blocking users attempting to avoid fingerprinting highlights ongoing conflicts regarding privacy tech and anti-bot measures.",
+      "item_ids": [
+        "3a8550e1438ad84c83951adc83b921cd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T15:01:58.842583Z",
+      "last_shown": "2026-12-20T22:02:14.286044Z"
+    },
+    {
+      "id": "4fd976b79b8f52bf956e0eecb9e81e93",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": null,
+      "why_it_matters": "TypeScript's new Content Mapper API introduces significant capabilities for type system manipulation and code organization.",
+      "item_ids": [
+        "4fd976b79b8f52bf956e0eecb9e81e93"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T10:01:56.897111Z",
+      "last_shown": "2026-12-20T22:02:14.286044Z"
+    },
+    {
+      "id": "1c3832963dcab2e109d95c9867bf04ed",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "summary": null,
+      "why_it_matters": "High-throughput local LLM execution updates provide developers with significantly faster and cheaper alternatives for running models.",
+      "item_ids": [
+        "1c3832963dcab2e109d95c9867bf04ed"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T07:02:04.055703Z",
+      "last_shown": "2026-12-20T22:02:14.286044Z"
+    },
+    {
+      "id": "5561e2b5ffaef2cdb60502cae9e18c14",
+      "title": "Don't Pay Claude API Rates",
+      "summary": null,
+      "why_it_matters": "Discussions around avoiding high API rates affect architectural choices and cost management for teams building applications on top of Claude.",
+      "item_ids": [
+        "5561e2b5ffaef2cdb60502cae9e18c14"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T01:01:58.129359Z",
+      "last_shown": "2026-12-20T22:02:14.286044Z"
     },
     {
       "id": "43dac36cf05c93d849da7d5a37a0c77d",
@@ -34783,55 +34843,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T21:57:47.278531Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
-    },
-    {
-      "id": "e45be98ef8a7b58efac740e88be5c6e2",
-      "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
-      "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone appeared first on The New Stack.",
-      "why_it_matters": "Provides wider access to performance compiler components used in production AI tooling.",
-      "item_ids": [
-        "e45be98ef8a7b58efac740e88be5c6e2"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T15:01:58.842583Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
-    },
-    {
-      "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-      "why_it_matters": "Marks a major purported milestone in applying AI to foundational mathematical research.",
-      "item_ids": [
-        "e3c49bf4f5297d4edb1c37b2ec46e6f5"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T12:01:59.503996Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
-    },
-    {
-      "id": "3a8550e1438ad84c83951adc83b921cd",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary": null,
-      "why_it_matters": "Demonstrates aggressive anti-scraping and fingerprinting countermeasures that impact web infrastructure design.",
-      "item_ids": [
-        "3a8550e1438ad84c83951adc83b921cd"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T15:01:58.842583Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
-    },
-    {
-      "id": "4fd976b79b8f52bf956e0eecb9e81e93",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": null,
-      "why_it_matters": "Introduces important new capabilities for compile-time type and content analysis in TypeScript.",
-      "item_ids": [
-        "4fd976b79b8f52bf956e0eecb9e81e93"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T10:01:56.897111Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
+      "last_shown": "2026-12-20T22:02:14.286044Z"
     },
     {
       "id": "62b3d791f446b958cae7833f68081e19",
@@ -34843,7 +34855,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T21:57:47.278531Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
+      "last_shown": "2026-12-20T22:02:14.286044Z"
     },
     {
       "id": "6052d2d5b5a9dc8d382c45bd58ea8685",
@@ -34855,33 +34867,21 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T21:01:58.942113Z",
-      "last_shown": "2026-12-20T21:57:47.278531Z"
+      "last_shown": "2026-12-20T22:02:14.286044Z"
     }
   ],
   "past_top_stories": [
     {
-      "id": "1c3832963dcab2e109d95c9867bf04ed",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": null,
-      "why_it_matters": "Uncensored high-throughput LLM deployments change the economics and infrastructure requirements for local and private AI execution.",
+      "id": "e45be98ef8a7b58efac740e88be5c6e2",
+      "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+      "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone appeared first on The New Stack.",
+      "why_it_matters": "Provides wider access to performance compiler components used in production AI tooling.",
       "item_ids": [
-        "1c3832963dcab2e109d95c9867bf04ed"
+        "e45be98ef8a7b58efac740e88be5c6e2"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-20T07:02:04.055703Z",
-      "last_shown": "2026-12-20T20:01:58.319108Z"
-    },
-    {
-      "id": "5561e2b5ffaef2cdb60502cae9e18c14",
-      "title": "Don't Pay Claude API Rates",
-      "summary": null,
-      "why_it_matters": "High engagement on alternative API usage reflects developer demand for cost-effective alternatives to direct Claude API pricing.",
-      "item_ids": [
-        "5561e2b5ffaef2cdb60502cae9e18c14"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T01:01:58.129359Z",
-      "last_shown": "2026-12-20T19:02:07.559011Z"
+      "first_shown": "2026-12-20T15:01:58.842583Z",
+      "last_shown": "2026-12-20T21:57:47.278531Z"
     },
     {
       "id": "80194499de0f1dfe5a50c6914f9cbe13",
