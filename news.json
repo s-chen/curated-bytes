@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-20T00:01:58.710855Z",
+  "generated_at": "2026-12-20T01:01:58.129359Z",
   "items": [
+    {
+      "id": "b7373d9817acd61003183fdfbea57706",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+      "published_at": "2026-12-19T23:56:01Z",
+      "fetched_at": "2026-12-20T01:01:58.129359Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "f08cfa5a3b584024e76c81d750b5a79c",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/#exploitation",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-19T23:40:53Z",
+      "fetched_at": "2026-12-20T01:01:58.129359Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50971585",
+      "points": 6,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
     {
       "id": "5561e2b5ffaef2cdb60502cae9e18c14",
       "title": "Don't Pay Claude API Rates",
@@ -12,12 +48,12 @@
       "published_at": "2026-12-19T22:47:07Z",
       "fetched_at": "2026-12-19T23:02:20.142458Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50971112",
-      "points": 207,
-      "comments": 84,
+      "points": 308,
+      "comments": 156,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ed679e6fda5012649dec11ee90ff9b1d",
@@ -30,8 +66,8 @@
       "published_at": "2026-12-19T22:27:57Z",
       "fetched_at": "2026-12-19T23:02:20.142458Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50970919",
-      "points": 14,
-      "comments": 3,
+      "points": 20,
+      "comments": 8,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -53,7 +89,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5552e51cfdc0fa9345c95c968dc0bbe6",
@@ -89,7 +125,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "a91bf3bd6b461da58fa57a4b3a9db039",
@@ -138,8 +174,8 @@
       "published_at": "2026-12-19T20:49:45Z",
       "fetched_at": "2026-12-19T23:02:20.142458Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50969998",
-      "points": 19,
-      "comments": 2,
+      "points": 34,
+      "comments": 7,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -192,12 +228,12 @@
       "published_at": "2026-12-19T20:02:01Z",
       "fetched_at": "2026-12-19T22:01:59.776540Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50969462",
-      "points": 54,
-      "comments": 1,
+      "points": 61,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "f955a72885db9f9f28aadc52a7d0885f",
@@ -246,8 +282,8 @@
       "published_at": "2026-12-19T19:18:21Z",
       "fetched_at": "2026-12-19T21:01:59.306755Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50968901",
-      "points": 333,
-      "comments": 58,
+      "points": 378,
+      "comments": 68,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -282,8 +318,8 @@
       "published_at": "2026-12-19T18:29:30Z",
       "fetched_at": "2026-12-19T19:01:55.304814Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50968353",
-      "points": 949,
-      "comments": 330,
+      "points": 1024,
+      "comments": 350,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -371,9 +407,9 @@
       "summary": null,
       "published_at": "2026-12-19T17:58:06Z",
       "fetched_at": "2026-12-19T19:01:55.304814Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50967977",
-      "points": 122,
-      "comments": 16,
+      "discussion_url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
+      "points": null,
+      "comments": null,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -426,8 +462,8 @@
       "published_at": "2026-12-19T17:41:33Z",
       "fetched_at": "2026-12-19T19:01:55.304814Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50967788",
-      "points": 60,
-      "comments": 4,
+      "points": 65,
+      "comments": 8,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -467,7 +503,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "bf7ee0f50a6a425827953502109bd498",
@@ -485,7 +521,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "5dbc243cffe96c39ec9a9f7a819f10fe",
@@ -498,7 +534,7 @@
       "published_at": "2026-12-19T16:16:56Z",
       "fetched_at": "2026-12-19T17:01:57.641129Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50966622",
-      "points": 85,
+      "points": 88,
       "comments": 25,
       "engineering": false,
       "blog": false,
@@ -516,8 +552,8 @@
       "published_at": "2026-12-19T16:14:51Z",
       "fetched_at": "2026-12-19T17:01:57.641129Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50966598",
-      "points": 1586,
-      "comments": 396,
+      "points": 1649,
+      "comments": 404,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -534,12 +570,12 @@
       "published_at": "2026-12-19T16:08:32Z",
       "fetched_at": "2026-12-19T21:44:29.905512Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50966500",
-      "points": 47,
+      "points": 54,
       "comments": 5,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c08a85dbf83e528344ce82c117e8d266",
@@ -575,7 +611,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7881c3a3243e0cefee719ae10bb23b4a",
@@ -611,7 +647,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b12064566ee750aa834325426fcdc113",
@@ -647,7 +683,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "a5d616dce90636bb86216676196d1e74",
@@ -665,7 +701,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "94f3a9a9969d1eed6090f0426cdfbf0a",
@@ -755,7 +791,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7ea25345df842f60903ef12f1ce0ecfa",
@@ -786,8 +822,8 @@
       "published_at": "2026-12-19T14:06:24Z",
       "fetched_at": "2026-12-19T15:02:04.822898Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50965083",
-      "points": 1864,
-      "comments": 681,
+      "points": 1959,
+      "comments": 692,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -809,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e0d300e88a9c2854b9f1d4f9e5634b1c",
@@ -863,7 +899,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e32b8ce2b31fc3730f6d887466fdffaf",
@@ -935,7 +971,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7133f01d8641e7c89d82c0cb25928104",
@@ -971,7 +1007,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "78c3df1aafc7eeed11848acd92682a4b",
@@ -1043,7 +1079,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4b2e759858eaab6feb043a1dbae6b2fa",
@@ -1218,8 +1254,8 @@
       "published_at": "2026-12-19T08:04:59Z",
       "fetched_at": "2026-12-19T11:02:01.263315Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50962809",
-      "points": 1053,
-      "comments": 309,
+      "points": 1075,
+      "comments": 319,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1349,7 +1385,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cc7192d5b26896ef6cd5bb8e3d31a900",
@@ -1416,12 +1452,12 @@
       "published_at": "2026-12-19T03:48:35Z",
       "fetched_at": "2026-12-19T21:44:29.905512Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50961166",
-      "points": 140,
-      "comments": 68,
+      "points": 173,
+      "comments": 87,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "46361c564f04bc155349c5d2b71b1a92",
@@ -1475,7 +1511,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "480c5b7a2375bcd9ecfdd61c888a63eb",
@@ -1529,7 +1565,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1abea68a9dccdf2faa0f10c29d1fddc2",
@@ -1547,7 +1583,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "699afaeaacf86f443e9c994704412dd7",
@@ -1637,7 +1673,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "ec23629e0e27dba4c9b54598ace974aa",
@@ -1655,7 +1691,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2f76f293162ce9cbdd25f20d9264262a",
@@ -1691,7 +1727,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a3570f554bac8dcd0da7f41914b998ce",
@@ -1799,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6ffb6af679fed2478da933b565a10b9e",
@@ -1812,8 +1848,8 @@
       "published_at": "2026-12-18T23:03:05Z",
       "fetched_at": "2026-12-19T00:01:56.785102Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50967415",
-      "points": 39,
-      "comments": 1,
+      "points": 47,
+      "comments": 4,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1956,12 +1992,12 @@
       "published_at": "2026-12-18T22:19:41Z",
       "fetched_at": "2026-12-19T21:44:29.905512Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50958165",
-      "points": 13,
-      "comments": 0,
+      "points": 63,
+      "comments": 8,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "72d162474098a6aade29f76172c1d0b1",
@@ -2033,7 +2069,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3687b2cfb10051a0d9bf688bde478924",
@@ -2087,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "348cca4708c9a504628097f0c0d197c0",
@@ -2141,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "dbaa15d4e921c766792c53809c0d68ef",
@@ -2177,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "eff184ddd93b83b80184e8c35f3c1fb0",
@@ -2249,7 +2285,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "989fd2f549278c33d9422a0968bb23c2",
@@ -2375,7 +2411,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a827f560d3189e9cf186e0e07b45ceac",
@@ -2429,7 +2465,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "706e031d2d79759b84749545c356c016",
@@ -2519,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "38bb0c26853d9423d44b9dcffc45750c",
@@ -2987,7 +3023,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e5d5ba361b6e424d07f3dcb68be63a37",
@@ -3059,7 +3095,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8367e6b310cc0d89d2de00b1b35367a7",
@@ -3077,7 +3113,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cd03002969b8791c4ed3183630d03de8",
@@ -3167,7 +3203,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 5
     },
     {
       "id": "b54a2648965698a22ebf710ba50814ea",
@@ -3221,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5e45f9ac4290ad603ce3667dfa0f9a1c",
@@ -3239,7 +3275,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "20bbe6700faf0a34d8fb22cb2c94d3db",
@@ -3311,7 +3347,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "0f33c455d21c4885bef606269e6af419",
@@ -3329,7 +3365,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "2ad06b734ad2c7d2c4c074061306177a",
@@ -3347,7 +3383,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "5f87620c672ad1ddf9e74cbe7b84f3fa",
@@ -3383,7 +3419,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9fcf77a17db98515ce1dc15f90bb0bef",
@@ -3491,7 +3527,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "22e6e7c20ade1aec1fb6843a39571e4b",
@@ -3545,7 +3581,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "89c122d9b1120dad47a94108b386b34a",
@@ -3617,7 +3653,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c69e821c144a1cbc50a79c109e798fc7",
@@ -3666,8 +3702,8 @@
       "published_at": "2026-12-18T14:27:00Z",
       "fetched_at": "2026-12-18T15:01:58.969064Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50965782",
-      "points": 229,
-      "comments": 218,
+      "points": 252,
+      "comments": 232,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -3743,7 +3779,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1f37829782e1e91a1dac9673b826511e",
@@ -3761,7 +3797,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "a7b594b795a5a5c8818ab0706d6bce3d",
@@ -3815,7 +3851,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "f94a00ae75398de5c08158e587d4a769",
@@ -23744,42 +23780,6 @@
       "importance": 3
     },
     {
-      "id": "b21767f9a8212849714ff65043d92d6d",
-      "title": "Cat Petting Simulator – Astra 6.3 Edition",
-      "url": "https://dthree.github.io/cat-petting-simluator-2-0/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-13T00:35:14Z",
-      "fetched_at": "2026-12-13T01:02:12.753975Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50871509",
-      "points": 3,
-      "comments": 1,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "afa7a56bd4acd762eb17655eaa2656b4",
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-13T00:21:40Z",
-      "fetched_at": "2026-12-13T01:02:12.753975Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50871407",
-      "points": 297,
-      "comments": 158,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "26edee2cbc3b6dcc374caa77c88fc987",
       "title": "We can do better than realloc",
       "url": "https://belkadan.com/blog/2026/12/realloc/",
@@ -34745,64 +34745,76 @@
   "top_stories": [
     {
       "id": "9635a3ca97309b46fcd6ebb85fb8ade2",
-      "title": "1Password to ditch corporate Linux devices following security breach",
-      "summary": "1Password announced plans to remove corporate Linux devices after a bogus job interview led to a security breach. The incident highlights ongoing risks from targeted social engineering against engineering staff.",
-      "why_it_matters": "Highlights how sophisticated social engineering campaigns target developer endpoints, prompting companies to re-evaluate supported operating systems for corporate hardware.",
+      "title": "1Password to drop corporate Linux devices following security breach",
+      "summary": "1Password is ditching corporate Linux devices after a bogus job interview led to a security breach. Former employees and company disclosures noted the compromise.",
+      "why_it_matters": "Highlights supply chain and endpoint security risks stemming from targeted social engineering attacks against remote engineering staff.",
       "item_ids": [
         "9635a3ca97309b46fcd6ebb85fb8ade2",
         "41f620f9a1df7168349de1986fb6e656"
       ],
       "primary_url": null,
       "first_shown": "2026-12-18T07:01:58.362757Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
+      "last_shown": "2026-12-20T01:01:58.129359Z"
+    },
+    {
+      "id": "5561e2b5ffaef2cdb60502cae9e18c14",
+      "title": "Don't Pay Claude API Rates",
+      "summary": null,
+      "why_it_matters": "Advises developers on cost-effective alternatives to expensive commercial LLM APIs.",
+      "item_ids": [
+        "5561e2b5ffaef2cdb60502cae9e18c14"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T01:01:58.129359Z",
+      "last_shown": "2026-12-20T01:01:58.129359Z"
     },
     {
       "id": "b12064566ee750aa834325426fcdc113",
       "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
       "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack.",
-      "why_it_matters": "Introduces a programming language incorporating formal verification into the build process for AI-generated code.",
+      "why_it_matters": "Introduces a new programming language incorporating formal verification into builds for AI-generated code.",
       "item_ids": [
         "b12064566ee750aa834325426fcdc113"
       ],
       "primary_url": null,
       "first_shown": "2026-12-19T16:02:03.693117Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
-    },
-    {
-      "id": "5ba3bfdccb9f711365ab342683bcfe17",
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
-      "why_it_matters": "Details a critical Linux kernel TCP flaw triggered over a single ordinary TCP connection without multipath TCP.",
-      "item_ids": [
-        "5ba3bfdccb9f711365ab342683bcfe17"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-19T08:02:01.255451Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
+      "last_shown": "2026-12-20T01:01:58.129359Z"
     },
     {
       "id": "46361c564f04bc155349c5d2b71b1a92",
       "title": "Gitlab.com now supports post-quantum SSH keys",
       "summary": null,
-      "why_it_matters": "Gitlab.com support for post-quantum SSH keys helps engineering teams future-proof their git infrastructure against quantum threats.",
+      "why_it_matters": "Enhances platform security by adding support for post-quantum SSH keys.",
       "item_ids": [
         "46361c564f04bc155349c5d2b71b1a92"
       ],
       "primary_url": null,
       "first_shown": "2026-12-19T12:49:27.110557Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
+      "last_shown": "2026-12-20T01:01:58.129359Z"
     },
     {
-      "id": "80194499de0f1dfe5a50c6914f9cbe13",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.The quality…",
-      "why_it_matters": "Highlights strict content restrictions in commercial frontier models affecting biomedical research workflows.",
+      "id": "d38696eef18902a7e472c0c0212bf38a",
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "summary": "Turntag is the tenth known strain of ICS malware",
+      "why_it_matters": "Details a novel industrial control system malware targeting critical water infrastructure.",
       "item_ids": [
-        "80194499de0f1dfe5a50c6914f9cbe13"
+        "d38696eef18902a7e472c0c0212bf38a"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-19T21:01:59.306755Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
+      "first_shown": "2026-12-19T19:01:55.304814Z",
+      "last_shown": "2026-12-20T01:01:58.129359Z"
+    },
+    {
+      "id": "5ba3bfdccb9f711365ab342683bcfe17",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "why_it_matters": "Discloses a critical vulnerability in the Linux kernel TCP stack triggered over a single connection.",
+      "item_ids": [
+        "5ba3bfdccb9f711365ab342683bcfe17"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-19T08:02:01.255451Z",
+      "last_shown": "2026-12-20T01:01:58.129359Z"
     },
     {
       "id": "ed679e6fda5012649dec11ee90ff9b1d",
@@ -34814,7 +34826,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T00:01:58.710855Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
+      "last_shown": "2026-12-20T01:01:58.129359Z"
     },
     {
       "id": "678c0c4c8938a1161ad48a8a552b45a4",
@@ -34826,7 +34838,7 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T00:01:58.710855Z",
-      "last_shown": "2026-12-20T00:01:58.710855Z"
+      "last_shown": "2026-12-20T01:01:58.129359Z"
     },
     {
       "id": "f955a72885db9f9f28aadc52a7d0885f",
@@ -34838,6 +34850,20 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T00:01:58.710855Z",
+      "last_shown": "2026-12-20T01:01:58.129359Z"
+    }
+  ],
+  "past_top_stories": [
+    {
+      "id": "80194499de0f1dfe5a50c6914f9cbe13",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.The quality…",
+      "why_it_matters": "Highlights strict content restrictions in commercial frontier models affecting biomedical research workflows.",
+      "item_ids": [
+        "80194499de0f1dfe5a50c6914f9cbe13"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-19T21:01:59.306755Z",
       "last_shown": "2026-12-20T00:01:58.710855Z"
     },
     {
@@ -34863,9 +34889,7 @@
       "primary_url": null,
       "first_shown": "2026-12-19T21:01:59.306755Z",
       "last_shown": "2026-12-20T00:01:58.710855Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "1abea68a9dccdf2faa0f10c29d1fddc2",
       "title": "Expanding our safeguards on AI research",
@@ -34889,18 +34913,6 @@
       "primary_url": null,
       "first_shown": "2026-12-19T20:02:07.962098Z",
       "last_shown": "2026-12-19T22:01:59.776540Z"
-    },
-    {
-      "id": "d38696eef18902a7e472c0c0212bf38a",
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "summary": "Turntag is the tenth known strain of ICS malware",
-      "why_it_matters": "Documents a novel, highly targeted industrial control system cyberweapon discovered in critical infrastructure attacks.",
-      "item_ids": [
-        "d38696eef18902a7e472c0c0212bf38a"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-19T19:01:55.304814Z",
-      "last_shown": "2026-12-19T21:44:29.905512Z"
     },
     {
       "id": "65cf762a326906c468ab4ff4dd5b1264",
@@ -34961,18 +34973,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-19T19:01:55.304814Z",
-      "last_shown": "2026-12-19T19:01:55.304814Z"
-    },
-    {
-      "id": "70613ab72e1978c30f1dee927aa9d341",
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-      "why_it_matters": "Threat actors are weaponizing public bug reports on GitHub with malicious PowerShell commands disguised as fixes.",
-      "item_ids": [
-        "70613ab72e1978c30f1dee927aa9d341"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-19T16:02:03.693117Z",
       "last_shown": "2026-12-19T19:01:55.304814Z"
     }
   ]
