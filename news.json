@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-21T01:02:29.924307Z",
+  "generated_at": "2026-12-21T02:02:01.628341Z",
   "items": [
+    {
+      "id": "7b2b2c27e3914d856f9d8156c5513303",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-21T01:56:05Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "23a74462def6f87dea09281f1d4a657e",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-21T01:30:52Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+      "points": 9,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
     {
       "id": "f0593fa68224f96273588b2eb2214ba4",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -18,6 +54,78 @@
       "blog": false,
       "review": "pending",
       "importance": null
+    },
+    {
+      "id": "dd266ad0fd914b8d80e72b08056132e2",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-21T00:50:08Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50983734",
+      "points": 78,
+      "comments": 39,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "e88c0dee0063f7bc137bbdadd6811415",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-21T00:41:17Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50983657",
+      "points": 5,
+      "comments": 3,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "7ad41094fdecc63d60f6f16976a7aefe",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.See it in action (GIF): https://i.imgur.com/lMyhlc7.gifTo trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times,…",
+      "published_at": "2026-12-21T00:30:04Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50983558",
+      "points": 39,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "90a8cb38265b64af11b276e11f92a71b",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-21T00:22:16Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50983461",
+      "points": 38,
+      "comments": 8,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "d2fddf19a4407bda2b032b24433128d1",
@@ -38,6 +146,24 @@
       "importance": 2
     },
     {
+      "id": "dd6e6413fcb2c87e44da78217df85b85",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-20T23:50:36Z",
+      "fetched_at": "2026-12-21T02:02:01.628341Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+      "points": 15,
+      "comments": 11,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
       "id": "a7a72bf01f451d059faa3e4337f12201",
       "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
       "url": "https://www.petervijeh.com/projects/hacks-and-outages",
@@ -48,12 +174,12 @@
       "published_at": "2026-12-20T23:18:37Z",
       "fetched_at": "2026-12-21T00:02:12.237178Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50982994",
-      "points": 63,
-      "comments": 49,
+      "points": 122,
+      "comments": 72,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "f097d50bcdb1480d360ac2d81d2f4c18",
@@ -102,12 +228,12 @@
       "published_at": "2026-12-20T22:37:03Z",
       "fetched_at": "2026-12-21T01:02:29.924307Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50982646",
-      "points": 15,
-      "comments": 1,
+      "points": 36,
+      "comments": 2,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d0f3194da3e4eba9eec9f7c56237631e",
@@ -159,7 +285,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -210,7 +336,7 @@
       "published_at": "2026-12-20T20:53:11Z",
       "fetched_at": "2026-12-20T21:57:47.278531Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50981562",
-      "points": 47,
+      "points": 56,
       "comments": 3,
       "engineering": false,
       "blog": null,
@@ -228,8 +354,8 @@
       "published_at": "2026-12-20T19:52:05Z",
       "fetched_at": "2026-12-20T21:01:58.942113Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50980867",
-      "points": 409,
-      "comments": 129,
+      "points": 474,
+      "comments": 149,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -282,8 +408,8 @@
       "published_at": "2026-12-20T18:22:56Z",
       "fetched_at": "2026-12-20T19:02:07.559011Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50979897",
-      "points": 247,
-      "comments": 52,
+      "points": 254,
+      "comments": 54,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -305,7 +431,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6280a5d9b2bf3e244a83c60d6ba29a24",
@@ -377,7 +503,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "812b76d6703ad5862918b69d2b9d2346",
@@ -390,8 +516,8 @@
       "published_at": "2026-12-20T17:54:24Z",
       "fetched_at": "2026-12-20T19:02:07.559011Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50979538",
-      "points": 105,
-      "comments": 17,
+      "points": 113,
+      "comments": 19,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -408,8 +534,8 @@
       "published_at": "2026-12-20T17:41:43Z",
       "fetched_at": "2026-12-20T19:02:07.559011Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50979374",
-      "points": 64,
-      "comments": 22,
+      "points": 73,
+      "comments": 26,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -467,7 +593,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3a176da7709d63a7d21f2e157f0e6f87",
@@ -483,7 +609,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -624,8 +750,8 @@
       "published_at": "2026-12-20T15:06:01Z",
       "fetched_at": "2026-12-20T17:02:00.920632Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50977627",
-      "points": 361,
-      "comments": 858,
+      "points": 390,
+      "comments": 917,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -683,7 +809,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "94785ed9d2d6cff71ad256374e4ada2e",
@@ -701,7 +827,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "e98556b9e95f23aad4f81a0f8665f36b",
@@ -719,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "ed320670725e253a8cbdd6cf2083ebac",
@@ -771,7 +897,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 3
     },
@@ -822,8 +948,8 @@
       "published_at": "2026-12-20T12:37:23Z",
       "fetched_at": "2026-12-20T12:54:28.580073Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50976255",
-      "points": 1380,
-      "comments": 597,
+      "points": 1396,
+      "comments": 602,
       "engineering": false,
       "blog": null,
       "review": "excluded",
@@ -1025,7 +1151,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "42cd98dc2c1e3fedb5c42e2611779176",
@@ -1038,8 +1164,8 @@
       "published_at": "2026-12-20T10:20:00Z",
       "fetched_at": "2026-12-20T14:01:58.186539Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50975293",
-      "points": 220,
-      "comments": 40,
+      "points": 226,
+      "comments": 41,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1061,7 +1187,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "b8fb0e722a44c081543701d933ea54cc",
@@ -1074,8 +1200,8 @@
       "published_at": "2026-12-20T09:50:06Z",
       "fetched_at": "2026-12-20T11:02:21.006724Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50975131",
-      "points": 408,
-      "comments": 187,
+      "points": 424,
+      "comments": 190,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1097,7 +1223,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4fd976b79b8f52bf956e0eecb9e81e93",
@@ -1110,8 +1236,8 @@
       "published_at": "2026-12-20T07:48:49Z",
       "fetched_at": "2026-12-20T09:02:01.840886Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50974454",
-      "points": 540,
-      "comments": 139,
+      "points": 545,
+      "comments": 140,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1131,7 +1257,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -1205,7 +1331,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1c3832963dcab2e109d95c9867bf04ed",
@@ -1308,12 +1434,12 @@
       "published_at": "2026-12-20T00:59:15Z",
       "fetched_at": "2026-12-20T02:02:14.702245Z",
       "discussion_url": "https://news.ycombinator.com/item?id=50972208",
-      "points": 366,
-      "comments": 274,
+      "points": 377,
+      "comments": 280,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b7373d9817acd61003183fdfbea57706",
@@ -1439,7 +1565,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "a91bf3bd6b461da58fa57a4b3a9db039",
@@ -1529,7 +1655,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "20cabc049ef8ab62c92b4217a1e3289d",
@@ -1583,7 +1709,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0c8c70a2af9bbbbb232b190253799e08",
@@ -1601,7 +1727,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "87a6e6a71072f30de847d146907d05c8",
@@ -1637,7 +1763,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "7cb0dafee5c9a8dbf4957867e9d66884",
@@ -1745,7 +1871,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2244de72e37220a1849e383f7210b3ea",
@@ -1889,7 +2015,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c08a85dbf83e528344ce82c117e8d266",
@@ -1907,7 +2033,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "32db4b60c01da62e64af8c48c3d307e4",
@@ -1997,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "a5d616dce90636bb86216676196d1e74",
@@ -2015,7 +2141,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "94f3a9a9969d1eed6090f0426cdfbf0a",
@@ -2051,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f5cfddb967f990f48aa794ce04fcdeb1",
@@ -2087,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "684953b2754521b13fb415836c82c6da",
@@ -2103,7 +2229,7 @@
       "points": null,
       "comments": null,
       "engineering": false,
-      "blog": false,
+      "blog": true,
       "review": "kept",
       "importance": 2
     },
@@ -2159,7 +2285,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "f5e520a9d9363735e1fdae95ab6cda80",
@@ -2177,7 +2303,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 5
     },
     {
       "id": "d66321bf5f6667d28829d8f5c1b41d4b",
@@ -23546,78 +23672,6 @@
       "importance": 2
     },
     {
-      "id": "b98ea531dab8e5eb71dd6ac4ad8ac91a",
-      "title": "Show HN: A robot that physically operate an iPhone",
-      "url": "https://github.com/physiclaw/PhysiClaw",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-14T01:54:29Z",
-      "fetched_at": "2026-12-14T03:02:16.591222Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50884028",
-      "points": 14,
-      "comments": 8,
-      "engineering": false,
-      "blog": null,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "2bd40c3ef5122b6085d0c629c609e2c0",
-      "title": "Young viewers are rapidly losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-14T01:37:28Z",
-      "fetched_at": "2026-12-14T03:02:16.591222Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50883914",
-      "points": 478,
-      "comments": 573,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "c83b442ed3305ad7f529fb4ea4bcb272",
-      "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
-      "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-14T01:18:15Z",
-      "fetched_at": "2026-12-14T03:02:16.591222Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50883757",
-      "points": 38,
-      "comments": 12,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "112b657097d8a8e70366623e1efd3903",
-      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-      "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
-      "published_at": "2026-12-14T01:08:39Z",
-      "fetched_at": "2026-12-14T02:02:09.997800Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "a7c4fa301b01bdabf8f762f12d2580a7",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -34618,6 +34672,81 @@
   ],
   "top_stories": [
     {
+      "id": "23a74462def6f87dea09281f1d4a657e",
+      "title": "Anthropic restricts Claude to block pretraining of new AI models",
+      "summary": "Anthropic is blocking Claude from being used to pretrain new AI models, an approach the company expects to be unpopular. The move raises questions about whether the restriction is for safety or to hinder competitors.",
+      "why_it_matters": "This impacts researchers and developers relying on foundation models for iterative model training and competitive AI development.",
+      "item_ids": [
+        "23a74462def6f87dea09281f1d4a657e",
+        "7bed5a05b4410f75eb14274d0f34b519"
+      ],
+      "primary_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "first_shown": "2026-12-19T18:02:00.122569Z",
+      "last_shown": "2026-12-21T02:02:01.628341Z"
+    },
+    {
+      "id": "a7a72bf01f451d059faa3e4337f12201",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "summary": null,
+      "why_it_matters": "Highlights an exponential surge in software vulnerabilities and CVE tracking volume.",
+      "item_ids": [
+        "a7a72bf01f451d059faa3e4337f12201"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-21T01:02:29.924307Z",
+      "last_shown": "2026-12-21T02:02:01.628341Z"
+    },
+    {
+      "id": "a0f842c22a605efea171bca657859883",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "summary": null,
+      "why_it_matters": "Exposes significant privacy and data handling issues by demonstrating a live feed of public AI chat titles.",
+      "item_ids": [
+        "a0f842c22a605efea171bca657859883"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-21T01:02:29.924307Z",
+      "last_shown": "2026-12-21T02:02:01.628341Z"
+    },
+    {
+      "id": "3a8550e1438ad84c83951adc83b921cd",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": null,
+      "why_it_matters": "Brings attention to aggressive bot-blocking and fingerprinting mechanisms affecting web users.",
+      "item_ids": [
+        "3a8550e1438ad84c83951adc83b921cd"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T15:01:58.842583Z",
+      "last_shown": "2026-12-21T02:02:01.628341Z"
+    },
+    {
+      "id": "43dac36cf05c93d849da7d5a37a0c77d",
+      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+      "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human’s credentials. Then the logs say the human did it. appeared first on The New Stack.",
+      "why_it_matters": "Discusses critical identity management risks and credential handling hazards when granting permissions to autonomous AI agents.",
+      "item_ids": [
+        "43dac36cf05c93d849da7d5a37a0c77d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T21:57:47.278531Z",
+      "last_shown": "2026-12-21T02:02:01.628341Z"
+    },
+    {
+      "id": "4fd976b79b8f52bf956e0eecb9e81e93",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": null,
+      "why_it_matters": "Introduces major type-system enhancements in TypeScript that change how complex content mapping is handled.",
+      "item_ids": [
+        "4fd976b79b8f52bf956e0eecb9e81e93"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-20T10:01:56.897111Z",
+      "last_shown": "2026-12-21T02:02:01.628341Z"
+    }
+  ],
+  "past_top_stories": [
+    {
       "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
       "title": "OpenAI claims solution to mathematics open problem",
       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. Related materials have appeared on code repositories.",
@@ -34631,48 +34760,12 @@
       "last_shown": "2026-12-21T01:02:29.924307Z"
     },
     {
-      "id": "a7a72bf01f451d059faa3e4337f12201",
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "summary": null,
-      "why_it_matters": "Explosive growth in reported software vulnerabilities impacts vulnerability management and secure development practices.",
-      "item_ids": [
-        "a7a72bf01f451d059faa3e4337f12201"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-21T01:02:29.924307Z",
-      "last_shown": "2026-12-21T01:02:29.924307Z"
-    },
-    {
       "id": "394f54f1729deb06fba0d4e3970fb084",
       "title": "The 7.4 kernel has been released",
       "summary": "Linus has released the 7.4 kernel. \"Ok, a pretty big final week to cap off a big release\". This release was a record breaker on many fronts; it brought in nearly 24,000 non-merge changesets from nearly 3,500 contributors, over 1,000 of whom were first-time contributors. Significant changes in this release include: a couple of new close_range() options, support for lazy preemption and proxy execution in sched-ext schedulers, the steal-time-based governor for virtual-machine scheduling, improved…",
       "why_it_matters": "Kernel releases affect driver development, performance tuning, and underlying operating system stability for infrastructure.",
       "item_ids": [
         "394f54f1729deb06fba0d4e3970fb084"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T21:57:47.278531Z",
-      "last_shown": "2026-12-21T01:02:29.924307Z"
-    },
-    {
-      "id": "a0f842c22a605efea171bca657859883",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "summary": null,
-      "why_it_matters": "Exposes potential privacy leaks and security flaws in how cloud-based AI chat interfaces handle conversation history.",
-      "item_ids": [
-        "a0f842c22a605efea171bca657859883"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-21T01:02:29.924307Z",
-      "last_shown": "2026-12-21T01:02:29.924307Z"
-    },
-    {
-      "id": "43dac36cf05c93d849da7d5a37a0c77d",
-      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
-      "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human’s credentials. Then the logs say the human did it. appeared first on The New Stack.",
-      "why_it_matters": "Highlights severe audit logging and authentication gaps when delegation patterns give AI agents human privileges.",
-      "item_ids": [
-        "43dac36cf05c93d849da7d5a37a0c77d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-20T21:57:47.278531Z",
@@ -34703,18 +34796,6 @@
       "last_shown": "2026-12-21T01:02:29.924307Z"
     },
     {
-      "id": "3a8550e1438ad84c83951adc83b921cd",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary": null,
-      "why_it_matters": "Changes in bot mitigation strategies affect user privacy and how websites handle automated versus human traffic.",
-      "item_ids": [
-        "3a8550e1438ad84c83951adc83b921cd"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T15:01:58.842583Z",
-      "last_shown": "2026-12-21T01:02:29.924307Z"
-    },
-    {
       "id": "8d50c3048949bc750abaf3f3bc4a0217",
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
@@ -34726,20 +34807,6 @@
       "first_shown": "2026-12-20T16:01:58.893807Z",
       "last_shown": "2026-12-21T01:02:29.924307Z"
     },
-    {
-      "id": "4fd976b79b8f52bf956e0eecb9e81e93",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": null,
-      "why_it_matters": "New core language APIs change how developers handle type definitions and content mapping in large projects.",
-      "item_ids": [
-        "4fd976b79b8f52bf956e0eecb9e81e93"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T10:01:56.897111Z",
-      "last_shown": "2026-12-21T01:02:29.924307Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "5977c62f0ebd0e720dc3bfabbc6cdad8",
       "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
@@ -34799,66 +34866,6 @@
       "primary_url": null,
       "first_shown": "2026-12-20T01:01:58.129359Z",
       "last_shown": "2026-12-20T22:02:14.286044Z"
-    },
-    {
-      "id": "80194499de0f1dfe5a50c6914f9cbe13",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.The quality…",
-      "why_it_matters": "Reports on strict refusal behaviors in LLMs for biology-adjacent code, impacting computational researchers.",
-      "item_ids": [
-        "80194499de0f1dfe5a50c6914f9cbe13"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-19T21:01:59.306755Z",
-      "last_shown": "2026-12-20T18:01:58.035356Z"
-    },
-    {
-      "id": "6789a15ff0be57c8d20acd976ab198a1",
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "summary": null,
-      "why_it_matters": "Changes how users interact with core search engine features and authentication requirements.",
-      "item_ids": [
-        "6789a15ff0be57c8d20acd976ab198a1"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T15:01:58.842583Z",
-      "last_shown": "2026-12-20T18:01:58.035356Z"
-    },
-    {
-      "id": "7a74230d5a06d2e49f9f4ccab45737ba",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "why_it_matters": "FAA air traffic controllers report frustration and confusion following the hurried rollout of an AI tool called SMART.",
-      "item_ids": [
-        "7a74230d5a06d2e49f9f4ccab45737ba"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T11:02:21.006724Z",
-      "last_shown": "2026-12-20T17:02:00.920632Z"
-    },
-    {
-      "id": "0c8c70a2af9bbbbb232b190253799e08",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view.Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get…",
-      "why_it_matters": "A report detailing deceptive practices by LinkedIn regarding premium services impacts professionals and businesses utilizing the platform.",
-      "item_ids": [
-        "0c8c70a2af9bbbbb232b190253799e08"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-20T12:54:28.580073Z",
-      "last_shown": "2026-12-20T15:01:58.842583Z"
-    },
-    {
-      "id": "7bed5a05b4410f75eb14274d0f34b519",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "why_it_matters": "Anthropic's restrictions on AI research raise important industry questions regarding safety measures versus competitive dynamics.",
-      "item_ids": [
-        "7bed5a05b4410f75eb14274d0f34b519"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-19T18:02:00.122569Z",
-      "last_shown": "2026-12-20T14:01:58.186539Z"
     }
   ]
 }
