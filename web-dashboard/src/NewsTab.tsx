@@ -413,6 +413,11 @@ function SavedTransfer({ empty }: { empty: boolean }) {
     setMessage(describeImport(importSaved(text)))
   }
 
+  function openPicker() {
+    setMessage('') // or the same result twice wouldn't be a change to show or read out
+    inputRef.current?.click()
+  }
+
   return (
     <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
       {!empty && (
@@ -420,7 +425,7 @@ function SavedTransfer({ empty }: { empty: boolean }) {
           Export
         </button>
       )}
-      <button type="button" className={chip} onClick={() => inputRef.current?.click()}>
+      <button type="button" className={chip} onClick={openPicker}>
         Import
       </button>
       <input

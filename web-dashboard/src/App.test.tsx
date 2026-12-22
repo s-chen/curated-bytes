@@ -511,6 +511,19 @@ it.each([
   expect(titles()).toEqual(['Rust 2.0 released'])
 })
 
+it('clears the last result before the next import, so the same one is announced again', async () => {
+  await openSaved([RUST])
+  vi.spyOn(HTMLInputElement.prototype, 'click').mockImplementation(() => {})
+  const status = screen.getByRole('status')
+  await chooseFile(async () => 'hello')
+  expect(status.textContent).toMatch(/isn't a CuratedBytes export/)
+
+  fireEvent.click(screen.getByRole('button', { name: 'Import' }))
+  expect(status.textContent).toBe('')
+  await chooseFile(async () => 'hello')
+  expect(status.textContent).toMatch(/isn't a CuratedBytes export/)
+})
+
 it('says when the browser could not store the imported stories', async () => {
   await openSaved([RUST])
   vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
