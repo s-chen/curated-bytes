@@ -9,6 +9,7 @@ import {
   isSafeUrl,
   loadFeed,
   mostImportant,
+  parseImportedItem,
   resolveTopStories,
   sourceCounts,
   splitArchive,
@@ -297,5 +298,58 @@ describe('byImportance', () => {
       makeItem('eng-4', null, { importance: 4, engineering: true }),
     ]
     expect(byImportance(items).map((i) => i.id)).toEqual(['eng-4', 'eng-2', 'news-5'])
+  })
+})
+
+describe('parseImportedItem', () => {
+  const good = makeItem('a', '2026-10-03T10:00:00Z')
+
+  it('keeps every field of a complete story', () => {
+    const complete = {
+      ...good,
+      summary: 'S',
+      discussion_url: 'https://news.ycombinator.com/item?id=1',
+      points: 90,
+      comments: 0,
+      engineering: true,
+      blog: false,
+      importance: 4,
+    }
+    expect(parseImportedItem(complete)).toEqual(complete)
+  })
+
+  it.each([
+    ['no ID', { id: undefined }],
+    ['an empty ID', { id: '' }],
+    ['a blank title', { title: '  ' }],
+    ['a title that is not text', { title: { a: 1 } }],
+    ['no link', { url: undefined }],
+    ['an unsafe link', { url: 'javascript:alert(1)' }],
+    ['no source', { source_id: null }],
+    ['no first-seen date', { fetched_at: undefined }],
+    ['a broken first-seen date', { fetched_at: 'last week' }],
+  ])('rejects a story with %s', (_, change) => {
+    expect(parseImportedItem({ ...good, ...change })).toBeNull()
+  })
+
+  it.each([null, undefined, 'text', 3, []])('rejects %j', (value) => {
+    expect(parseImportedItem(value)).toBeNull()
+  })
+
+  it.each([
+    ['an unsafe discussion link', { discussion_url: 'javascript:alert(1)' }, { discussion_url: null }],
+    ['a summary that is not text', { summary: { html: 'x' } }, { summary: null }],
+    ['a broken publish date', { published_at: 'soon' }, { published_at: null }],
+    ['impossible counts', { points: -1, comments: '7' }, { points: null, comments: null }],
+    ['a score that is not a number', { importance: '5' }, { importance: null }],
+    ['flags that are not true or false', { engineering: 'yes', blog: 1 }, { engineering: false, blog: null }],
+    ['a source name that is not text', { source_name: ['x'] }, { source_name: 'example' }],
+    ['a category that is not text', { category: {} }, { category: 'tech' }],
+  ])('keeps a story but clears %s', (_, change, cleared) => {
+    expect(parseImportedItem({ ...good, ...change })).toEqual({ ...good, ...cleared })
+  })
+
+  it('drops fields it does not know', () => {
+    expect(parseImportedItem({ ...good, onclick: 'x' })).toEqual(good)
   })
 })
