@@ -54,6 +54,11 @@ def test_merge_keeps_the_publishers_summary_and_known_points():
     for copies in [(lwn, hn, lobsters), (lwn, lobsters, hn)]:
         assert merged(*copies) == (lwn.summary, hn.discussion_url, 90, 7)
 
+    # The first source's own copy comes back every run, and must not wipe the points either.
+    ars = make_item("a", NOW, source_id="ars-technica", summary="S", discussion_url="https://arstechnica.com/x#comments")
+    for first in (lobsters, ars):
+        assert merged(first, hn, first)[1:] == (hn.discussion_url, 90, 7)
+
 
 def test_merge_drops_stale_items_and_caps():
     items = [make_item(str(n), NOW - timedelta(days=n)) for n in range(10)]

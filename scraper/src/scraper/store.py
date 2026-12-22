@@ -117,7 +117,8 @@ def merge(
         if item.source_id != kept.source_id:
             # Another source's copy of the same article: never lose the first one's summary.
             update["summary"] = kept.summary or item.summary
-        if item.source_id == kept.source_id or item.points is not None or kept.points is None:
+        # Only Hacker News has points: a copy without them must not wipe the ones we have.
+        if item.points is not None or kept.points is None:
             update |= {
                 "discussion_url": item.discussion_url,
                 "points": item.points,
