@@ -1,5 +1,6 @@
-import { describe, expect, it } from 'vitest'
-import { mergeSaved, parseExport, type SavedItem } from './saved.ts'
+import { act, cleanup, renderHook } from '@testing-library/react'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { exportSaved, importSaved, mergeSaved, parseExport, useSaved, type SavedItem } from './saved.ts'
 import { makeItem } from './test-utils.ts'
 
 const entry = (id: string, saved_at: string): SavedItem => ({
@@ -80,5 +81,85 @@ describe('mergeSaved', () => {
   it('adds nothing when the same entries are merged again', () => {
     const once = mergeSaved([OLD], [NEW, MID]).saved
     expect(mergeSaved(once, [NEW, MID])).toEqual({ saved: once, added: 0, existing: 2, skipped: 0 })
+  })
+})
+
+describe('importSaved and exportSaved', () => {
+  const KEY = 'curatedbytes:saved'
+  const store = (saved: SavedItem[]) => localStorage.setItem(KEY, JSON.stringify(saved))
+  const stored = () => JSON.parse(localStorage.getItem(KEY) ?? '[]') as unknown
+
+  beforeEach(() => localStorage.clear())
+  afterEach(() => {
+    cleanup()
+    vi.unstubAllGlobals()
+  })
+
+  it('stores and shows the merged list', () => {
+    store([OLD])
+    const { result } = renderHook(useSaved)
+    act(() => {
+      expect(importSaved(exported())).toEqual({ added: 1, existing: 0, skipped: 0 })
+    })
+    expect(stored()).toEqual([NEW, OLD])
+    expect(result.current).toEqual([NEW, OLD])
+  })
+
+  it('asks the browser to keep the storage once something was added', () => {
+    const persist = vi.fn(async () => true)
+    vi.stubGlobal('navigator', { ...navigator, storage: { persist } })
+    importSaved('not a file')
+    expect(persist).not.toHaveBeenCalled()
+    importSaved(exported())
+    expect(persist).toHaveBeenCalledOnce()
+  })
+
+  it.each([
+    ['a wrong file', 'hello', 'not-an-export'],
+    ['a newer version', exported({ version: 2 }), 'newer-version'],
+  ])('changes nothing for %s', (_, text, error) => {
+    store([OLD])
+    expect(importSaved(text)).toBe(error)
+    expect(stored()).toEqual([OLD])
+  })
+
+  it('changes nothing when the browser refuses to store the list', () => {
+    store([OLD])
+    const { result } = renderHook(useSaved)
+    vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+      throw new DOMException('Full', 'QuotaExceededError')
+    })
+    act(() => {
+      expect(importSaved(exported())).toBe('not-stored')
+    })
+    expect(stored()).toEqual([OLD])
+    expect(result.current).toEqual([OLD])
+  })
+
+  it('names the file by the local date', () => {
+    expect(exportSaved(new Date(2026, 0, 5, 23, 59)).name).toBe('curatedbytes-saved-2026-01-05.json')
+  })
+
+  it('carries every story to an empty browser unchanged', () => {
+    // Every field set, so one added to NewsItem but not to the import check fails here.
+    const complete: SavedItem = {
+      item: makeItem('complete', '2026-10-01T09:00:00Z', {
+        summary: 'S',
+        discussion_url: 'https://lobste.rs/s/abc',
+        points: 90,
+        comments: 7,
+        engineering: true,
+        blog: true,
+        importance: 5,
+      }),
+      saved_at: NEW.saved_at,
+    }
+    store([complete, NEW, OLD])
+    const { text } = exportSaved()
+    expect(stored()).toEqual([complete, NEW, OLD])
+
+    localStorage.clear()
+    expect(importSaved(text)).toEqual({ added: 3, existing: 0, skipped: 0 })
+    expect(stored()).toEqual([complete, NEW, OLD])
   })
 })

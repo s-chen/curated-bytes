@@ -46,13 +46,16 @@ function getSnapshot(): SavedItem[] {
   return saved
 }
 
-function write(saved: SavedItem[]) {
+/** Whether the list was stored. If not, the previous one still is. */
+function write(saved: SavedItem[]): boolean {
   try {
     localStorage.setItem(KEY, JSON.stringify(saved))
   } catch {
     // Storage unavailable (private mode, quota): saving can't persist.
+    return false
   }
   listeners.forEach((listener) => listener())
+  return true
 }
 
 function subscribe(listener: () => void): () => void {
@@ -136,6 +139,37 @@ export function mergeSaved(current: SavedItem[], entries: unknown[]) {
   }
   saved.sort((a, b) => savedTime(b) - savedTime(a))
   return { saved, added: saved.length - current.length, existing, skipped }
+}
+
+/** Every saved story as a file for another browser, named by today's date. */
+export function exportSaved(now = new Date()): { name: string; text: string } {
+  const pad = (n: number) => String(n).padStart(2, '0')
+  const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`
+  const file = {
+    app: 'curatedbytes',
+    kind: 'saved',
+    version: EXPORT_VERSION,
+    exported_at: now.toISOString(),
+    saved: getSnapshot(),
+  }
+  return { name: `curatedbytes-saved-${date}.json`, text: JSON.stringify(file, null, 2) }
+}
+
+export type ImportResult =
+  | { added: number; existing: number; skipped: number }
+  | ExportError
+  | 'not-stored'
+
+/** Merge an exported file into the stories saved here. On an error, nothing changes. */
+export function importSaved(text: string): ImportResult {
+  const entries = parseExport(text)
+  if (typeof entries === 'string') return entries
+  const { saved, ...counts } = mergeSaved(getSnapshot(), entries)
+  if (counts.added > 0) {
+    if (!write(saved)) return 'not-stored'
+    requestPersistence()
+  }
+  return counts
 }
 
 /** Stories saved in this browser, newest saved first. Kept until removed. */

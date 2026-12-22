@@ -16,8 +16,8 @@ Proves: "Imported stories are checked", "Import merges saved stories", and the w
 Files: `web-dashboard/src/saved.ts`, `web-dashboard/src/saved.test.ts`.
 Proves: "Export saved stories" (file contents and name) and "Storage is full or unavailable".
 
-- [ ] 2.1 Make `write()` return whether it worked and add the import function that uses it, and verify with a test where `setItem` throws: the result is an error, and the stored value and shown list are unchanged
-- [ ] 2.2 Add the function that builds the export file and its dated name, and verify with a round-trip test that exports a story with every field set, imports it into an empty browser and compares the two lists
+- [x] 2.1 Make `write()` return whether it worked and add the import function that uses it, and verify with a test where `setItem` throws: the result is an error, and the stored value and shown list are unchanged
+- [x] 2.2 Add the function that builds the export file and its dated name, and verify with a round-trip test that exports a story with every field set, imports it into an empty browser and compares the two lists
 
 ## Task 3: Saved tab buttons and messages
 
