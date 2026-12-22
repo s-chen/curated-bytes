@@ -14,7 +14,8 @@
       "url": "https://lobste.rs/rss",
       "category": "tech",
       "weight": 1,
-      "aggregator": true
+      "aggregator": true,
+      "blogs": true
     },
     {
       "id": "ars-technica",
@@ -99,14 +100,16 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "category": "tech",
-      "weight": 1
+      "weight": 1,
+      "blogs": true
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "category": "tech",
-      "weight": 1
+      "weight": 1,
+      "blogs": true
     },
     {
       "id": "cloudflare-blog",
