@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import type { NewsItem } from './App.tsx'
-import { isSafeUrl } from './news.ts'
+import { isSafeUrl, parseImportedItem, timeOrNull } from './news.ts'
 
 const KEY = 'curatedbytes:saved'
 
@@ -89,6 +89,53 @@ export function toggleSaved(item: NewsItem, now = new Date()) {
 
 export function removeSaved(id: string) {
   write(getSnapshot().filter((s) => s.item.id !== id))
+}
+
+/** Raise when a change to the file would stop older versions of the site reading it. */
+const EXPORT_VERSION = 1
+
+export type ExportError = 'not-an-export' | 'newer-version'
+
+/** The entries of an exported file, not yet checked, or why the file can't be used. */
+export function parseExport(text: string): unknown[] | ExportError {
+  let file: Record<string, unknown>
+  try {
+    file = (JSON.parse(text) ?? {}) as Record<string, unknown>
+  } catch {
+    return 'not-an-export'
+  }
+  if (file.app !== 'curatedbytes' || file.kind !== 'saved') return 'not-an-export'
+  if (typeof file.version === 'number' && file.version > EXPORT_VERSION) return 'newer-version'
+  if (file.version !== EXPORT_VERSION || !Array.isArray(file.saved)) return 'not-an-export'
+  return file.saved
+}
+
+const savedTime = (entry: SavedItem) => Date.parse(entry.saved_at) || 0
+
+/**
+ * Add the entries of an exported file to `current`, newest saved first. A story already saved
+ * stays as it is. `existing` counts those, and repeats within the file.
+ */
+export function mergeSaved(current: SavedItem[], entries: unknown[]) {
+  const saved = [...current]
+  const ids = new Set(current.map((s) => s.item.id))
+  let existing = 0
+  let skipped = 0
+  for (const entry of entries) {
+    const { item, saved_at } = (entry ?? {}) as Record<string, unknown>
+    const story = parseImportedItem(item)
+    const time = timeOrNull(saved_at)
+    if (!story || !time) {
+      skipped += 1
+    } else if (ids.has(story.id)) {
+      existing += 1
+    } else {
+      ids.add(story.id)
+      saved.push({ item: story, saved_at: time })
+    }
+  }
+  saved.sort((a, b) => savedTime(b) - savedTime(a))
+  return { saved, added: saved.length - current.length, existing, skipped }
 }
 
 /** Stories saved in this browser, newest saved first. Kept until removed. */

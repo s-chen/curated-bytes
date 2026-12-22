@@ -90,8 +90,43 @@ export async function loadFeed(url: string, signal?: AbortSignal): Promise<NewsF
   }
 }
 
-const timeOrNull = (value: unknown) =>
+export const timeOrNull = (value: unknown) =>
   typeof value === 'string' && !Number.isNaN(Date.parse(value)) ? value : null
+
+const textOrNull = (value: unknown) =>
+  typeof value === 'string' && value.trim() !== '' ? value : null
+
+/**
+ * A story from an imported file, which could hold anything. Null if it can't be shown; otherwise
+ * only known fields, with any invalid optional one cleared. Stricter than the check on news.json:
+ * an imported story is stored, so one that broke the page would break it on every visit.
+ */
+export function parseImportedItem(value: unknown): NewsItem | null {
+  const item = (value ?? {}) as Record<string, unknown>
+  const id = textOrNull(item.id)
+  const title = textOrNull(item.title)
+  const source_id = textOrNull(item.source_id)
+  const fetched_at = timeOrNull(item.fetched_at)
+  if (!id || !title || !source_id || !fetched_at || !isSafeUrl(item.url)) return null
+  return {
+    id,
+    title,
+    url: item.url,
+    source_id,
+    source_name: textOrNull(item.source_name) ?? source_id,
+    category: textOrNull(item.category) ?? 'tech',
+    summary: textOrNull(item.summary),
+    published_at: timeOrNull(item.published_at),
+    fetched_at,
+    discussion_url: isSafeUrl(item.discussion_url) ? item.discussion_url : null,
+    points: countOrNull(item.points),
+    comments: countOrNull(item.comments),
+    engineering: item.engineering === true,
+    blog: typeof item.blog === 'boolean' ? item.blog : null,
+    review: 'kept',
+    importance: typeof item.importance === 'number' ? item.importance : null,
+  }
+}
 
 function normaliseStories(value: unknown): TopStory[] {
   if (!Array.isArray(value)) return []

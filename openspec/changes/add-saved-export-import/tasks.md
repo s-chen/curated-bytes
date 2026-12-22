@@ -7,9 +7,9 @@ Run the dashboard checks with `docker compose run --rm dashboard npm test`, and 
 Files: `web-dashboard/src/news.ts`, `web-dashboard/src/saved.ts`, `web-dashboard/src/news.test.ts`, new `web-dashboard/src/saved.test.ts`.
 Proves: "Imported stories are checked", "Import merges saved stories", and the wrong-file and newer-format scenarios.
 
-- [ ] 1.1 Add the strict story check to `news.ts`, and verify with tests for each required field missing or invalid, an unsafe discussion link, a non-text summary, an invalid publish date and an unknown field
-- [ ] 1.2 Add file parsing to `saved.ts` that tells "not an export" from "newer version", and verify with tests for text that isn't JSON, unrelated JSON and version 2
-- [ ] 1.3 Add the merge function with its three counts, and verify with tests for an empty list, a story saved in both, order, a duplicate inside the file and importing twice
+- [x] 1.1 Add the strict story check to `news.ts`, and verify with tests for each required field missing or invalid, an unsafe discussion link, a non-text summary, an invalid publish date and an unknown field
+- [x] 1.2 Add file parsing to `saved.ts` that tells "not an export" from "newer version", and verify with tests for text that isn't JSON, unrelated JSON and version 2
+- [x] 1.3 Add the merge function with its three counts, and verify with tests for an empty list, a story saved in both, order, a duplicate inside the file and importing twice
 
 ## Task 2: Store and export
 
