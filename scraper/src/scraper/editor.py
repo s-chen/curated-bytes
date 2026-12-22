@@ -45,9 +45,11 @@ RETRY_DELAYS = (5, 20)  # seconds before the 2nd and 3rd attempt on each model
 MAX_RETRY_AFTER = 60  # cap on a server-requested wait, in seconds
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 TIMEOUT_SECONDS = 90
-WINDOW = timedelta(hours=36)  # items older than this are never sent (or shown, if pending)
+WINDOW = timedelta(hours=36)  # reviewed items are re-judged until this old; pending ones at any age
 TOP_STORY_WINDOW = timedelta(hours=24)  # a top story needs an article at least this recent
-MAX_CANDIDATES = 300
+# Room for pending items without pushing out older members of current top stories: with 300,
+# replaying 17 days of runs lost a top-story card in 1 run in 12.
+MAX_CANDIDATES = 350
 SUMMARY_CHARS = 200  # per item, in the prompt
 MAX_STORIES = 10
 MIN_SOURCES = 2
@@ -269,12 +271,16 @@ def is_video(url: str) -> bool:
 
 
 def candidates(items: list[NewsItem], now: datetime) -> list[NewsItem]:
-    """Recent, not excluded items (input is newest first), capped to keep the prompt small."""
+    """Pending items, then recent kept ones to fill `MAX_CANDIDATES`, in the input's order.
+
+    Pending items go whatever their age: a feed can list a story days late, and Gemini can be
+    down for longer than `WINDOW`. Left out, they would stay hidden until pruned.
+    """
     cutoff = now - WINDOW
-    recent = [
-        i for i in items if i.review != "excluded" and (i.published_at or i.fetched_at) >= cutoff
-    ]
-    return recent[:MAX_CANDIDATES]
+    pending = [i for i in items if i.review == "pending"][:MAX_CANDIDATES]
+    kept = [i for i in items if i.review == "kept" and (i.published_at or i.fetched_at) >= cutoff]
+    chosen = {i.id for i in [*pending, *kept[: MAX_CANDIDATES - len(pending)]]}
+    return [i for i in items if i.id in chosen]
 
 
 def format_age(published: datetime, now: datetime) -> str:

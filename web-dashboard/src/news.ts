@@ -1,6 +1,6 @@
 import type { NewsFeed, NewsItem, TopStory } from './App.tsx'
 
-/** The News list shows at most this many stories: the newest reviewed ones (cards may add a few). */
+/** The News list shows new stories and this many others, the most important, until asked for the rest. */
 export const MAX_DISPLAYED = 100
 
 const MINUTE = 60_000
@@ -117,8 +117,8 @@ export function isBlog(item: NewsItem): boolean {
 /**
  * Split stories (newest first) into the Blogs tab (every blog post in news.json, which keeps
  * them for a year), the News list (other stories from after `cutoff`, epoch ms, see `archiveCutoff`:
- * the newest `MAX_DISPLAYED`, plus any story a top-story card needs) and the archive (other
- * stories before `cutoff`).
+ * plus any story a top-story card needs) and the archive (other stories before `cutoff`). Every
+ * story is in one of them.
  */
 export function splitArchive(
   feed: NewsFeed,
@@ -139,10 +139,10 @@ export function splitArchive(
     // gets its time on the News tab.
     const arrived = Math.max(itemDate(item).getTime(), new Date(item.fetched_at).getTime())
     if (arrived < cutoff) archive.push(item)
-    else if (recent.length < MAX_DISPLAYED) recent.push(item)
+    else recent.push(item)
   }
   const shown = new Set(recent.map((item) => item.id))
-  // Card members beyond the cap or the cutoff, or blog posts, so the cards stay complete.
+  // Card members from before the cutoff, or blog posts, so the cards stay complete.
   const extra = feed.items.filter((item) => inCards.has(item.id) && !shown.has(item.id))
   return { recent: [...recent, ...extra], blogs, archive }
 }
@@ -219,6 +219,12 @@ export function byImportance(items: NewsItem[]): NewsItem[] {
     (a, b) =>
       Number(b.engineering) - Number(a.engineering) || (b.importance ?? 0) - (a.importance ?? 0),
   )
+}
+
+/** The `limit` most important items (the newest of equals), in their original order. */
+export function mostImportant(items: NewsItem[], limit: number): NewsItem[] {
+  const top = new Set(byImportance(items).slice(0, limit))
+  return items.filter((item) => top.has(item))
 }
 
 export interface DayGroup {

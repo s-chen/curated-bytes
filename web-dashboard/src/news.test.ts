@@ -8,6 +8,7 @@ import {
   isNewSince,
   isSafeUrl,
   loadFeed,
+  mostImportant,
   resolveTopStories,
   sourceCounts,
   splitArchive,
@@ -131,29 +132,29 @@ describe('splitArchive', () => {
     expect(ids(splitArchive(feed([late]), cutoff).recent)).toEqual(['late'])
   })
 
-  it('shows at most MAX_DISPLAYED recent stories, without archiving the rest', () => {
+  it('puts every story in some tab, however many are recent', () => {
     const items = Array.from({ length: MAX_DISPLAYED + 5 }, (_, n) => makeItem(`k${n}`, null))
     const { recent, archive } = splitArchive(feed(items), cutoff)
-    expect(recent).toHaveLength(MAX_DISPLAYED)
-    expect(recent.at(-1)?.id).toBe(`k${MAX_DISPLAYED - 1}`)
+    expect(recent).toEqual(items)
     expect(archive).toEqual([])
   })
 
-  it('keeps stories a top-story card needs beyond the cap or the cutoff', () => {
-    const items = [
-      ...Array.from({ length: MAX_DISPLAYED + 2 }, (_, n) => makeItem(`k${n}`, null)),
-      makeItem('old', '2026-09-30T09:00:00Z'),
-    ]
+  it('keeps stories a top-story card needs beyond the cutoff', () => {
+    const items = [makeItem('new', null), makeItem('old', '2026-09-30T09:00:00Z')]
     const story = { id: 'x', title: 'X', summary: null, why_it_matters: null, primary_url: null, first_shown: null, last_shown: null }
     const { recent, archive } = splitArchive(
-      {
-        ...feed(items, NOW.toISOString(), [{ ...story, item_ids: [`k${MAX_DISPLAYED + 1}`] }]),
-        past_top_stories: [{ ...story, item_ids: ['old'] }],
-      },
+      { ...feed(items), past_top_stories: [{ ...story, item_ids: ['old'] }] },
       cutoff,
     )
-    expect(ids(recent).slice(MAX_DISPLAYED)).toEqual([`k${MAX_DISPLAYED + 1}`, 'old'])
+    expect(ids(recent)).toEqual(['new', 'old'])
     expect(ids(archive)).toEqual(['old'])
+  })
+})
+
+describe('mostImportant', () => {
+  it('picks by importance, then the newest, without reordering', () => {
+    const items = [2, 5, 2, null, 4].map((importance, n) => makeItem(`i${n}`, null, { importance }))
+    expect(mostImportant(items, 3).map((i) => i.id)).toEqual(['i0', 'i1', 'i4'])
   })
 })
 

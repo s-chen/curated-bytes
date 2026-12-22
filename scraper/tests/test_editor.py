@@ -50,7 +50,7 @@ def _ids(stories):
 
 
 def test_candidates_are_recent_not_excluded_and_capped(monkeypatch):
-    old = make_item("old", NOW - timedelta(days=2))
+    old = make_item("old", NOW - timedelta(days=2), review="kept")
     undated_recent = make_item("u", None, fetched_at=NOW)
     excluded = make_item("x", NOW, review="excluded")
     kept = make_item("k", NOW, review="kept")
@@ -58,6 +58,13 @@ def test_candidates_are_recent_not_excluded_and_capped(monkeypatch):
 
     monkeypatch.setattr(editor, "MAX_CANDIDATES", 2)
     assert len(candidates(_items(), NOW)) == 2
+
+
+def test_candidates_include_pending_items_of_any_age_even_when_full(monkeypatch):
+    kept = [make_item(f"k{n}", NOW, review="kept") for n in range(3)]
+    late = make_item("late", NOW - timedelta(days=5))  # listed late, or Gemini was down
+    monkeypatch.setattr(editor, "MAX_CANDIDATES", 2)
+    assert [i.id for i in candidates([*kept, late], NOW)] == ["k0", "late"]
 
 
 def test_prompt_has_time_and_items_with_weight_and_age():
@@ -419,7 +426,7 @@ def test_run_editor_calls_gemini_with_system_instruction_and_key_in_header():
 
 def test_no_call_without_candidates():
     session = FakeSession(AssertionError("should not be called"))
-    old = [make_item("old", NOW - timedelta(days=3))]
+    old = [make_item("old", NOW - timedelta(days=3), review="kept")]
     assert run_editor(old, NOW, "k", WEIGHTS, session=session) == EditorResult()
     assert session.calls == []
 

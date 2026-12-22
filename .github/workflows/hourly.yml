@@ -112,7 +112,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -144,5 +144,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: web-dashboard/dist
+      # This sometimes fails because GitHub doesn't list the new artifact yet (it does moments
+      # later), so wait and try once more. The job fails only if the retry does.
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
