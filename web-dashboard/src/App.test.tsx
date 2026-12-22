@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
+import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import App from './App.tsx'
 import { NOW, feed, makeItem, stubFetch } from './test-utils.ts'
@@ -30,11 +30,20 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
+/**
+ * Render the app and wait for the stubbed feed to load and React's effects to run. Finding a
+ * story on the page isn't enough: effects (key handlers, the last visit) can run after it shows.
+ */
+async function renderApp() {
+  render(<App />)
+  await act(() => new Promise<void>((resolve) => setTimeout(resolve, 0)))
+}
+
 const titles = () => screen.queryAllByRole('link').map((a) => a.textContent)
 
 it('renders stories grouped by day with safe external links', async () => {
   stubFetch(feed(ITEMS, '2026-10-03T11:55:00Z'))
-  render(<App />)
+  await renderApp()
 
   const link = await screen.findByRole('link', { name: 'Rust 2.0 released' })
   expect(link).toHaveProperty('href', 'https://blog.rust-lang.org/rust-2')
@@ -53,7 +62,7 @@ it('renders stories grouped by day with safe external links', async () => {
 
 it('filters by search text and by source', async () => {
   stubFetch(feed(ITEMS))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Rust 2.0 released' })
 
   fireEvent.change(screen.getByRole('searchbox', { name: 'Filter headlines' }), {
@@ -77,7 +86,7 @@ it('filters by search text and by source', async () => {
 
 it('shows nothing as new on a first visit, then remembers the visit', async () => {
   stubFetch(feed(ITEMS, '2026-10-03T11:55:00Z'))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Rust 2.0 released' })
 
   expect(screen.queryByText(/new since your last visit/)).toBeNull()
@@ -94,7 +103,7 @@ it('lists stories fetched since the last visit first and counts them in the titl
     { ...ITEMS[1], fetched_at: '2026-10-02T15:00:00Z' },
   ]
   stubFetch(feed(items, '2026-10-03T11:00:00Z'))
-  render(<App />)
+  await renderApp()
 
   const fresh = await screen.findByRole('region', { name: '2 new since your last visit' })
   expect(within(fresh).getAllByRole('link').map((a) => a.textContent)).toEqual([
@@ -112,7 +121,7 @@ it('lists stories fetched since the last visit first and counts them in the titl
 it('supports j/k to move, o to open, / to search and Esc to leave search', async () => {
   stubFetch(feed(ITEMS))
   const open = vi.spyOn(window, 'open').mockReturnValue(null)
-  render(<App />)
+  await renderApp()
   const [rust, gpu] = await screen.findAllByRole('link')
 
   fireEvent.keyDown(document.body, { key: 'j' })
@@ -140,7 +149,7 @@ it('shows top stories as cards and leaves them out of the list', async () => {
   const other = makeItem('other', '2026-10-03T10:00:00Z', { title: 'Unrelated story', source_id: 'hn', source_name: 'Hacker News' })
   const top = { id: 'rust', title: 'Rust 2.0 ships', summary: 'Everyone covered it.', why_it_matters: null, primary_url: null, first_shown: null, last_shown: null, item_ids: ['rust', 'gpu'] }
   stubFetch(feed([...ITEMS, other], NOW.toISOString(), [top]))
-  render(<App />)
+  await renderApp()
 
   const section = await screen.findByRole('region', { name: 'Top stories' })
   const lead = within(section).getByRole('link', { name: 'Rust 2.0 ships' })
@@ -156,7 +165,7 @@ it('shows top stories as cards and leaves them out of the list', async () => {
   cleanup()
   const standout = { id: 'other', title: 'Unrelated story', summary: null, why_it_matters: null, primary_url: null, first_shown: null, last_shown: null, item_ids: ['other'] }
   stubFetch(feed([...ITEMS, other], NOW.toISOString(), [top, standout]))
-  render(<App />)
+  await renderApp()
   const cards = await screen.findByRole('region', { name: 'Top stories' })
   expect(within(cards).getByRole('link', { name: 'Unrelated story' })).toBeTruthy()
   expect(within(cards).getAllByText('Hacker News').length).toBeGreaterThan(0)
@@ -183,7 +192,7 @@ it('links to discussion threads and shows why a top story matters', async () => 
   })
   const top = { id: 'rust', title: 'Rust ships', summary: null, why_it_matters: 'Upgrade your toolchain.', item_ids: ['rust', 'gpu'], primary_url: 'https://blog.rust-lang.org/2026/10/03/Rust-2.0.html', first_shown: null, last_shown: null }
   stubFetch(feed([...ITEMS, hn, lob], NOW.toISOString(), [top]))
-  render(<App />)
+  await renderApp()
 
   const thread = await screen.findByRole('link', { name: '312 points · 145 comments' })
   expect(thread).toHaveProperty('href', 'https://news.ycombinator.com/item?id=1')
@@ -204,7 +213,7 @@ it('lists blog posts on the Blogs tab, engineering blogs first, not on News', as
     makeItem('old', '2026-09-29T09:00:00Z', { title: 'A week-old deep dive', blog: true }),
   ]
   stubFetch(feed(items))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Big news' })
   expect(titles()).toEqual(['Big news'])
 
@@ -224,7 +233,7 @@ it('lists blog posts on the Blogs tab, engineering blogs first, not on News', as
 it('shows earlier top stories collapsed, without hiding their stories from the list', async () => {
   const past = { id: 'gpu', title: 'GPU prices story', summary: null, why_it_matters: 'Cheaper builds.', primary_url: null, first_shown: '2026-10-02T15:00:00Z', last_shown: '2026-10-03T09:00:00Z', item_ids: ['gpu', 'rust'] }
   stubFetch({ ...feed(ITEMS), past_top_stories: [past] })
-  render(<App />)
+  await renderApp()
 
   const summary = await screen.findByText('Earlier top stories')
   const details = summary.closest('details')!
@@ -246,33 +255,33 @@ it('orders each day by importance', async () => {
     makeItem('unscored', '2026-10-03T11:45:00Z', { title: 'Unscored item' }),
   ]
   stubFetch(feed(items))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Major outage' })
   expect(titles()).toEqual(['Major outage', 'Minor update', 'Unscored item'])
 })
 
 it('flags stale data', async () => {
   stubFetch(feed(ITEMS, '2026-10-03T06:00:00Z'))
-  render(<App />)
+  await renderApp()
   expect(await screen.findByText(/Stale: updated/)).toBeTruthy()
 })
 
 it('explains an empty dashboard when nothing has been reviewed yet', async () => {
   stubFetch(feed([makeItem('p', NOW.toISOString(), { review: 'pending' })]))
-  render(<App />)
+  await renderApp()
   expect(await screen.findByText('Nothing to show yet')).toBeTruthy()
 })
 
 it('shows an error when news.json cannot be loaded', async () => {
   stubFetch('missing', { status: 404 })
-  render(<App />)
+  await renderApp()
   const alert = await screen.findByRole('alert')
   expect(alert.textContent).toContain('HTTP 404')
 })
 
 it('switches tabs, with the selection kept in the URL hash', async () => {
   stubFetch(feed(ITEMS))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Rust 2.0 released' })
 
   const tabs = within(screen.getByRole('tablist'))
@@ -287,10 +296,10 @@ it('switches tabs, with the selection kept in the URL hash', async () => {
   expect(document.activeElement).toBe(tabs.getByRole('tab', { name: /News/ }))
 })
 
-it('opens on the tab named in the URL hash', () => {
+it('opens on the tab named in the URL hash', async () => {
   stubFetch(feed(ITEMS))
   window.history.replaceState(null, '', '/#saved')
-  render(<App />)
+  await renderApp()
   expect(screen.getByRole('tab', { name: /Saved/ }).getAttribute('aria-selected')).toBe('true')
 })
 
@@ -298,7 +307,7 @@ it('moves stories from before yesterday to the archive tab', async () => {
   const old = makeItem('old', '2026-09-30T10:00:00Z', { title: 'Last week story', importance: 2 })
   const older = makeItem('older', '2026-09-30T08:00:00Z', { title: 'Big old story', importance: 5 })
   stubFetch(feed([...ITEMS, old, older]))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Rust 2.0 released' })
 
   expect(titles()).toEqual(['Rust 2.0 released', 'GPU prices fall'])
@@ -319,7 +328,7 @@ it('moves stories from before yesterday to the archive tab', async () => {
 it('explains an empty archive', async () => {
   stubFetch(feed(ITEMS))
   window.history.replaceState(null, '', '/#archive')
-  render(<App />)
+  await renderApp()
   expect(await screen.findByText(/Nothing archived yet/)).toBeTruthy()
 })
 
@@ -327,7 +336,7 @@ it('saves stories until they are removed, even after they leave news.json', asyn
   const persist = vi.fn(async () => true)
   vi.stubGlobal('navigator', { ...navigator, storage: { persist } })
   stubFetch(feed(ITEMS))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('link', { name: 'Rust 2.0 released' })
 
   const [rustSave] = screen.getAllByRole('button', { name: 'Save for later' })
@@ -343,7 +352,7 @@ it('saves stories until they are removed, even after they leave news.json', asyn
   cleanup()
   stubFetch(feed([ITEMS[1]]))
   window.history.replaceState(null, '', '/#saved')
-  render(<App />)
+  await renderApp()
   const panel = screen.getByRole('tabpanel')
   expect(within(panel).getByRole('link', { name: 'Rust 2.0 released' })).toHaveProperty(
     'href',
@@ -359,7 +368,7 @@ it('saves stories until they are removed, even after they leave news.json', asyn
 it('saves the focused story with s, and a top story under its headline', async () => {
   const top = { id: 'rust', title: 'Rust 2.0 ships', summary: 'Everyone covered it.', why_it_matters: null, primary_url: null, first_shown: null, last_shown: null, item_ids: ['rust'] }
   stubFetch(feed(ITEMS, NOW.toISOString(), [top]))
-  render(<App />)
+  await renderApp()
   await screen.findByRole('region', { name: 'Top stories' })
 
   fireEvent.keyDown(document.body, { key: 'j' })
@@ -382,7 +391,7 @@ it('shows saved stories when news.json cannot be loaded', async () => {
   ]))
   stubFetch('missing', { status: 404 })
   window.history.replaceState(null, '', '/#saved')
-  render(<App />)
+  await renderApp()
   expect(screen.getByRole('link', { name: 'GPU prices fall' })).toBeTruthy()
   expect(screen.getByText(/saved 2d ago/)).toBeTruthy()
   expect(titles()).toEqual(['GPU prices fall'])

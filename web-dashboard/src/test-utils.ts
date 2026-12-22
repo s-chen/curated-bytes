@@ -25,10 +25,17 @@ export function makeItem(id: string, publishedAt: string | null, overrides: Part
   }
 }
 
-/** Stub `fetch` to answer with `body` (JSON-encoded unless it's a string). */
+/**
+ * Stub `fetch` to answer with `body` (JSON-encoded unless it's a string). `json()` settles
+ * without real I/O, so a test can wait for the load with a single timer tick.
+ */
 export function stubFetch(body: unknown, init: ResponseInit = { status: 200 }) {
   const text = typeof body === 'string' ? body : JSON.stringify(body)
-  const fetchMock = vi.fn(async () => new Response(text, init))
+  const fetchMock = vi.fn(async () => {
+    const response = new Response(text, init)
+    response.json = async () => JSON.parse(text)
+    return response
+  })
   vi.stubGlobal('fetch', fetchMock)
   return fetchMock
 }
