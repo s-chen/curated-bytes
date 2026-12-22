@@ -22,7 +22,7 @@ from scraper.editor import (
     run_editor,
 )
 from scraper.fetch import fetch_all
-from scraper.filters import apply_rules
+from scraper.filters import apply_rules, is_blog_post
 from scraper.models import NewsItem, Source, TopStory
 from scraper.primary import find_primary_sources
 from scraper.sites import (
@@ -225,9 +225,25 @@ def run(args: argparse.Namespace) -> int:
         blog_max_age=timedelta(days=args.blog_max_age_days),
         max_blog_items=args.max_blog_items,
     )
-    # Engineering-blog flags follow the config, so changing it applies to stored items too.
+    # Blog flags follow the config, so changing it applies to stored items too. `blog` is never
+    # taken back: stored posts Gemini once flagged from other sources keep their year.
     engineering = {s.id for s in sources if s.engineering}
-    items = [i.model_copy(update={"engineering": i.source_id in engineering}) for i in items]
+    blogs = {s.id for s in sources if s.blogs}
+    aggregators = {s.id for s in sources if s.aggregator}
+    # A post Hacker News carried first keeps that source, so go by this run's copies too. Not
+    # for news sites: a blog source linking to their article doesn't make it a blog post.
+    posts = {i.id for i in fresh if i.source_id in blogs and is_blog_post(i)}
+    items = [
+        i.model_copy(
+            update={
+                "engineering": i.source_id in engineering,
+                "blog": bool(i.blog)
+                or (i.source_id in blogs and is_blog_post(i))
+                or (i.source_id in aggregators and i.id in posts),
+            }
+        )
+        for i in items
+    ]
     items, top_stories, answered = _review(items, now, weights={s.id: s.weight for s in sources})
     article_links: dict[str, set[str]] = {}
     if top_stories:

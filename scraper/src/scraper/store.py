@@ -77,7 +77,7 @@ def _sort_key(item: NewsItem) -> datetime:
 
 
 def is_blog(item: NewsItem) -> bool:
-    """A shown blog post (engineering blog, or flagged by Gemini): kept longer than news.
+    """A shown blog post (engineering blog, or `blog` set): kept longer than news.
 
     Only reviewed-and-kept items count, so an engineering feed's backlog of old posts (never
     reviewed, as they're pruned like news) isn't hoarded.

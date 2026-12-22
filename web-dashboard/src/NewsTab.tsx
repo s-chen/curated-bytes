@@ -363,7 +363,7 @@ export function BlogsTab({ items, now }: { items: NewsItem[]; now: Date }) {
     <DayListTab
       items={items}
       now={now}
-      empty="No blog posts yet. Engineering-blog posts and technical write-ups appear here and stay for a year."
+      empty="No blog posts yet. Engineering-blog posts and technical write-ups appear here and stay for months."
     />
   )
 }

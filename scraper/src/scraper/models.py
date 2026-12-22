@@ -35,6 +35,8 @@ class Source(BaseModel):
     aggregator: bool = False
     # A company engineering blog: its posts rank first on the dashboard.
     engineering: bool = False
+    # Carries mostly blog posts: its items go on the Blogs tab, bar the exceptions in filters.py.
+    blogs: bool = False
     enabled: bool = True
 
 
@@ -61,8 +63,7 @@ class NewsItem(BaseModel):
     points: int | None = Field(default=None, ge=0)
     comments: int | None = Field(default=None, ge=0)
     engineering: bool = False  # from an engineering blog (set from the sources config each run)
-    # Gemini's call: first-hand technical writing (a blog post) rather than news reporting.
-    # Refreshed each run while the item is recent; None until reviewed.
+    # A blog post from a source marked `blogs` (see `filters.is_blog_post`), set each run.
     blog: bool | None = None
     review: Review = "pending"
     # Gemini's 1-5 importance score; orders the dashboard list. None until scored.
