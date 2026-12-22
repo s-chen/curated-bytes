@@ -3,7 +3,8 @@
 One batched request per run (hourly), so the free tier is never close to its limit. The
 editorial rules go in the system instruction; the headlines go in the user turn as data.
 
-- Review: pending items Gemini doesn't exclude become "kept" (shown); the rest "excluded".
+- Review: pending items Gemini scores become "kept" (shown), and those it rejects "excluded".
+  Any it skips stay pending for the next run.
   A kept item can later be excluded (e.g. after the rules are tightened), but an excluded
   item never comes back, so nothing flips back and forth.
 - Top stories: events covered by at least `MIN_SOURCES` sources with an article from the
@@ -43,6 +44,9 @@ DEFAULT_FALLBACK_MODELS = ("gemini-3.7-flash", "gemini-3.5-flash-lite")
 RETRY_STATUSES = {429, 500, 502, 503, 504}  # overloaded or rate limited: worth retrying
 RETRY_DELAYS = (5, 20)  # seconds before the 2nd and 3rd attempt on each model
 MAX_RETRY_AFTER = 60  # cap on a server-requested wait, in seconds
+# After this long, every model but the last gets one attempt. If all requests hang, the review
+# ends after about 11 minutes, inside the job's 15 (hourly.yml), so the run is still saved.
+RETRY_BUDGET_SECONDS = 300
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 TIMEOUT_SECONDS = 90
 WINDOW = timedelta(hours=36)  # reviewed items are re-judged until this old; pending ones at any age
@@ -402,7 +406,8 @@ def parse_response(text: str, cands: list[NewsItem], now: datetime) -> EditorRes
 
     blogs = {cands[i].id for i in response.blogs if i in in_range} - excluded.keys()
     return EditorResult(
-        reviewed={c.id for c in cands},
+        # Not every candidate: one Gemini skipped (no score, not excluded) hasn't been reviewed.
+        reviewed=excluded.keys() | importance.keys(),
         excluded=excluded,
         top_stories=top_stories,
         importance=importance,
@@ -459,8 +464,10 @@ def generate(
 
     Overload and rate-limit errors are retried after `RETRY_DELAYS` (or the server's
     Retry-After, capped); a model the key can't use is skipped. Anything else fails at once.
+    Once `RETRY_BUDGET_SECONDS` is spent, only the last model is still retried.
     """
     last_error: _AttemptError | None = None
+    started = time.monotonic()
     for model in models:
         for attempt in range(len(RETRY_DELAYS) + 1):
             try:
@@ -474,6 +481,9 @@ def generate(
                     raise
                 if attempt == len(RETRY_DELAYS):
                     log.warning("%s still failing after %d attempts: %s", model, attempt + 1, exc)
+                    break
+                if model != models[-1] and time.monotonic() - started > RETRY_BUDGET_SECONDS:
+                    log.warning("%s failed, out of time to retry it: %s", model, exc)
                     break
                 delay = min(exc.retry_after or RETRY_DELAYS[attempt], MAX_RETRY_AFTER)
                 log.warning("%s failed (%s); retrying in %.0fs", model, exc, delay)

@@ -40,10 +40,15 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Check out the data branch
+        # Exit 2 means there's no such branch. Any other error must stop the run, not pass for that.
         run: |
-          if git ls-remote --exit-code --heads origin data >/dev/null; then
+          code=0
+          git ls-remote --exit-code --heads origin data >/dev/null || code=$?
+          if [ "$code" -eq 0 ]; then
             git fetch --depth=1 origin data
             git worktree add data FETCH_HEAD
+          elif [ "$code" -ne 2 ]; then
+            exit "$code"
           else
             echo "::notice::No data branch yet; starting one"
             git worktree add --detach data
@@ -117,9 +122,16 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Get news.json from the data branch
+        # Exit 2 means there's no such branch. Any other error must stop the deploy, so the
+        # last good site stays up instead of one without news.
         run: |
-          if git fetch --depth=1 origin data 2>/dev/null; then
+          code=0
+          git ls-remote --exit-code --heads origin data >/dev/null || code=$?
+          if [ "$code" -eq 0 ]; then
+            git fetch --depth=1 origin data
             git show FETCH_HEAD:news.json > web-dashboard/public/news.json
+          elif [ "$code" -ne 2 ]; then
+            exit "$code"
           else
             echo "::warning::No data branch yet; deploying without news.json"
           fi

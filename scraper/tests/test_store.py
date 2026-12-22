@@ -41,6 +41,20 @@ def test_merge_refreshes_discussion_counts_but_keeps_the_rest():
     assert (merged.fetched_at, merged.review, merged.importance) == (old.fetched_at, "kept", 4)
 
 
+def test_merge_keeps_the_publishers_summary_and_known_points():
+    lwn = make_item("a", NOW, source_id="lwn", summary="Git 2.98.0 is out.")
+    hn = make_item("a", NOW, source_id="hacker-news", discussion_url="https://news.ycombinator.com/item?id=1", points=90, comments=7)
+    lobsters = make_item("a", NOW, source_id="lobsters", discussion_url="https://lobste.rs/s/abc")
+
+    def merged(*items):
+        [item] = merge([items[0]], list(items[1:]), now=NOW, max_age=WEEK, max_items=10)
+        return item.summary, item.discussion_url, item.points, item.comments
+
+    assert merged(lwn, lobsters) == (lwn.summary, lobsters.discussion_url, None, None)
+    for copies in [(lwn, hn, lobsters), (lwn, lobsters, hn)]:
+        assert merged(*copies) == (lwn.summary, hn.discussion_url, 90, 7)
+
+
 def test_merge_drops_stale_items_and_caps():
     items = [make_item(str(n), NOW - timedelta(days=n)) for n in range(10)]
 

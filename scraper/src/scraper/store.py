@@ -109,17 +109,21 @@ def merge(
     by_id: dict[str, NewsItem] = {}
     for item in [*existing, *fresh]:
         kept = by_id.setdefault(item.id, item)
-        if kept is not item and item.discussion_url:
-            # Discussion counts grow between runs: take the latest, keep everything else. The
-            # summary too, as aggregator summaries are mostly the boilerplate those come from.
-            by_id[item.id] = kept.model_copy(
-                update={
-                    "summary": item.summary,
-                    "discussion_url": item.discussion_url,
-                    "points": item.points,
-                    "comments": item.comments,
-                }
-            )
+        if kept is item or not item.discussion_url:
+            continue
+        # Discussion counts grow between runs: take the latest, keep everything else. The
+        # summary too, as aggregator summaries are mostly the boilerplate those come from.
+        update: dict = {"summary": item.summary}
+        if item.source_id != kept.source_id:
+            # Another source's copy of the same article: never lose the first one's summary.
+            update["summary"] = kept.summary or item.summary
+        if item.source_id == kept.source_id or item.points is not None or kept.points is None:
+            update |= {
+                "discussion_url": item.discussion_url,
+                "points": item.points,
+                "comments": item.comments,
+            }
+        by_id[item.id] = kept.model_copy(update=update)
 
     def keep(item: NewsItem, cutoff: datetime) -> bool:
         if _sort_key(item) >= cutoff:

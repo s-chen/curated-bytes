@@ -137,9 +137,9 @@ def test_up_to_ten_top_stories():
 
 
 def test_parse_reports_reviewed_and_excluded_items():
-    text = _response(excluded=[(1, " sale  post "), (99, "out of range")])
+    text = _response(excluded=[(1, " sale  post "), (99, "out of range")], importance=[(0, 3), (2, 9)])
     result = parse_response(text, _items(), NOW)
-    assert result.reviewed == {"a1", "b1", "a2", "c1"}
+    assert result.reviewed == {"a1", "b1"}  # a2's score is invalid and c1 isn't mentioned
     assert result.excluded == {"b1": "sale post"}
 
 
@@ -433,7 +433,7 @@ def test_no_call_without_candidates():
 
 def test_single_source_items_are_still_reviewed():
     items = [make_item("a", NOW, source_id="a"), make_item("b", NOW, source_id="a")]
-    session = FakeSession(FakeResponse(_gemini(_response(excluded=[(1, "promo")]))))
+    session = FakeSession(FakeResponse(_gemini(_response(excluded=[(1, "promo")], importance=[(0, 3)]))))
     result = run_editor(items, NOW, "k", WEIGHTS, session=session)
     assert result.reviewed == {"a", "b"}
     assert result.excluded == {"b": "promo"}
@@ -503,6 +503,27 @@ def test_gives_up_naming_every_model_tried():
     with pytest.raises(EditorError, match=r"tried main, backup"):  # every model named
         run_editor(_items(), NOW, "k", WEIGHTS, model="main", fallback_models=["backup"], session=session)
     assert len(session.calls) == 6
+
+
+def test_a_story_gemini_skipped_stays_pending():
+    result = parse_response(_response(importance=[(0, 4)]), _items(), NOW)
+    assert [i.review for i in apply_review(_items(), result)] == ["kept"] + ["pending"] * 3
+
+
+def test_hanging_requests_leave_time_to_save_the_run(sleeps, monkeypatch):
+    clock = [0.0]
+    monkeypatch.setattr(editor.time, "monotonic", lambda: clock[0] + sum(sleeps))
+
+    class Hanging(FakeSession):
+        def post(self, url, **kwargs):
+            clock[0] += kwargs["timeout"]
+            return super().post(url, **kwargs)
+
+    session = Hanging(requests.Timeout("hung"))
+    with pytest.raises(EditorError):
+        run_editor(_items(), NOW, "k", WEIGHTS, model="main", fallback_models=["backup", "lite"], session=session)
+    assert session.models() == ["main"] * 3 + ["backup"] + ["lite"] * 3  # the last keeps its retries
+    assert clock[0] + sum(sleeps) < 12 * 60  # of the job's 15 minutes
 
 
 def test_tries_each_fallback_in_turn(sleeps):
