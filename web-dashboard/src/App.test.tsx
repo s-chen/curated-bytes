@@ -276,22 +276,22 @@ it('switches tabs, with the selection kept in the URL hash', async () => {
   await screen.findByRole('link', { name: 'Rust 2.0 released' })
 
   const tabs = within(screen.getByRole('tablist'))
-  fireEvent.click(tabs.getByRole('tab', { name: 'Jobs' }))
+  fireEvent.click(tabs.getByRole('tab', { name: /Saved/ }))
 
-  expect(tabs.getByRole('tab', { name: 'Jobs' }).getAttribute('aria-selected')).toBe('true')
-  expect(screen.getByRole('tabpanel').textContent).toContain("Job matching isn't live yet")
-  expect(window.location.hash).toBe('#jobs')
+  expect(tabs.getByRole('tab', { name: /Saved/ }).getAttribute('aria-selected')).toBe('true')
+  expect(screen.getByRole('tabpanel').textContent).toContain("Nothing saved yet")
+  expect(window.location.hash).toBe('#saved')
 
-  fireEvent.keyDown(tabs.getByRole('tab', { name: 'Jobs' }), { key: 'ArrowRight' })
+  fireEvent.keyDown(tabs.getByRole('tab', { name: /Saved/ }), { key: 'ArrowRight' })
   expect(tabs.getByRole('tab', { name: /News/ }).getAttribute('aria-selected')).toBe('true')
   expect(document.activeElement).toBe(tabs.getByRole('tab', { name: /News/ }))
 })
 
 it('opens on the tab named in the URL hash', () => {
   stubFetch(feed(ITEMS))
-  window.history.replaceState(null, '', '/#jobs')
+  window.history.replaceState(null, '', '/#saved')
   render(<App />)
-  expect(screen.getByRole('tab', { name: 'Jobs' }).getAttribute('aria-selected')).toBe('true')
+  expect(screen.getByRole('tab', { name: /Saved/ }).getAttribute('aria-selected')).toBe('true')
 })
 
 it('moves stories from before yesterday to the archive tab', async () => {

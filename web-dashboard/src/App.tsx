@@ -66,13 +66,12 @@ const STALE_AFTER_MS = 3 * 60 * 60 * 1000
 /** Re-fetch so a tab left open picks up new runs (and its title count updates). */
 const REFRESH_MS = 10 * 60 * 1000
 
-type Tab = 'news' | 'blogs' | 'archive' | 'saved' | 'jobs'
+type Tab = 'news' | 'blogs' | 'archive' | 'saved'
 const TABS: { id: Tab; label: string }[] = [
   { id: 'news', label: 'News' },
   { id: 'blogs', label: 'Blogs' },
   { id: 'archive', label: 'Archive' },
   { id: 'saved', label: 'Saved' },
-  { id: 'jobs', label: 'Jobs' },
 ]
 
 type FeedState =
@@ -214,11 +213,7 @@ export default function App() {
         aria-labelledby={`tab-${tab}`}
         className="pt-4"
       >
-        {tab === 'jobs' ? (
-          <Notice title="Job matching isn't live yet">
-            Postings scored against your CV will appear here once the jobs pipeline is running.
-          </Notice>
-        ) : tab === 'saved' ? (
+        {tab === 'saved' ? (
           // Saved stories are stored in the browser: shown even when news.json can't load.
           <SavedTab now={now} />
         ) : state.status === 'loading' ? (
