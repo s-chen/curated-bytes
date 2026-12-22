@@ -278,6 +278,9 @@ it('hides the least important stories behind a button, but still finds them by s
   fireEvent.click(screen.getByRole('button', { name: 'Show 2 less important stories' }))
   expect(titles()).toHaveLength(102)
   expect(screen.queryByRole('button', { name: /less important/ })).toBeNull()
+  expect(document.activeElement?.textContent).toBe('Minor 0')
+  fireEvent.keyDown(document.activeElement!, { key: 'j' })
+  expect(document.activeElement?.textContent).toBe('Minor 1')
 })
 
 it('always lists stories new since the last visit, however minor', async () => {

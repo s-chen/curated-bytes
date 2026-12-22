@@ -47,7 +47,9 @@ API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:gener
 TIMEOUT_SECONDS = 90
 WINDOW = timedelta(hours=36)  # reviewed items are re-judged until this old; pending ones at any age
 TOP_STORY_WINDOW = timedelta(hours=24)  # a top story needs an article at least this recent
-MAX_CANDIDATES = 300
+# Room for pending items without pushing out older members of current top stories: with 300,
+# replaying 17 days of runs lost a top-story card in 1 run in 12.
+MAX_CANDIDATES = 350
 SUMMARY_CHARS = 200  # per item, in the prompt
 MAX_STORIES = 10
 MIN_SOURCES = 2

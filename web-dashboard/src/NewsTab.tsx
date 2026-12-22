@@ -1,4 +1,5 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
+import { flushSync } from 'react-dom'
 import type { NewsItem, TopStory } from './App.tsx'
 import { removeSaved, toggleSaved, useIsSaved, useSaved } from './saved.ts'
 import {
@@ -251,6 +252,14 @@ export function NewsTab({
     [showAll, filtering, seen],
   )
   const hiddenCount = seen.length - shown.length
+
+  /** The button goes away, so move focus to the first story it reveals: j/k carry on from there. */
+  function showHidden() {
+    const links = () => [...(listRef.current?.querySelectorAll<HTMLAnchorElement>('a[data-story]') ?? [])]
+    const before = new Set(links())
+    flushSync(() => setShowAll(true))
+    links().find((link) => !before.has(link))?.focus()
+  }
   const groups = useMemo(() => byDay(shown, now), [shown, now])
 
   return (
@@ -299,7 +308,7 @@ export function NewsTab({
             {hiddenCount > 0 && (
               <button
                 type="button"
-                onClick={() => setShowAll(true)}
+                onClick={showHidden}
                 className="mt-5 w-full rounded-lg border border-zinc-300 py-2 text-sm text-zinc-600 hover:border-zinc-500 dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-zinc-500"
               >
                 Show {hiddenCount} less important {hiddenCount === 1 ? 'story' : 'stories'}
