@@ -260,6 +260,28 @@ def test_blog_flag_comes_from_the_source_and_is_never_taken_back(tmp_path, monke
     assert flags == {"flagged": True, "post": True, "paper": False, "story": False}
 
 
+def test_a_post_another_aggregator_carried_first_is_still_a_blog_post(tmp_path, monkeypatch):
+    sources = tmp_path / "sources.json"
+    sources.write_text(json.dumps({"sources": [
+        {"id": "hn", "name": "HN", "url": "https://hn.example/feed", "aggregator": True},
+        {"id": "news", "name": "News", "url": "https://news.example/feed"},
+        {"id": "lob", "name": "Lob", "url": "https://lob.example/feed", "aggregator": True, "blogs": True},
+    ]}))
+    output = tmp_path / "news.json"
+    urls = {"post": "https://a.example/post", "paper": "https://arxiv.org/abs/1", "report": "https://news.example/report"}
+    first = {"post": "hn", "paper": "hn", "report": "news"}
+    stored = [make_item(item_id(u), NOW, title=t, url=u, source_id=first[t]) for t, u in urls.items()]
+    write_feed(output, stored, NOW)
+    copies = [i.model_copy(update={"source_id": "lob"}) for i in stored]
+    monkeypatch.setattr(cli, "fetch_all", _fake_fetch(items=copies))
+
+    assert _run(sources, output) == cli.EXIT_OK
+    feed = NewsFeed.model_validate_json(output.read_text())
+    assert {i.title: (i.source_id, i.blog) for i in feed.items} == {
+        "post": ("hn", True), "paper": ("hn", False), "report": ("news", False)
+    }
+
+
 def test_engineering_flag_follows_the_sources_config(tmp_path, monkeypatch):
     sources = tmp_path / "sources.json"
     sources.write_text(json.dumps({"sources": [

@@ -56,9 +56,16 @@ NOT_BLOG_HOSTS = CODE_HOSTS | {
     "youtube.com",
 }
 NOT_BLOG_SUBDOMAINS = re.compile(r"(bugs|community|discourse|discuss|docs|forum|groups|lists|wiki)\.")
-# Quotations, project launches and releases ("datasette 1.0a47", "PostgreSQL 19 Released").
+# Quotations, project launches and releases ("PostgreSQL 19 Released"). A version at the end
+# only means a release after a name of up to three words ("datasette 1.0a47"): "Making
+# searchsorted up to 25x Faster in NumPy 2.5" is a post.
 NOT_BLOG_TITLES = re.compile(
-    r"^(quoting|show hn|ask hn|tell hn)\b|\bv?\d+(\.\d+)+\w*$|\breleased?$", re.IGNORECASE
+    r"""
+      ^(quoting|show\ hn|ask\ hn|tell\ hn)\b
+    | ^(\S+\s+){0,2}\S*\bv?\d+(\.\d+)+\w*$
+    | \breleased?$
+    """,
+    re.IGNORECASE | re.VERBOSE,
 )
 
 
@@ -72,8 +79,8 @@ def is_blog_post(item: NewsItem) -> bool:
     path = parts.path.rstrip("/").lower()
     if any(host == h or host.endswith(f".{h}") for h in NOT_BLOG_HOSTS):
         return False
-    if not path or path.endswith(".pdf") or NOT_BLOG_SUBDOMAINS.match(host):
-        return False  # a bare domain is a project's or tool's home page
+    if not (path or parts.query) or path.endswith(".pdf") or NOT_BLOG_SUBDOMAINS.match(host):
+        return False  # a bare domain (without even a ?query) is a project's or tool's home page
     return not NOT_BLOG_TITLES.search(item.title.strip())
 
 

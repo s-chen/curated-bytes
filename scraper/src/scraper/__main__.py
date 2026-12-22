@@ -229,11 +229,17 @@ def run(args: argparse.Namespace) -> int:
     # taken back: stored posts Gemini once flagged from other sources keep their year.
     engineering = {s.id for s in sources if s.engineering}
     blogs = {s.id for s in sources if s.blogs}
+    aggregators = {s.id for s in sources if s.aggregator}
+    # A post Hacker News carried first keeps that source, so go by this run's copies too. Not
+    # for news sites: a blog source linking to their article doesn't make it a blog post.
+    posts = {i.id for i in fresh if i.source_id in blogs and is_blog_post(i)}
     items = [
         i.model_copy(
             update={
                 "engineering": i.source_id in engineering,
-                "blog": bool(i.blog) or (i.source_id in blogs and is_blog_post(i)),
+                "blog": bool(i.blog)
+                or (i.source_id in blogs and is_blog_post(i))
+                or (i.source_id in aggregators and i.id in posts),
             }
         )
         for i in items

@@ -74,6 +74,8 @@ def test_apply_rules_only_touches_pending_items():
         ("https://blog.jetbrains.com/rust/2026/debugging", "Debugging Rust in 2026"),
         ("https://blog.x.com/en/engineering/rebuilding", "Rebuilding the town square from scratch"),
         ("https://simonwillison.net/2026/Dec/13/shot-scraper/", "shot-scraper video, to help agents"),
+        ("https://example.com/numpy", "Making np.searchsorted up to 25× Faster in NumPy 2.5"),
+        ("https://blog.nil.im/?88", "Porting to a new compiler"),
     ],
 )
 def test_blog_posts(url, title):
@@ -91,6 +93,7 @@ def test_blog_posts(url, title):
         ("https://example.com/paper.pdf", "Understanding is Compression"),
         ("https://ant-lang.org/", "Ant Programming Language"),
         ("https://simonwillison.net/2026/Dec/1/datasette/", "datasette 1.0a47"),
+        ("https://example.com/news", "Context-Generic Programming v0.8.0"),
         ("https://simonwillison.net/2026/Nov/25/x/", "Quoting Scott Aaronson"),
         ("https://www.postgresql.org/about/news/1", "PostgreSQL 19 Released"),
     ],
