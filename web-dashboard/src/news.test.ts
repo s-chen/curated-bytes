@@ -9,6 +9,7 @@ import {
   isSafeUrl,
   loadFeed,
   mostImportant,
+  parseImportedItem,
   resolveTopStories,
   sourceCounts,
   splitArchive,
@@ -297,5 +298,60 @@ describe('byImportance', () => {
       makeItem('eng-4', null, { importance: 4, engineering: true }),
     ]
     expect(byImportance(items).map((i) => i.id)).toEqual(['eng-4', 'eng-2', 'news-5'])
+  })
+})
+
+describe('parseImportedItem', () => {
+  const good = makeItem('a', '2026-10-03T10:00:00Z')
+
+  it('keeps every field of a full story', () => {
+    const full = {
+      ...good,
+      summary: 'S',
+      discussion_url: 'https://news.ycombinator.com/item?id=1',
+      points: 90,
+      comments: 7,
+      engineering: true,
+      blog: true,
+      importance: 4,
+    }
+    expect(parseImportedItem(full)).toEqual(full)
+  })
+
+  it.each([
+    ['no id', { id: undefined }],
+    ['an empty id', { id: '' }],
+    ['a blank title', { title: '  ' }],
+    ['a numeric title', { title: 7 }],
+    ['an unsafe link', { url: 'javascript:alert(1)' }],
+    ['no link', { url: undefined }],
+    ['no source', { source_id: null }],
+    ['no first-seen date', { fetched_at: undefined }],
+    ['a broken first-seen date', { fetched_at: 'yesterday-ish' }],
+  ])('rejects a story with %s', (_, broken) => {
+    expect(parseImportedItem({ ...good, ...broken })).toBeNull()
+  })
+
+  it.each([null, undefined, 'junk', 3, []])('rejects %j', (value) => {
+    expect(parseImportedItem(value)).toBeNull()
+  })
+
+  it('clears optional fields that are the wrong kind of value, and drops unknown ones', () => {
+    const odd = {
+      ...good,
+      summary: { html: '<b>' },
+      published_at: 'not a date',
+      discussion_url: 'javascript:alert(1)',
+      points: -1,
+      comments: '7',
+      engineering: 'yes',
+      blog: 1,
+      importance: '5',
+      source_name: ['x'],
+      category: null,
+      review: 'excluded',
+      extra: 'x',
+    }
+    expect(parseImportedItem(odd)).toEqual({ ...good, published_at: null, source_name: good.source_id })
   })
 })
