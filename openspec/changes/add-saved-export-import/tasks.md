@@ -30,8 +30,8 @@ Proves: "Import reports its result", "Nothing to export", "Exporting", and Impor
 
 ## Task 4: Whole-site check
 
-- [ ] 4.1 Run the full dashboard tests, lint and build, and verify all pass
-- [ ] 4.2 In a real browser, export, clear the site's data, import the file and reload, and verify the same stories, saved dates and order return
+- [x] 4.1 Run the full dashboard tests, lint and build, and verify all pass
+- [x] 4.2 In a real browser, export, clear the site's data, import the file and reload, and verify the same stories, saved dates and order return
 
 ## Workflow follow-up
 
