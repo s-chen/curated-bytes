@@ -280,6 +280,20 @@ it('hides the least important stories behind a button, but still finds them by s
   expect(screen.queryByRole('button', { name: /less important/ })).toBeNull()
 })
 
+it('always lists stories new since the last visit, however minor', async () => {
+  localStorage.setItem('curatedbytes:lastVisit', '2026-10-03T10:00:00Z')
+  const fresh = [0, 1].map((n) => makeItem(`f${n}`, '2026-10-03T11:30:00Z', { title: `Fresh ${n}`, importance: 1 }))
+  const seen = Array.from({ length: 101 }, (_, n) =>
+    makeItem(`k${n}`, '2026-10-03T09:00:00Z', { title: `Major ${n}`, importance: 4 }),
+  )
+  stubFetch(feed([...fresh, ...seen]))
+  await renderApp()
+  const section = screen.getByRole('region', { name: '2 new since your last visit' })
+  expect(within(section).getAllByRole('link')).toHaveLength(2)
+  expect(titles()).toHaveLength(102)
+  expect(screen.getByRole('button', { name: 'Show 1 less important story' })).toBeTruthy()
+})
+
 it('flags stale data', async () => {
   stubFetch(feed(ITEMS, '2026-10-03T06:00:00Z'))
   await renderApp()

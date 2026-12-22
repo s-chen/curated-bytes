@@ -1,6 +1,6 @@
 import type { NewsFeed, NewsItem, TopStory } from './App.tsx'
 
-/** The News list shows this many stories, the most important ones, until asked for the rest. */
+/** The News list shows new stories and this many others, the most important, until asked for the rest. */
 export const MAX_DISPLAYED = 100
 
 const MINUTE = 60_000

@@ -251,7 +251,7 @@ class _Response(BaseModel):
     stories: list[_Story]
     standouts: list[_Standout]
     importance: list[_Score]
-    blogs: list[int] | None = None  # optional, so a reply without it still reviews and ranks
+    blogs: list[int] = []  # optional, so a reply without it still reviews and ranks
 
 
 @dataclass
@@ -260,8 +260,7 @@ class EditorResult:
     excluded: dict[str, str] = field(default_factory=dict)  # id -> reason
     top_stories: list[TopStory] = field(default_factory=list)
     importance: dict[str, int] = field(default_factory=dict)  # id -> 1..5
-    # Ids of blog posts (always a subset of kept). None when the reply didn't say.
-    blogs: set[str] | None = None
+    blogs: set[str] = field(default_factory=set)  # ids of blog posts (always a subset of kept)
     model: str | None = None  # the model that answered
 
 
@@ -399,9 +398,7 @@ def parse_response(text: str, cands: list[NewsItem], now: datetime) -> EditorRes
         for item_id in story.item_ids:
             importance[item_id] = max(importance.get(item_id, floor), floor)
 
-    blogs = None
-    if response.blogs is not None:
-        blogs = {cands[i].id for i in response.blogs if i in in_range} - excluded.keys()
+    blogs = {cands[i].id for i in response.blogs if i in in_range} - excluded.keys()
     return EditorResult(
         reviewed={c.id for c in cands},
         excluded=excluded,
@@ -533,8 +530,7 @@ def apply_review(
 
     Pending items become kept or excluded. A kept item Gemini now excludes becomes excluded;
     an excluded item never comes back. A score is updated whenever Gemini gives a new one, and
-    every reviewed item's blog flag follows the majority of Gemini's verdicts so far (a tie
-    keeps the current flag): it decides whether a post is kept for a year or a week.
+    every reviewed item's blog flag is set from this reply.
 
     With `exclusions_final=False` (a fallback model answered), exclusions are not applied:
     pending items it would exclude stay pending for the main model to decide, and shown items
@@ -550,16 +546,7 @@ def apply_review(
             update["review"] = "kept"
         if item.id in result.importance:
             update["importance"] = result.importance[item.id]
-        if (
-            result.blogs is not None
-            and item.id in result.reviewed
-            and item.id not in result.excluded
-        ):
-            votes = item.blog_votes
-            if votes is None:  # first verdict, or flagged before votes were counted
-                votes = 0 if item.blog is None else 1 if item.blog else -1
-            votes += 1 if item.id in result.blogs else -1
-            update["blog_votes"] = votes
-            update["blog"] = votes > 0 if votes else bool(item.blog)
+        if item.id in result.reviewed:
+            update["blog"] = item.id in result.blogs
         out.append(item.model_copy(update=update) if update else item)
     return out

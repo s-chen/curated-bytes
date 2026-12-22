@@ -283,7 +283,7 @@ def test_parse_flags_blog_posts_but_never_excluded_ones():
 def test_parse_accepts_a_reply_without_blogs():
     reply = json.loads(_response())
     del reply["blogs"]
-    assert parse_response(json.dumps(reply), _items(), NOW).blogs is None
+    assert parse_response(json.dumps(reply), _items(), NOW).blogs == set()
 
 
 # --- apply_review ---
@@ -342,41 +342,11 @@ def test_apply_review_refreshes_scores_and_keeps_old_ones():
 def test_apply_review_sets_blog_flags_on_reviewed_items_only():
     items = [
         make_item("post", NOW),
-        make_item("news", NOW),
+        make_item("news", NOW, review="kept", blog=True),
         make_item("old", NOW, review="kept", blog=True),
     ]
     result = EditorResult(reviewed={"post", "news"}, blogs={"post"})
     assert [i.blog for i in apply_review(items, result)] == [True, False, True]
-
-
-def _judge(item, *verdicts):
-    for blog in verdicts:
-        result = EditorResult(reviewed={item.id}, blogs={item.id} if blog else set())
-        [item] = apply_review([item], result)
-    return item
-
-
-def test_blog_flag_follows_the_majority_of_verdicts():
-    post = make_item("post", NOW)
-    assert _judge(post, *[True] * 5, False).blog is True
-    assert _judge(post, *[False] * 5, True).blog is False
-    assert _judge(post, True, False, False).blog is False
-    assert _judge(post, True, False).blog is True  # a tie keeps the current flag
-    assert _judge(post, False, True).blog is False
-
-
-def test_blog_flag_from_before_votes_counts_as_one_verdict():
-    old = make_item("old", NOW, review="kept", blog=True)
-    assert _judge(old, False).blog is True
-    assert _judge(old, False, False).blog is False
-
-
-def test_blog_votes_ignore_replies_without_a_verdict():
-    post = _judge(make_item("post", NOW), True)
-    silent = EditorResult(reviewed={"post"}, blogs=None)
-    refused = EditorResult(reviewed={"post"}, blogs=set(), excluded={"post": "promotion"})
-    assert apply_review([post], silent) == [post]
-    assert apply_review([post], refused, exclusions_final=False) == [post]
 
 
 def test_prompt_asks_for_blogs():

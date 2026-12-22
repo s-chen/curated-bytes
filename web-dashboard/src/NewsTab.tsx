@@ -233,26 +233,25 @@ export function NewsTab({
     () => (filtering ? [] : resolveTopStories(pastTopStories, items)),
     [filtering, pastTopStories, items],
   )
-  const unlisted = useMemo(() => {
+  const listed = useMemo(() => {
     const inTop = new Set(top.flatMap((t) => t.items.map((i) => i.id)))
     return visible.filter((i) => !inTop.has(i.id))
   }, [visible, top])
-  // The less important stories wait behind a button, except when searching or filtering.
-  const [showAll, setShowAll] = useState(false)
-  const listed = useMemo(
-    () => (showAll || filtering ? unlisted : mostImportant(unlisted, MAX_DISPLAYED)),
-    [showAll, filtering, unlisted],
-  )
-  const hiddenCount = unlisted.length - listed.length
   // Within each section the list is ordered by Gemini's importance score.
   const fresh = useMemo(
     () => byImportance(listed.filter((i) => isNewSince(i, lastVisit))),
     [listed, lastVisit],
   )
-  const groups = useMemo(
-    () => byDay(listed.filter((i) => !isNewSince(i, lastVisit)), now),
-    [listed, lastVisit, now],
+  const seen = useMemo(() => listed.filter((i) => !isNewSince(i, lastVisit)), [listed, lastVisit])
+  // New stories are always listed. Of the rest, the less important ones wait behind a button,
+  // except when searching or filtering.
+  const [showAll, setShowAll] = useState(false)
+  const shown = useMemo(
+    () => (showAll || filtering ? seen : mostImportant(seen, MAX_DISPLAYED)),
+    [showAll, filtering, seen],
   )
+  const hiddenCount = seen.length - shown.length
+  const groups = useMemo(() => byDay(shown, now), [shown, now])
 
   return (
     <>

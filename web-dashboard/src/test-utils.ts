@@ -19,7 +19,6 @@ export function makeItem(id: string, publishedAt: string | null, overrides: Part
     comments: null,
     engineering: false,
     blog: null,
-    blog_votes: null,
     review: 'kept',
     importance: null,
     ...overrides,

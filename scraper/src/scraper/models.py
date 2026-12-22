@@ -64,8 +64,6 @@ class NewsItem(BaseModel):
     # Gemini's call: first-hand technical writing (a blog post) rather than news reporting.
     # Refreshed each run while the item is recent; None until reviewed.
     blog: bool | None = None
-    # Net of Gemini's hourly verdicts (+1 blog, -1 not) behind `blog`, so one odd reply can't flip it.
-    blog_votes: int | None = None
     review: Review = "pending"
     # Gemini's 1-5 importance score; orders the dashboard list. None until scored.
     importance: int | None = Field(default=None, ge=1, le=5)
