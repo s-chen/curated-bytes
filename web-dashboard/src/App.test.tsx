@@ -433,3 +433,90 @@ it('shows saved stories when news.json cannot be loaded', async () => {
   expect(screen.getByText(/saved 2d ago/)).toBeTruthy()
   expect(titles()).toEqual(['GPU prices fall'])
 })
+
+/** Choose a file on the Saved tab. Its `text()` settles without real I/O, so one tick is enough. */
+async function chooseFile(text: () => Promise<string>) {
+  const file = Object.assign(new File([], 'saved.json'), { text })
+  fireEvent.change(screen.getByLabelText('File to import'), { target: { files: [file] } })
+  await act(() => new Promise<void>((resolve) => setTimeout(resolve, 0)))
+}
+
+const savedFile = (saved: unknown[], version = 1) => async () =>
+  JSON.stringify({ app: 'curatedbytes', kind: 'saved', version, saved })
+
+async function openSaved(saved: unknown[]) {
+  localStorage.setItem('curatedbytes:saved', JSON.stringify(saved))
+  stubFetch(feed(ITEMS))
+  window.history.replaceState(null, '', '/#saved')
+  await renderApp()
+}
+
+const RUST = { item: ITEMS[0], saved_at: '2026-10-01T12:00:00Z' }
+const GPU = { item: ITEMS[1], saved_at: '2026-10-02T12:00:00Z' }
+
+it('downloads the saved stories as a dated file', async () => {
+  await openSaved([GPU, RUST])
+  const files: Blob[] = []
+  vi.stubGlobal('URL', Object.assign(class extends URL {}, {
+    createObjectURL: (blob: Blob) => `blob:${files.push(blob)}`,
+    revokeObjectURL: () => {},
+  }))
+  const downloads: string[] = []
+  vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) {
+    downloads.push(`${this.href} ${this.download}`)
+  })
+
+  fireEvent.click(screen.getByRole('button', { name: 'Export' }))
+  expect(downloads).toEqual(['blob:1 curatedbytes-saved-2026-10-03.json'])
+  expect(JSON.parse(await files[0].text())).toMatchObject({ version: 1, saved: [GPU, RUST] })
+  expect(titles()).toEqual(['GPU prices fall', 'Rust 2.0 released'])
+})
+
+it('offers only Import when nothing is saved, and opens the file picker', async () => {
+  await openSaved([])
+  expect(screen.queryByRole('button', { name: 'Export' })).toBeNull()
+  const opened = vi.spyOn(HTMLInputElement.prototype, 'click').mockImplementation(() => {})
+  fireEvent.click(screen.getByRole('button', { name: 'Import' }))
+  expect(opened).toHaveBeenCalledOnce()
+})
+
+it('announces the import result in the same place as the first stories arrive', async () => {
+  await openSaved([])
+  const status = screen.getByRole('status') // must be there first, or it isn't read out
+  await chooseFile(savedFile([RUST, GPU]))
+  expect(titles()).toEqual(['GPU prices fall', 'Rust 2.0 released'])
+  expect(screen.getByRole('status')).toBe(status)
+  expect(status.textContent).toBe('2 added, 0 already saved, 0 skipped')
+
+  await chooseFile(savedFile([RUST, GPU]))
+  expect(status.textContent).toBe('0 added, 2 already saved, 0 skipped')
+})
+
+it('still shows the Saved tab after importing a story with the wrong kinds of value', async () => {
+  await openSaved([RUST])
+  const odd = { item: { ...ITEMS[1], summary: { not: 'text' }, published_at: 'soon' }, saved_at: GPU.saved_at }
+  await chooseFile(savedFile([odd, RUST, 'junk']))
+  expect(screen.getByRole('status').textContent).toBe('1 added, 1 already saved, 1 skipped')
+  expect(titles()).toEqual(['GPU prices fall', 'Rust 2.0 released'])
+})
+
+it.each([
+  ['a wrong file', async () => 'hello', /isn't a CuratedBytes export/],
+  ['a file that cannot be read', async () => Promise.reject(new Error('gone')), /isn't a CuratedBytes export/],
+  ['a newer version', savedFile([GPU], 2), /newer version/],
+])('says why it cannot import %s, and changes nothing', async (_, text, message) => {
+  await openSaved([RUST])
+  await chooseFile(text)
+  expect(screen.getByRole('status').textContent).toMatch(message)
+  expect(titles()).toEqual(['Rust 2.0 released'])
+})
+
+it('says when the browser could not store the imported stories', async () => {
+  await openSaved([RUST])
+  vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+    throw new DOMException('Full', 'QuotaExceededError')
+  })
+  await chooseFile(savedFile([GPU]))
+  expect(screen.getByRole('status').textContent).toMatch(/couldn't be saved/)
+  expect(titles()).toEqual(['Rust 2.0 released'])
+})

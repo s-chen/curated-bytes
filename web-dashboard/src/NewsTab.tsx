@@ -1,7 +1,15 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import { flushSync } from 'react-dom'
 import type { NewsItem, TopStory } from './App.tsx'
-import { removeSaved, toggleSaved, useIsSaved, useSaved } from './saved.ts'
+import {
+  exportSaved,
+  importSaved,
+  removeSaved,
+  toggleSaved,
+  useIsSaved,
+  useSaved,
+  type ImportResult,
+} from './saved.ts'
 import {
   byImportance,
   filterItems,
@@ -368,6 +376,66 @@ export function BlogsTab({ items, now }: { items: NewsItem[]; now: Date }) {
   )
 }
 
+function describeImport(result: ImportResult): string {
+  switch (result) {
+    case 'not-an-export':
+      return "That file isn't a CuratedBytes export. Nothing was changed."
+    case 'newer-version':
+      return 'That file comes from a newer version of CuratedBytes. Reload the page, then try again. Nothing was changed.'
+    case 'not-stored':
+      return "The stories couldn't be saved: this browser's storage is full or turned off. Nothing was changed."
+    default:
+      return `${result.added} added, ${result.existing} already saved, ${result.skipped} skipped`
+  }
+}
+
+function downloadSaved() {
+  const { name, text } = exportSaved()
+  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }))
+  const link = document.createElement('a')
+  link.href = url
+  link.download = name
+  link.click()
+  // Later, as Safari may not have read it yet.
+  setTimeout(() => URL.revokeObjectURL(url), 10_000)
+}
+
+/** Export and Import buttons, with the result of the last import. */
+function SavedTransfer({ empty }: { empty: boolean }) {
+  const inputRef = useRef<HTMLInputElement>(null)
+  const [message, setMessage] = useState('')
+
+  async function importFile(input: HTMLInputElement) {
+    const file = input.files?.[0]
+    if (!file) return
+    const text = await file.text().catch(() => '') // unreadable: reported as not an export
+    input.value = '' // or choosing the same file again wouldn't count as a change
+    setMessage(describeImport(importSaved(text)))
+  }
+
+  return (
+    <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
+      {!empty && (
+        <button type="button" className={chip} onClick={downloadSaved}>
+          Export
+        </button>
+      )}
+      <button type="button" className={chip} onClick={() => inputRef.current?.click()}>
+        Import
+      </button>
+      <input
+        ref={inputRef}
+        type="file"
+        accept=".json,application/json"
+        aria-label="File to import"
+        hidden
+        onChange={(event) => void importFile(event.currentTarget)}
+      />
+      <span role="status">{message}</span>
+    </div>
+  )
+}
+
 /** Stories saved in this browser, newest saved first, kept until removed. */
 export function SavedTab({ now }: { now: Date }) {
   const saved = useSaved()
@@ -375,22 +443,25 @@ export function SavedTab({ now }: { now: Date }) {
   const searchRef = useRef<HTMLInputElement>(null)
   useKeyboardShortcuts(listRef, searchRef)
 
-  if (saved.length === 0) {
-    return (
-      <p className="py-12 text-center text-sm text-zinc-500">
-        Nothing saved yet. Save a story with its bookmark button (or <Kbd>s</Kbd>) to keep it
-        here until you remove it.
-      </p>
-    )
-  }
+  const empty = saved.length === 0
+  // One layout for both states, so the import message survives the first stories arriving.
   return (
     <div ref={listRef}>
-      <p className="flex justify-between text-xs text-zinc-500">
-        <span>
-          {saved.length} saved {saved.length === 1 ? 'story' : 'stories'}, kept in this browser
-        </span>
-        <Shortcuts />
-      </p>
+      {!empty && (
+        <p className="flex justify-between text-xs text-zinc-500">
+          <span>
+            {saved.length} saved {saved.length === 1 ? 'story' : 'stories'}, kept in this browser
+          </span>
+          <Shortcuts />
+        </p>
+      )}
+      <SavedTransfer empty={empty} />
+      {empty && (
+        <p className="py-12 text-center text-sm text-zinc-500">
+          Nothing saved yet. Save a story with its bookmark button (or <Kbd>s</Kbd>) to keep it
+          here until you remove it, or import stories you exported from another browser.
+        </p>
+      )}
       <ul className="mt-3">
         {saved.map(({ item, saved_at }) => (
           <StoryRow

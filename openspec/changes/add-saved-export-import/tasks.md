@@ -24,9 +24,9 @@ Proves: "Export saved stories" (file contents and name) and "Storage is full or 
 Files: `web-dashboard/src/NewsTab.tsx`, `web-dashboard/src/App.test.tsx`, `AGENTS.md`.
 Proves: "Import reports its result", "Nothing to export", "Exporting", and Import being offered when nothing is saved.
 
-- [ ] 3.1 Add Export and Import to the Saved tab, with only Import when nothing is saved, and verify with tests for both states and for Export starting a download
-- [ ] 3.2 Show the result or error in a `role="status"` line that stays when the tab changes from empty to filled, and verify with tests for a mixed result, a wrong file and choosing the same file twice
-- [ ] 3.3 Update the Saved entry in `AGENTS.md`, and verify it covers export, import and merging
+- [x] 3.1 Add Export and Import to the Saved tab, with only Import when nothing is saved, and verify with tests for both states and for Export starting a download
+- [x] 3.2 Show the result or error in a `role="status"` line that stays when the tab changes from empty to filled, and verify with tests for a mixed result, a wrong file and choosing the same file twice
+- [x] 3.3 Update the Saved entry in `AGENTS.md`, and verify it covers export, import and merging
 
 ## Task 4: Whole-site check
 
