@@ -24,7 +24,7 @@ export interface NewsItem {
   comments: number | null
   /** From a company engineering blog: listed first, and on the Blogs tab. */
   engineering: boolean
-  /** Gemini's call: a blog post (first-hand technical writing), listed on the Blogs tab. */
+  /** A blog post from a source that carries mostly those, listed on the Blogs tab. */
   blog: boolean | null
   review: 'pending' | 'kept' | 'excluded'
   /** Gemini's 1-5 importance score. Null until scored. */

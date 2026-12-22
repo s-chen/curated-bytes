@@ -1,6 +1,7 @@
-"""Rule-based exclusions, applied before Gemini sees anything.
+"""Rules that need no Gemini: exclusions, applied before it sees anything, and blog posts.
 
-These catch the obvious cases cheaply and deterministically. Gemini's review catches the rest.
+The exclusions catch the obvious cases cheaply and deterministically. Gemini's review catches
+the rest.
 """
 
 import re
@@ -35,6 +36,45 @@ PROMO_PATTERNS = re.compile(
     """,
     re.IGNORECASE | re.VERBOSE,
 )
+
+
+# Sites whose pages aren't blog posts: papers, videos, discussions, archives and news.
+NOT_BLOG_HOSTS = CODE_HOSTS | {
+    "acm.org",
+    "archive.org",
+    "arxiv.org",
+    "doi.org",
+    "lobste.rs",
+    "lwn.net",
+    "news.ycombinator.com",
+    "phoronix.com",
+    "reddit.com",
+    "theregister.com",
+    "vimeo.com",
+    "wikipedia.org",
+    "youtu.be",
+    "youtube.com",
+}
+NOT_BLOG_SUBDOMAINS = re.compile(r"(bugs|community|discourse|discuss|docs|forum|groups|lists|wiki)\.")
+# Quotations, project launches and releases ("datasette 1.0a47", "PostgreSQL 19 Released").
+NOT_BLOG_TITLES = re.compile(
+    r"^(quoting|show hn|ask hn|tell hn)\b|\bv?\d+(\.\d+)+\w*$|\breleased?$", re.IGNORECASE
+)
+
+
+def is_blog_post(item: NewsItem) -> bool:
+    """Whether an item from a source marked `blogs` is a blog post, by its link and title.
+
+    A rule, not Gemini's call: asked every hour, it changed its mind and missed most posts.
+    """
+    parts = urlsplit(item.url)
+    host = (parts.hostname or "").removeprefix("www.")
+    path = parts.path.rstrip("/").lower()
+    if any(host == h or host.endswith(f".{h}") for h in NOT_BLOG_HOSTS):
+        return False
+    if not path or path.endswith(".pdf") or NOT_BLOG_SUBDOMAINS.match(host):
+        return False  # a bare domain is a project's or tool's home page
+    return not NOT_BLOG_TITLES.search(item.title.strip())
 
 
 def exclusion_reason(item: NewsItem) -> str | None:

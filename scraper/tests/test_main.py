@@ -235,6 +235,31 @@ def test_kept_items_can_be_excluded_later_but_never_come_back(tmp_path, monkeypa
     assert review_with(excluded={item.id: "off topic"}) == "excluded"  # e.g. after a prompt change
     assert review_with() == "excluded"  # never flips back
 
+def test_blog_flag_comes_from_the_source_and_is_never_taken_back(tmp_path, monkeypatch):
+    sources = tmp_path / "sources.json"
+    sources.write_text(json.dumps({"sources": [
+        {"id": "lob", "name": "Lob", "url": "https://lob.example/feed", "blogs": True},
+        {"id": "news", "name": "News", "url": "https://news.example/feed"},
+    ]}))
+    output = tmp_path / "news.json"
+    old = NOW - timedelta(days=30)  # past the news limit, so only blog posts stay
+    write_feed(output, [
+        make_item("flagged", old, source_id="news", review="kept", blog=True),
+        make_item("plain", old, source_id="news", review="kept"),
+    ], NOW)
+    fresh = [
+        make_item("post", NOW, source_id="lob"),
+        make_item("paper", NOW, source_id="lob", url="https://arxiv.org/abs/1"),
+        make_item("story", NOW, source_id="news"),
+    ]
+    monkeypatch.setattr(cli, "fetch_all", _fake_fetch(items=fresh))
+
+    assert _run(sources, output) == cli.EXIT_OK
+    feed = NewsFeed.model_validate_json(output.read_text())
+    flags = {i.title.removeprefix("Title "): i.blog for i in feed.items}
+    assert flags == {"flagged": True, "post": True, "paper": False, "story": False}
+
+
 def test_engineering_flag_follows_the_sources_config(tmp_path, monkeypatch):
     sources = tmp_path / "sources.json"
     sources.write_text(json.dumps({"sources": [

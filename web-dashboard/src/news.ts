@@ -109,7 +109,7 @@ export function archiveCutoff(now: Date): Date {
   return new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1)
 }
 
-/** Engineering-blog posts and stories Gemini called blog posts: the Blogs tab. */
+/** Engineering-blog posts and other sources' blog posts: the Blogs tab. */
 export function isBlog(item: NewsItem): boolean {
   return item.engineering || item.blog === true
 }

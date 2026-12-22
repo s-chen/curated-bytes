@@ -1,6 +1,6 @@
 import pytest
 
-from scraper.filters import apply_rules, exclusion_reason
+from scraper.filters import apply_rules, exclusion_reason, is_blog_post
 
 from conftest import NOW, make_item
 
@@ -65,3 +65,35 @@ def test_apply_rules_only_touches_pending_items():
     out, excluded = apply_rules(items)
     assert [i.review for i in out] == ["excluded", "kept", "pending"]
     assert excluded == {"p": "promotion"}
+
+
+@pytest.mark.parametrize(
+    "url, title",
+    [
+        ("https://alistair.sh/thenables", "Fixing a WebKit bug"),
+        ("https://blog.jetbrains.com/rust/2026/debugging", "Debugging Rust in 2026"),
+        ("https://blog.x.com/en/engineering/rebuilding", "Rebuilding the town square from scratch"),
+        ("https://simonwillison.net/2026/Dec/13/shot-scraper/", "shot-scraper video, to help agents"),
+    ],
+)
+def test_blog_posts(url, title):
+    assert is_blog_post(make_item("x", NOW, url=url, title=title))
+
+
+@pytest.mark.parametrize(
+    "url, title",
+    [
+        ("https://arxiv.org/abs/2607.02512", "Program-as-Weights"),
+        ("https://dl.acm.org/doi/10.1145/38304", "Validating an Object Store"),
+        ("https://www.youtube.com/watch?v=x", "The Invisible Prison"),
+        ("https://lobste.rs/s/abc/what", "What are you doing this week?"),
+        ("https://discourse.nixos.org/t/colmena", "NixOS deployment tool Colmena"),
+        ("https://example.com/paper.pdf", "Understanding is Compression"),
+        ("https://ant-lang.org/", "Ant Programming Language"),
+        ("https://simonwillison.net/2026/Dec/1/datasette/", "datasette 1.0a47"),
+        ("https://simonwillison.net/2026/Nov/25/x/", "Quoting Scott Aaronson"),
+        ("https://www.postgresql.org/about/news/1", "PostgreSQL 19 Released"),
+    ],
+)
+def test_not_blog_posts(url, title):
+    assert not is_blog_post(make_item("x", NOW, url=url, title=title))
