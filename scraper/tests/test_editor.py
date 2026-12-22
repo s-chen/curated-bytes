@@ -50,7 +50,7 @@ def _ids(stories):
 
 
 def test_candidates_are_recent_not_excluded_and_capped(monkeypatch):
-    old = make_item("old", NOW - timedelta(days=2))
+    old = make_item("old", NOW - timedelta(days=2), review="kept")
     undated_recent = make_item("u", None, fetched_at=NOW)
     excluded = make_item("x", NOW, review="excluded")
     kept = make_item("k", NOW, review="kept")
@@ -58,6 +58,13 @@ def test_candidates_are_recent_not_excluded_and_capped(monkeypatch):
 
     monkeypatch.setattr(editor, "MAX_CANDIDATES", 2)
     assert len(candidates(_items(), NOW)) == 2
+
+
+def test_candidates_include_pending_items_of_any_age_even_when_full(monkeypatch):
+    kept = [make_item(f"k{n}", NOW, review="kept") for n in range(3)]
+    late = make_item("late", NOW - timedelta(days=5))  # listed late, or Gemini was down
+    monkeypatch.setattr(editor, "MAX_CANDIDATES", 2)
+    assert [i.id for i in candidates([*kept, late], NOW)] == ["k0", "late"]
 
 
 def test_prompt_has_time_and_items_with_weight_and_age():
@@ -276,7 +283,7 @@ def test_parse_flags_blog_posts_but_never_excluded_ones():
 def test_parse_accepts_a_reply_without_blogs():
     reply = json.loads(_response())
     del reply["blogs"]
-    assert parse_response(json.dumps(reply), _items(), NOW).blogs == set()
+    assert parse_response(json.dumps(reply), _items(), NOW).blogs is None
 
 
 # --- apply_review ---
@@ -335,11 +342,41 @@ def test_apply_review_refreshes_scores_and_keeps_old_ones():
 def test_apply_review_sets_blog_flags_on_reviewed_items_only():
     items = [
         make_item("post", NOW),
-        make_item("news", NOW, review="kept", blog=True),
+        make_item("news", NOW),
         make_item("old", NOW, review="kept", blog=True),
     ]
     result = EditorResult(reviewed={"post", "news"}, blogs={"post"})
     assert [i.blog for i in apply_review(items, result)] == [True, False, True]
+
+
+def _judge(item, *verdicts):
+    for blog in verdicts:
+        result = EditorResult(reviewed={item.id}, blogs={item.id} if blog else set())
+        [item] = apply_review([item], result)
+    return item
+
+
+def test_blog_flag_follows_the_majority_of_verdicts():
+    post = make_item("post", NOW)
+    assert _judge(post, *[True] * 5, False).blog is True
+    assert _judge(post, *[False] * 5, True).blog is False
+    assert _judge(post, True, False, False).blog is False
+    assert _judge(post, True, False).blog is True  # a tie keeps the current flag
+    assert _judge(post, False, True).blog is False
+
+
+def test_blog_flag_from_before_votes_counts_as_one_verdict():
+    old = make_item("old", NOW, review="kept", blog=True)
+    assert _judge(old, False).blog is True
+    assert _judge(old, False, False).blog is False
+
+
+def test_blog_votes_ignore_replies_without_a_verdict():
+    post = _judge(make_item("post", NOW), True)
+    silent = EditorResult(reviewed={"post"}, blogs=None)
+    refused = EditorResult(reviewed={"post"}, blogs=set(), excluded={"post": "promotion"})
+    assert apply_review([post], silent) == [post]
+    assert apply_review([post], refused, exclusions_final=False) == [post]
 
 
 def test_prompt_asks_for_blogs():
@@ -419,7 +456,7 @@ def test_run_editor_calls_gemini_with_system_instruction_and_key_in_header():
 
 def test_no_call_without_candidates():
     session = FakeSession(AssertionError("should not be called"))
-    old = [make_item("old", NOW - timedelta(days=3))]
+    old = [make_item("old", NOW - timedelta(days=3), review="kept")]
     assert run_editor(old, NOW, "k", WEIGHTS, session=session) == EditorResult()
     assert session.calls == []
 

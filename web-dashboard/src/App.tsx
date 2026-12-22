@@ -26,6 +26,8 @@ export interface NewsItem {
   engineering: boolean
   /** Gemini's call: a blog post (first-hand technical writing), listed on the Blogs tab. */
   blog: boolean | null
+  /** Net of Gemini's hourly blog verdicts behind `blog`. Not used here. */
+  blog_votes: number | null
   review: 'pending' | 'kept' | 'excluded'
   /** Gemini's 1-5 importance score. Null until scored. */
   importance: number | null

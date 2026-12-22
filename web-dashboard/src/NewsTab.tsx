@@ -10,6 +10,8 @@ import {
   hostname,
   isNewSince,
   itemDate,
+  MAX_DISPLAYED,
+  mostImportant,
   resolveTopStories,
   sourceCounts,
   type DayGroup,
@@ -231,10 +233,17 @@ export function NewsTab({
     () => (filtering ? [] : resolveTopStories(pastTopStories, items)),
     [filtering, pastTopStories, items],
   )
-  const listed = useMemo(() => {
+  const unlisted = useMemo(() => {
     const inTop = new Set(top.flatMap((t) => t.items.map((i) => i.id)))
     return visible.filter((i) => !inTop.has(i.id))
   }, [visible, top])
+  // The less important stories wait behind a button, except when searching or filtering.
+  const [showAll, setShowAll] = useState(false)
+  const listed = useMemo(
+    () => (showAll || filtering ? unlisted : mostImportant(unlisted, MAX_DISPLAYED)),
+    [showAll, filtering, unlisted],
+  )
+  const hiddenCount = unlisted.length - listed.length
   // Within each section the list is ordered by Gemini's importance score.
   const fresh = useMemo(
     () => byImportance(listed.filter((i) => isNewSince(i, lastVisit))),
@@ -288,6 +297,15 @@ export function NewsTab({
               </section>
             )}
             <DaySections groups={groups} now={now} />
+            {hiddenCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setShowAll(true)}
+                className="mt-5 w-full rounded-lg border border-zinc-300 py-2 text-sm text-zinc-600 hover:border-zinc-500 dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-zinc-500"
+              >
+                Show {hiddenCount} less important {hiddenCount === 1 ? 'story' : 'stories'}
+              </button>
+            )}
           </>
         )}
       </div>

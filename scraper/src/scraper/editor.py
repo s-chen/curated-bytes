@@ -45,7 +45,7 @@ RETRY_DELAYS = (5, 20)  # seconds before the 2nd and 3rd attempt on each model
 MAX_RETRY_AFTER = 60  # cap on a server-requested wait, in seconds
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 TIMEOUT_SECONDS = 90
-WINDOW = timedelta(hours=36)  # items older than this are never sent (or shown, if pending)
+WINDOW = timedelta(hours=36)  # reviewed items are re-judged until this old; pending ones at any age
 TOP_STORY_WINDOW = timedelta(hours=24)  # a top story needs an article at least this recent
 MAX_CANDIDATES = 300
 SUMMARY_CHARS = 200  # per item, in the prompt
@@ -251,7 +251,7 @@ class _Response(BaseModel):
     stories: list[_Story]
     standouts: list[_Standout]
     importance: list[_Score]
-    blogs: list[int] = []  # optional, so a reply without it still reviews and ranks
+    blogs: list[int] | None = None  # optional, so a reply without it still reviews and ranks
 
 
 @dataclass
@@ -260,7 +260,8 @@ class EditorResult:
     excluded: dict[str, str] = field(default_factory=dict)  # id -> reason
     top_stories: list[TopStory] = field(default_factory=list)
     importance: dict[str, int] = field(default_factory=dict)  # id -> 1..5
-    blogs: set[str] = field(default_factory=set)  # ids of blog posts (always a subset of kept)
+    # Ids of blog posts (always a subset of kept). None when the reply didn't say.
+    blogs: set[str] | None = None
     model: str | None = None  # the model that answered
 
 
@@ -269,12 +270,16 @@ def is_video(url: str) -> bool:
 
 
 def candidates(items: list[NewsItem], now: datetime) -> list[NewsItem]:
-    """Recent, not excluded items (input is newest first), capped to keep the prompt small."""
+    """Pending items, then recent kept ones to fill `MAX_CANDIDATES`, in the input's order.
+
+    Pending items go whatever their age: a feed can list a story days late, and Gemini can be
+    down for longer than `WINDOW`. Left out, they would stay hidden until pruned.
+    """
     cutoff = now - WINDOW
-    recent = [
-        i for i in items if i.review != "excluded" and (i.published_at or i.fetched_at) >= cutoff
-    ]
-    return recent[:MAX_CANDIDATES]
+    pending = [i for i in items if i.review == "pending"][:MAX_CANDIDATES]
+    kept = [i for i in items if i.review == "kept" and (i.published_at or i.fetched_at) >= cutoff]
+    chosen = {i.id for i in [*pending, *kept[: MAX_CANDIDATES - len(pending)]]}
+    return [i for i in items if i.id in chosen]
 
 
 def format_age(published: datetime, now: datetime) -> str:
@@ -394,7 +399,9 @@ def parse_response(text: str, cands: list[NewsItem], now: datetime) -> EditorRes
         for item_id in story.item_ids:
             importance[item_id] = max(importance.get(item_id, floor), floor)
 
-    blogs = {cands[i].id for i in response.blogs if i in in_range} - excluded.keys()
+    blogs = None
+    if response.blogs is not None:
+        blogs = {cands[i].id for i in response.blogs if i in in_range} - excluded.keys()
     return EditorResult(
         reviewed={c.id for c in cands},
         excluded=excluded,
@@ -526,7 +533,8 @@ def apply_review(
 
     Pending items become kept or excluded. A kept item Gemini now excludes becomes excluded;
     an excluded item never comes back. A score is updated whenever Gemini gives a new one, and
-    every reviewed item's blog flag is set from this reply.
+    every reviewed item's blog flag follows the majority of Gemini's verdicts so far (a tie
+    keeps the current flag): it decides whether a post is kept for a year or a week.
 
     With `exclusions_final=False` (a fallback model answered), exclusions are not applied:
     pending items it would exclude stay pending for the main model to decide, and shown items
@@ -542,7 +550,16 @@ def apply_review(
             update["review"] = "kept"
         if item.id in result.importance:
             update["importance"] = result.importance[item.id]
-        if item.id in result.reviewed:
-            update["blog"] = item.id in result.blogs
+        if (
+            result.blogs is not None
+            and item.id in result.reviewed
+            and item.id not in result.excluded
+        ):
+            votes = item.blog_votes
+            if votes is None:  # first verdict, or flagged before votes were counted
+                votes = 0 if item.blog is None else 1 if item.blog else -1
+            votes += 1 if item.id in result.blogs else -1
+            update["blog_votes"] = votes
+            update["blog"] = votes > 0 if votes else bool(item.blog)
         out.append(item.model_copy(update=update) if update else item)
     return out

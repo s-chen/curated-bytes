@@ -260,6 +260,26 @@ it('orders each day by importance', async () => {
   expect(titles()).toEqual(['Major outage', 'Minor update', 'Unscored item'])
 })
 
+it('hides the least important stories behind a button, but still finds them by search', async () => {
+  const minor = [0, 1].map((n) => makeItem(`m${n}`, '2026-10-03T11:30:00Z', { title: `Minor ${n}`, importance: 1 }))
+  const major = Array.from({ length: 100 }, (_, n) =>
+    makeItem(`k${n}`, '2026-10-03T09:00:00Z', { title: `Major ${n}`, importance: 4 }),
+  )
+  stubFetch(feed([...minor, ...major]))
+  await renderApp()
+  expect(screen.getByRole('tab', { name: /News/ }).textContent).toBe('News102')
+  expect(titles()).toHaveLength(100)
+  expect(titles()).not.toContain('Minor 0')
+
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'minor' } })
+  expect(titles()).toEqual(['Minor 0', 'Minor 1'])
+
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: '' } })
+  fireEvent.click(screen.getByRole('button', { name: 'Show 2 less important stories' }))
+  expect(titles()).toHaveLength(102)
+  expect(screen.queryByRole('button', { name: /less important/ })).toBeNull()
+})
+
 it('flags stale data', async () => {
   stubFetch(feed(ITEMS, '2026-10-03T06:00:00Z'))
   await renderApp()
