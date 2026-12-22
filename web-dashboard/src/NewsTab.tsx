@@ -1,15 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import { flushSync } from 'react-dom'
 import type { NewsItem, TopStory } from './App.tsx'
-import {
-  exportSaved,
-  importSaved,
-  removeSaved,
-  toggleSaved,
-  useIsSaved,
-  useSaved,
-  type ImportResult,
-} from './saved.ts'
+import { removeSaved, toggleSaved, useIsSaved, useSaved } from './saved.ts'
 import {
   byImportance,
   filterItems,
@@ -376,65 +368,6 @@ export function BlogsTab({ items, now }: { items: NewsItem[]; now: Date }) {
   )
 }
 
-const IMPORT_ERRORS = {
-  'not-an-export': "That file isn't a CuratedBytes export. Nothing was changed.",
-  'newer-version':
-    'That file comes from a newer version of CuratedBytes. Reload the page and try again. Nothing was changed.',
-  'not-stored': "Your browser couldn't store these stories. Nothing was changed.",
-}
-
-function importMessage(result: ImportResult): string {
-  if (!result.ok) return IMPORT_ERRORS[result.error]
-  return `${result.added} added, ${result.existing} already saved, ${result.skipped} skipped`
-}
-
-function downloadSaved() {
-  const { name, text } = exportSaved()
-  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }))
-  const link = document.createElement('a')
-  link.href = url
-  link.download = name
-  link.click()
-  // Not at once: Safari may still be reading it.
-  setTimeout(() => URL.revokeObjectURL(url), 1000)
-}
-
-/** Move saved stories between browsers with a file. Only Import when there's nothing to export. */
-function SavedTransfer({ canExport }: { canExport: boolean }) {
-  const fileRef = useRef<HTMLInputElement>(null)
-  const [message, setMessage] = useState('')
-
-  async function onFile(input: HTMLInputElement) {
-    const file = input.files?.[0]
-    if (!file) return
-    const text = await file.text().catch(() => '')
-    input.value = '' // so choosing the same file again counts as a change
-    setMessage(importMessage(importSaved(text)))
-  }
-
-  return (
-    <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
-      {canExport && (
-        <button type="button" className={chip} onClick={downloadSaved}>
-          Export
-        </button>
-      )}
-      <button type="button" className={chip} onClick={() => fileRef.current?.click()}>
-        Import
-      </button>
-      <input
-        ref={fileRef}
-        type="file"
-        accept=".json,application/json"
-        aria-label="Exported file"
-        className="hidden"
-        onChange={(e) => void onFile(e.currentTarget)}
-      />
-      <span role="status">{message}</span>
-    </div>
-  )
-}
-
 /** Stories saved in this browser, newest saved first, kept until removed. */
 export function SavedTab({ now }: { now: Date }) {
   const saved = useSaved()
@@ -442,24 +375,22 @@ export function SavedTab({ now }: { now: Date }) {
   const searchRef = useRef<HTMLInputElement>(null)
   useKeyboardShortcuts(listRef, searchRef)
 
-  // One layout for both states, so the import message stays when the first stories arrive.
+  if (saved.length === 0) {
+    return (
+      <p className="py-12 text-center text-sm text-zinc-500">
+        Nothing saved yet. Save a story with its bookmark button (or <Kbd>s</Kbd>) to keep it
+        here until you remove it.
+      </p>
+    )
+  }
   return (
     <div ref={listRef}>
-      {saved.length > 0 && (
-        <p className="flex justify-between text-xs text-zinc-500">
-          <span>
-            {saved.length} saved {saved.length === 1 ? 'story' : 'stories'}, kept in this browser
-          </span>
-          <Shortcuts />
-        </p>
-      )}
-      <SavedTransfer canExport={saved.length > 0} />
-      {saved.length === 0 && (
-        <p className="py-12 text-center text-sm text-zinc-500">
-          Nothing saved yet. Save a story with its bookmark button (or <Kbd>s</Kbd>) to keep it
-          here until you remove it, or import stories you exported from another browser.
-        </p>
-      )}
+      <p className="flex justify-between text-xs text-zinc-500">
+        <span>
+          {saved.length} saved {saved.length === 1 ? 'story' : 'stories'}, kept in this browser
+        </span>
+        <Shortcuts />
+      </p>
       <ul className="mt-3">
         {saved.map(({ item, saved_at }) => (
           <StoryRow
