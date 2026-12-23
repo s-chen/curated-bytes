@@ -1,0 +1,16 @@
+{
+  "include": ["scraper/src", "scraper/tests"],
+  "pythonVersion": "3.11",
+  "venvPath": "scraper",
+  "venv": ".venv",
+  "executionEnvironments": [
+    { "root": "scraper/src" },
+    {
+      "root": "scraper/tests",
+      "extraPaths": ["scraper/src"],
+      "reportArgumentType": "none",
+      "reportOptionalMemberAccess": "none",
+      "reportOptionalSubscript": "none"
+    }
+  ]
+}

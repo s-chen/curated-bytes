@@ -84,7 +84,7 @@ class FakeResponse:
         self.status_code = status
         self.headers = {"Content-Type": content_type}
         self.encoding = "utf-8"
-        self.url = None
+        self.url: str | None = None
         self.text = body.decode()
 
     def __enter__(self):

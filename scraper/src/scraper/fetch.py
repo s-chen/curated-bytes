@@ -8,6 +8,7 @@ from calendar import timegm
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
+from typing import Any
 from urllib.parse import urljoin, urlsplit
 
 import feedparser
@@ -63,7 +64,7 @@ def strip_html(html: str) -> str:
     return collapse_whitespace("".join(parser.parts))
 
 
-def _entry_text(entry: feedparser.FeedParserDict, field: str) -> str:
+def _entry_text(entry: dict[str, Any], field: str) -> str:
     """Plain text for `title`/`summary`, stripping markup only when the feed says it's HTML."""
     value = entry.get(field) or ""
     content_type = (entry.get(f"{field}_detail") or {}).get("type", "text/plain")
@@ -88,7 +89,7 @@ def safe_link(link: str, base_url: str | None) -> str | None:
     return resolved
 
 
-def _entry_datetime(entry: feedparser.FeedParserDict, fetched_at: datetime) -> datetime | None:
+def _entry_datetime(entry: dict[str, Any], fetched_at: datetime) -> datetime | None:
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if not parsed:
         return None
@@ -118,7 +119,7 @@ def discussion_stats(summary: str) -> tuple[str, int | None, int | None]:
 
 
 def _to_item(
-    entry: feedparser.FeedParserDict, source: Source, fetched_at: datetime, base_url: str | None
+    entry: dict[str, Any], source: Source, fetched_at: datetime, base_url: str | None
 ) -> NewsItem | None:
     title = _entry_text(entry, "title")
     link = safe_link(entry.get("link", ""), base_url)
