@@ -34,6 +34,7 @@ Setting up the trigger Worker (once):
 - `docker compose run --rm scraper --sites`: site discovery report. Lists sites our sources cited (via aggregator links and top-story article links, tallied over 7 days in `scraper/state/site_stats.json`) that we don't follow, with each one's feed as a ready-to-paste `news_sources.json` entry. Nothing is added automatically. `--min-links N` sets the threshold, `--find-feeds N` how many sites to look up (0 to skip).
 - Locally, each run saves Gemini's last request and reply (or error) to `scraper/.debug/gemini-last.json` (git-ignored).
 - Without Docker (from `scraper/`): `pip install -e ".[dev]"`, then `pytest` and `python -m scraper`.
+- Type checks: `pyright` from the repo root (config in `pyrightconfig.json`; not run in CI). It finds the libraries in `scraper/.venv` (git-ignored). Create it once, with any Python 3.10+: `python3 -m venv scraper/.venv && scraper/.venv/bin/pip install feedparser requests pydantic pytest`.
 - Run the dashboard locally:
   1. `docker compose run --rm scraper` to generate `web-dashboard/public/news.json` (re-run for fresh news, then refresh the page). Export `GEMINI_API_KEY` first: the dashboard only shows stories Gemini has reviewed (`review: "kept"`), so without a key new stories stay pending and hidden.
   2. `docker compose up -d dashboard` (add `--build` after changing dependencies), then open http://localhost:5173. Edits to `web-dashboard/src` reload live.
