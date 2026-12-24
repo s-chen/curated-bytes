@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-24T02:02:05.422056Z",
+  "generated_at": "2026-12-24T03:02:02.156365Z",
   "items": [
+    {
+      "id": "77d701e99377f9e045635b63a408fb49",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-24T02:13:48Z",
+      "fetched_at": "2026-12-24T03:02:02.156365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51032133",
+      "points": 34,
+      "comments": 17,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "9a218fd88a5f07056dc72e6f1848f647",
+      "title": "Idno 2.0: A community platform for the modern open web",
+      "url": "https://werd.io/introducing-idno-2-0/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-24T02:10:27Z",
+      "fetched_at": "2026-12-24T03:02:02.156365Z",
+      "discussion_url": "https://lobste.rs/s/4pd2lq/idno_2_0_community_platform_for_modern",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "fa8ad773c75f3f7d19d4fd3a9b569dfa",
+      "title": "[$] LWN.net Weekly Edition for December 24, 2026",
+      "url": "https://lwn.net/Articles/1114481/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "Inside this week's LWN.net Weekly Edition: Front: 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. Briefs: Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ... Announcements: Newsletters, conferences, security updates, patches, and more.",
+      "published_at": "2026-12-24T02:04:13Z",
+      "fetched_at": "2026-12-24T03:02:02.156365Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "c9efcd39b4df1601b463828b2bbb997c",
       "title": "If You Give a Module a Subtype",
@@ -38,6 +92,24 @@
       "importance": 2
     },
     {
+      "id": "d313c2dad86cf06f6fb4ecc0c5b2d9bb",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed.I suspect it's related to Singapore region maintenance they did a few days ago.Going offline is…",
+      "published_at": "2026-12-24T01:38:28Z",
+      "fetched_at": "2026-12-24T03:02:02.156365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51031812",
+      "points": 25,
+      "comments": 8,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
       "id": "07cd32329374e525622cdcaacd3fbb66",
       "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
       "url": "https://nissestyrelsen.dk/en/index.html",
@@ -48,12 +120,12 @@
       "published_at": "2026-12-24T00:50:46Z",
       "fetched_at": "2026-12-24T02:02:05.422056Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51031398",
-      "points": 5,
-      "comments": 2,
+      "points": 11,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "5a9e1895b51ffbe8931d56b3819a33aa",
@@ -71,7 +143,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b37935c6d9a193784ffa5d7c15b8d8af",
@@ -102,8 +174,8 @@
       "published_at": "2026-12-23T23:53:32Z",
       "fetched_at": "2026-12-24T01:02:11.924194Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51030873",
-      "points": 192,
-      "comments": 104,
+      "points": 254,
+      "comments": 153,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -120,12 +192,30 @@
       "published_at": "2026-12-23T23:51:07Z",
       "fetched_at": "2026-12-24T01:02:11.924194Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51030851",
-      "points": 83,
-      "comments": 30,
+      "points": 122,
+      "comments": 43,
       "engineering": false,
       "blog": false,
       "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "a93f085fc70f5122096f0ab3b58e5ad2",
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-23T23:22:17Z",
+      "fetched_at": "2026-12-24T03:02:02.156365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51030561",
+      "points": 12,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "c683ce60d725350430e5c5a87c3438d6",
@@ -156,12 +246,12 @@
       "published_at": "2026-12-23T23:10:10Z",
       "fetched_at": "2026-12-24T01:02:11.924194Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51030446",
-      "points": 75,
-      "comments": 37,
+      "points": 106,
+      "comments": 60,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2b8d8c27723e671fb46355009d7f84b6",
@@ -174,8 +264,8 @@
       "published_at": "2026-12-23T23:06:06Z",
       "fetched_at": "2026-12-24T00:02:01.247559Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51030392",
-      "points": 26,
-      "comments": 12,
+      "points": 31,
+      "comments": 13,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -215,7 +305,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6cf13e949dffb8d453e9d0bc4d7e90e8",
@@ -233,7 +323,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "98f2be0b50ad7d2f0ff67c7bb19eb6bd",
@@ -246,12 +336,12 @@
       "published_at": "2026-12-23T22:12:22Z",
       "fetched_at": "2026-12-23T23:33:04.357033Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51029680",
-      "points": 48,
-      "comments": 19,
+      "points": 68,
+      "comments": 22,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3252a975158897f1e1fcc895afda58c6",
@@ -269,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "456b26c6a700f2290596efc8e05cc5c8",
@@ -282,12 +372,12 @@
       "published_at": "2026-12-23T21:53:41Z",
       "fetched_at": "2026-12-23T23:01:56.470446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51029408",
-      "points": 43,
+      "points": 51,
       "comments": 6,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "629c553256e7f398d679bea7a81dd21d",
@@ -318,8 +408,8 @@
       "published_at": "2026-12-23T21:18:15Z",
       "fetched_at": "2026-12-23T23:01:56.470446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51029028",
-      "points": 107,
-      "comments": 59,
+      "points": 123,
+      "comments": 74,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -372,8 +462,8 @@
       "published_at": "2026-12-23T21:04:41Z",
       "fetched_at": "2026-12-23T22:01:58.475037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028871",
-      "points": 71,
-      "comments": 23,
+      "points": 75,
+      "comments": 31,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -480,12 +570,12 @@
       "published_at": "2026-12-23T20:45:35Z",
       "fetched_at": "2026-12-23T22:01:58.475037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028661",
-      "points": 65,
-      "comments": 9,
+      "points": 72,
+      "comments": 11,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "b4430acc9c89450f15c5900e58519a7b",
@@ -498,12 +588,12 @@
       "published_at": "2026-12-23T20:41:53Z",
       "fetched_at": "2026-12-23T22:01:58.475037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028620",
-      "points": 48,
-      "comments": 19,
+      "points": 53,
+      "comments": 27,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "acb850c4ee7b0bfdb093221841a9dfca",
@@ -557,7 +647,7 @@
       "engineering": true,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "875b6438a68bc2bd79153717c7afdbbf",
@@ -570,12 +660,12 @@
       "published_at": "2026-12-23T20:02:11Z",
       "fetched_at": "2026-12-23T21:02:01.087513Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028154",
-      "points": 135,
-      "comments": 33,
+      "points": 137,
+      "comments": 35,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "eda94bbf6bcef11630aa38f766f63896",
@@ -588,12 +678,12 @@
       "published_at": "2026-12-23T19:59:45Z",
       "fetched_at": "2026-12-23T20:01:59.239933Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028780",
-      "points": 141,
+      "points": 150,
       "comments": 11,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5eac95ed2f4f950255088d5a92e142cb",
@@ -606,8 +696,8 @@
       "published_at": "2026-12-23T19:56:25Z",
       "fetched_at": "2026-12-23T21:02:01.087513Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028083",
-      "points": 112,
-      "comments": 61,
+      "points": 123,
+      "comments": 64,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -678,12 +768,12 @@
       "published_at": "2026-12-23T19:26:21Z",
       "fetched_at": "2026-12-23T22:01:58.475037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51027707",
-      "points": 425,
-      "comments": 176,
+      "points": 463,
+      "comments": 184,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "2f11eb512d7e9296bb920fa0a1322ed2",
@@ -696,8 +786,8 @@
       "published_at": "2026-12-23T19:21:30Z",
       "fetched_at": "2026-12-23T21:02:01.087513Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51027650",
-      "points": 72,
-      "comments": 22,
+      "points": 78,
+      "comments": 24,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -719,7 +809,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "89a785e63219d2a1744297af98ee2b38",
@@ -737,7 +827,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8109c4f9b76dd493e3b97d8805cdcd63",
@@ -773,7 +863,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3c2adf92ebce16b10b919ab6963763d2",
@@ -827,7 +917,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5c4b6970ab686da883d277b534a2a8f3",
@@ -845,7 +935,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "92779f43b2b4fa6ed7c26b765bd2a52a",
@@ -881,7 +971,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3f9c5f2794e97b1922554f33959b8d27",
@@ -899,7 +989,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f3817e08f76a9ecbbcb351168513931e",
@@ -917,7 +1007,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "68710be8896a8ceb1d6d22732f6bc189",
@@ -953,7 +1043,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "04c7ab1a4b18ee61fb51853862364e48",
@@ -966,8 +1056,8 @@
       "published_at": "2026-12-23T17:31:31Z",
       "fetched_at": "2026-12-23T18:02:00.939442Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51026488",
-      "points": 130,
-      "comments": 41,
+      "points": 136,
+      "comments": 43,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -989,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e09750ec7bd356133d60b27d7e5d3596",
@@ -1007,7 +1097,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c8a8991a0dd397e9e50f5e6975cdfcae",
@@ -1025,7 +1115,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8dad7af024c3786a87566553a377e934",
@@ -1061,7 +1151,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7122b711cbacc13a2fc4d0486f20e102",
@@ -1115,7 +1205,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "da9512736a89e43474b329cbc224c51f",
@@ -1169,7 +1259,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "2cabbb52f91d7e7d96e6d3c81b1b1efd",
@@ -1187,7 +1277,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7f269a2dedcbf9a80b084f2bc26dee05",
@@ -1223,7 +1313,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "be06581a45cb33a83522a143869bc2c1",
@@ -1259,7 +1349,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4f0b3fe44ae688659599a3f7eb3b133d",
@@ -1277,7 +1367,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "497b4176cf428e35ccce98db3eba2414",
@@ -1295,7 +1385,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "23db16423d66d203149b3d29a2ea27b1",
@@ -1313,7 +1403,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "03828f6ca36fe37bd96e76c61eac6758",
@@ -1331,7 +1421,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "a16e747fdad4b041d0db12844889724e",
@@ -1349,7 +1439,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7bec4ce2235220aa1cbb1df9b0548494",
@@ -1367,7 +1457,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a8be00e587fa4102041b739d10d826df",
@@ -1385,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "24871f0dcc43588fa30f79b9d1242950",
@@ -1421,7 +1511,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e1a9ac9c6ff2af2aae1b2f7c8bb7d8fa",
@@ -1439,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b6b8888bcb8b38032a695fa1129cdbe0",
@@ -1493,7 +1583,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "898c10b206b654ef536e2c0e082c3d89",
@@ -1529,7 +1619,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "abf4b3f6c050285df9e520d84a5fa3cd",
@@ -1547,7 +1637,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "bec321529b77a415f7834412b4040f63",
@@ -1565,7 +1655,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4677804f43c5cdc291f49e3f4a963d3a",
@@ -1601,7 +1691,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "50733bdf54f2a6d2e29d8a1b7c414f2f",
@@ -1655,7 +1745,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7afa0a556bc5eaac439da9744c8a0928",
@@ -1673,7 +1763,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c15c9b1fe6dd8c5271ea42c469270408",
@@ -1691,7 +1781,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ea3160e6f17399ac07c72a7e664a6856",
@@ -1763,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2350a984f00cea5bc88010b449bfc873",
@@ -1799,7 +1889,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "76f7493fededd6c38cf1b448419b075e",
@@ -1835,7 +1925,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4b0a591ac06a328a08db46ccaaf9d851",
@@ -1853,7 +1943,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "fbb49a4844dc933b469099999366da3c",
@@ -1889,7 +1979,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "101b30713147e359a924afcf25d91bd8",
@@ -1943,7 +2033,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "78c80b0fe27a97176ab081a2899a3a3d",
@@ -1961,7 +2051,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "057283dd8978cb1b3e3a62d5ed4873c4",
@@ -1979,7 +2069,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "8da7be824123f9ae99edc13a529517ec",
@@ -1997,7 +2087,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c258ace975aa253844743665e038ff7e",
@@ -2015,7 +2105,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "64b8e926bd8edb197a590e44239237f0",
@@ -2033,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "de413e383ca64ab8cbfbc53b1ca24acc",
@@ -2069,7 +2159,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e27b5ad02846536a6d564a9aa912d31f",
@@ -2087,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "323a1f4c13f5892e22cc8861bb00ff11",
@@ -2159,7 +2249,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d9939fdfd620a96c1cc025545d227723",
@@ -2177,7 +2267,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6e023849399b91bfe9d113a7e9dfc923",
@@ -2213,7 +2303,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "35dde1556c7b4989d7e22b116c83a29b",
@@ -2285,7 +2375,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d14a0299f04182a169b204fb371f66f6",
@@ -2303,7 +2393,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "7083f18c5204ef355c990f0a7bbfc71b",
@@ -2357,7 +2447,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4abc247ef940c3d07515fc92c88a8194",
@@ -2411,7 +2501,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a8bdad9bf8d53f28c5be8a1386a7ac3a",
@@ -2465,7 +2555,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "74598437c9933e337c4f1520ac677b04",
@@ -2483,7 +2573,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "460354f18aa380190a2a75065036a968",
@@ -2519,7 +2609,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0237c5bc01599802cd8381d57aeef2db",
@@ -2555,7 +2645,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3e35c0544c79539941fbc46355d139b7",
@@ -2591,7 +2681,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "cbf81357c9031dfacdba92f70a7ef4d6",
@@ -2609,7 +2699,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d22db62553b18e5dc10273e90246b6a0",
@@ -2645,7 +2735,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "eb3be0bae06986fede8ae8944417b149",
@@ -2717,7 +2807,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 5
     },
     {
       "id": "6f72ae8adaa2f3434d27dcfd1a015026",
@@ -2735,7 +2825,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f5749f5c0566feb50fd725e2975e5c4c",
@@ -2753,7 +2843,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "68f73bb56592eda7d14ff51503a1be4a",
@@ -2771,7 +2861,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ade77ee15719b3d618a675bc5dbf544a",
@@ -2807,7 +2897,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 5
     },
     {
       "id": "32265cf8155ede58ad38452842ff1e42",
@@ -2825,7 +2915,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1914f69cabfecaced383471f930c94b8",
@@ -2843,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3699c2d39daefb04bcd59a43b5cc3140",
@@ -2861,7 +2951,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "5f8a7ab065f09c8b53d9c9b4456de082",
@@ -2915,7 +3005,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "59619d6fba250ec1914e2d15637c4197",
@@ -2933,7 +3023,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "bfdc5999cd8ec59aa119472d8ece0e93",
@@ -2969,7 +3059,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d23f58f569a3b2d6bb45c77a7a1b0e26",
@@ -3005,7 +3095,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "7ba6efd5de87f1c5901b33d3d92e82c1",
@@ -3023,7 +3113,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "80db8bf743e799feb91af600ec25e7e2",
@@ -3041,7 +3131,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "fe6e4b72434dd7bcb7f01f54fd98b33b",
@@ -3059,7 +3149,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "73414489f7dc44c5348c881bbaadd4be",
@@ -3095,7 +3185,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "add52437447f1054ca9514eb9f6a10c2",
@@ -3113,7 +3203,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d6876f22ce70ce1137ad0cff076e68f2",
@@ -3149,7 +3239,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "dc0563fae05cedbff8200660f768c823",
@@ -3167,7 +3257,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dd6375017b1ed6b010ccfca69ffaeb3d",
@@ -3203,7 +3293,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "99c820ca80f035dcca8d4228d327de08",
@@ -3221,7 +3311,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "68908989044bd062230a857a4daa98ac",
@@ -3239,7 +3329,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1e9e5429f4c35409bf0aeb64a7955308",
@@ -3275,7 +3365,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "eefe4e935fbf18af08e759754754e199",
@@ -3329,7 +3419,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "46857fd0fbf39bb644e5af941af447c9",
@@ -3365,7 +3455,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e6d71cf81f4b799d3fff7e2a2f65a0a8",
@@ -3401,7 +3491,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "b8db9f7af6da9bd5cddd509f7a0cf7fa",
@@ -3437,7 +3527,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e3a23958035e3ed0e3e32c9625c194fc",
@@ -3455,7 +3545,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e855072725b47c786ef725e20c2463f9",
@@ -3473,7 +3563,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d25e6982c5beaa25701361c3b2fa74f6",
@@ -3491,7 +3581,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7ee028d9889c84f7169743060777b767",
@@ -3563,7 +3653,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "06f560d75ba367a88ed6076390ad10e8",
@@ -3635,7 +3725,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6ae3aa00d256269b6a10dd737a929f01",
@@ -3653,7 +3743,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "354679a351c91b3d5b27d5b6de0f4751",
@@ -3689,7 +3779,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "36b6f3d525c95851c81d873432256c3f",
@@ -3707,7 +3797,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "2b13e1db2106e3ef0b5b68ed1467d509",
@@ -3743,7 +3833,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4c6c8c6f98b9d08a36947ef5c478183b",
@@ -3761,7 +3851,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "852825ee5acdb29af05e868d470d2378",
@@ -3779,7 +3869,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cc85c3bb2ddddb2faa742af7a56b1c0e",
@@ -3815,7 +3905,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a98321143d9e16a0e5eac02b206beb35",
@@ -3833,7 +3923,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "2d12e306b78b801dfb4077ff0ddfa6e4",
@@ -3851,7 +3941,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3621f94be5bf2a7854e50baa2bc56132",
@@ -3887,7 +3977,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1f042b6ac7c8e9d5c9086d7889ea632f",
@@ -3923,7 +4013,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "4e6230260b0e9ea090bead733661567c",
@@ -3959,7 +4049,7 @@
       "engineering": true,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3721c5e127b891e3b5922a81c9ccee27",
@@ -3995,7 +4085,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "65ec40fcb742d13e6d03cc05aa44d0d7",
@@ -4031,7 +4121,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "51d2f18b1e15667d6fbfa9fb78f6074b",
@@ -4049,7 +4139,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "ff0dbea667c92b69bcb5ab49d57dfe2c",
@@ -4067,7 +4157,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "0fef17c324135ddbdc30d5f3d35e9bc5",
@@ -4121,7 +4211,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3dadac754466f6386bfd71217b8e5648",
@@ -4139,7 +4229,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a9378c2838e3a7a34138f64b92710695",
@@ -4265,7 +4355,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "ab57a76cd53f6e779670b1213b43fab0",
@@ -4283,7 +4373,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "998534ec36a301c41e1fb462a6cda473",
@@ -4301,7 +4391,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "6ca253da37c2d8b11049d43c6c7fb245",
@@ -4319,7 +4409,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "84e64b8c45edc5d5cdf493ae8953d95b",
@@ -4373,7 +4463,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "aa719c9d23f35cc19459a5dd90208d4f",
@@ -4427,7 +4517,7 @@
       "engineering": true,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "264fa51ae95e4d6e163c9878012fa1f5",
@@ -4445,7 +4535,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d92727c4e910ba46a362a551dba6f4c7",
@@ -4463,7 +4553,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "cba0b246f7065aa2ea6790b3b348d03a",
@@ -4481,7 +4571,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "65e0b2a25e0412bace4bd2175015eeb1",
@@ -4499,7 +4589,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "8d7a9cfef064dc56d8411828265cdb04",
@@ -4517,7 +4607,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "bcadb82f96090229951d0b9912f5bb26",
@@ -4535,7 +4625,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7f51fad88b0c1be9884acc04fefab557",
@@ -4643,7 +4733,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c3081e5c9b45bcd0446d16aab2bfe8a4",
@@ -4679,7 +4769,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c5534e354a65a5aa42fdab145ee11a0e",
@@ -4697,7 +4787,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6a1342767d7bab84f8d379a35257278c",
@@ -4715,7 +4805,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "cd4e4a3ba4a88d777e22ac9f44dda4b3",
@@ -4733,7 +4823,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ccd3ed5314cd380d1a2d5e61912ed2bf",
@@ -4787,7 +4877,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 1
+      "importance": 3
     },
     {
       "id": "66fe99df19647a23c4f71d1559f78920",
@@ -4823,7 +4913,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "5e9419796056bbcdb364e3144fc39171",
@@ -4841,7 +4931,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "514d121728f8e0da423af58c4725a85f",
@@ -4913,7 +5003,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dd6598078f43f80041326a09335a95a6",
@@ -4931,7 +5021,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "71b12198d4b93a2ddf707c63c5e728e0",
@@ -4967,7 +5057,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e90013a249ffe209edc61d5725397559",
@@ -5021,7 +5111,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "83215754c005aa4ac7829ab857540999",
@@ -5075,7 +5165,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7c3b95dabb2024ec704e30aee13ffcf3",
@@ -5093,7 +5183,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "26d0774ff8522568193bad3ad5e8f0c9",
@@ -5111,7 +5201,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "bd9be634f07d6569b069a2b3b087f0b7",
@@ -5129,7 +5219,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a5e35c94b732fccb368727ff443a9485",
@@ -5183,7 +5273,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "88afc2e128bfa69213cffd6fe7e67602",
@@ -33917,82 +34007,133 @@
   "top_stories": [
     {
       "id": "9a89a3d9a39418f81eff455ca847d79a",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "summary": "Tesla has delivered its first two-seater robotaxi without a steering wheel or pedals to a private customer in Austin, Texas. The delivery occurred amid an ongoing federal investigation into whether the vehicle meets federal standards.",
-      "why_it_matters": "This marks a major milestone in autonomous vehicle deployments, moving self-driving cars without manual controls into private hands amidst regulatory scrutiny.",
+      "title": "Tesla Delivers First Steering-Wheel-Less Cybercab to Private Buyer",
+      "summary": "Tesla delivered its first two-seater robotaxi lacking a steering wheel or pedals to a private customer in Austin, Texas. The delivery occurred despite an ongoing federal investigation into whether the vehicle meets federal safety standards.",
+      "why_it_matters": "This marks a major regulatory and product milestone for autonomous vehicle deployment on public roads.",
       "item_ids": [
         "9a89a3d9a39418f81eff455ca847d79a",
         "a56b89a2f5b5307e6a1c08a303e1bc3e"
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T22:01:58.475037Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
+      "last_shown": "2026-12-24T03:02:02.156365Z"
     },
     {
       "id": "629c553256e7f398d679bea7a81dd21d",
-      "title": "SpaceX details restrictions on Starlink in Ukraine",
-      "summary": "SpaceX stated that it deliberately slowed Starlink in Ukraine to prevent misuse. The company noted that the US Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "why_it_matters": "This highlights the geopolitics and operational constraints of critical satellite infrastructure used in conflict zones, impacting military communications.",
+      "title": "SpaceX Details Restrictions on Starlink in Ukraine",
+      "summary": "SpaceX stated that it deliberately slowed Starlink in Ukraine to prevent misuse. The company added that the Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "why_it_matters": "This highlights how geopolitical conflict directly intersects with satellite internet infrastructure and operational policies.",
       "item_ids": [
         "629c553256e7f398d679bea7a81dd21d",
         "1fc54b1c193c65e9646b916b8d5263c1"
       ],
       "primary_url": "https://www.spacex.com/updates",
       "first_shown": "2026-12-23T23:01:56.470446Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
+      "last_shown": "2026-12-24T03:02:02.156365Z"
     },
     {
       "id": "9374da34704ad4e565691dfc73324b1d",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. An attacker broke into its network through its public HTML validator and copied account password hashes, prompting a full password reset.",
-      "why_it_matters": "A major standards body suffering a breach of its source code and credentials highlights supply chain and infrastructure risks for web developers.",
+      "title": "W3C Resets All Account Passwords After Security Breach",
+      "summary": "The World Wide Web Consortium disclosed a security breach after an attacker broke into its network through its public HTML validator. The incident exposed account credentials, internal databases, emails, confidential documents, and source code, prompting a reset of all account passwords.",
+      "why_it_matters": "Web standards bodies holding sensitive member data and infrastructure face severe supply-chain risks when web utilities are compromised.",
       "item_ids": [
         "9374da34704ad4e565691dfc73324b1d",
         "a5c14ef9e2630de01ed0f6be2eec9977"
       ],
       "primary_url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
       "first_shown": "2026-12-23T11:02:00.547348Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
+      "last_shown": "2026-12-24T03:02:02.156365Z"
     },
     {
-      "id": "cad653ed084768ec83169685aba2452c",
-      "title": "VectorWare benchmarks show ordinary Rust beating hand-tuned CUDA",
-      "summary": "VectorWare published performance benchmarks showing that ordinary Rust code outperformed hand-tuned CUDA by up to 18% on Nvidia GPUs. The startup released the initial performance results, catching attention across developer communities.",
-      "why_it_matters": "Demonstrating high-performance GPU execution using standard systems languages like Rust could significantly change high-performance computing workflows.",
+      "id": "2cabbb52f91d7e7d96e6d3c81b1b1efd",
+      "title": "Benchmarks Show Ordinary Rust Beats Hand-Tuned CUDA on Nvidia GPUs",
+      "summary": "VectorWare published performance benchmarks showing that ordinary Rust code can beat hand-tuned CUDA by up to 18% on Nvidia GPUs. The results challenge traditional assumptions about low-level GPU programming optimizations.",
+      "why_it_matters": "Proving that idiomatic or safe systems languages can outperform hand-tuned C/C++ code on accelerators could shift high-performance computing practices.",
       "item_ids": [
+        "2cabbb52f91d7e7d96e6d3c81b1b1efd",
         "cad653ed084768ec83169685aba2452c",
         "acb850c4ee7b0bfdb093221841a9dfca"
       ],
-      "primary_url": "https://github.com/asbschmidt/CUDASW4",
+      "primary_url": null,
       "first_shown": "2026-12-23T23:01:56.470446Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
+      "last_shown": "2026-12-24T03:02:02.156365Z"
     },
     {
-      "id": "e13062b5efe5e7eb506962b91450c177",
-      "title": "Anthropic reports open-source maintainers patched 21,337 flaws found by AI scanner",
-      "summary": "Anthropic updated its OSS Scanner tool, stating that open-source maintainers have fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner. While Claude is improving at writing and finding bug patches, defenders remain overwhelmed by the scale of flaws.",
-      "why_it_matters": "AI-driven vulnerability discovery and patch generation tools are scaling rapidly, fundamentally changing how open-source maintainers handle security.",
+      "id": "ada16880daddf50e0f612addee85f146",
+      "title": "Anthropic Releases Updated OSS Scanner Results",
+      "summary": "Anthropic released an updated version of its open-source vulnerability scanner, stating that open-source maintainers have patched 21,337 flaws found by the tool. The opt-in scanner has surfaced a massive volume of security issues across projects.",
+      "why_it_matters": "Automated AI-driven vulnerability scanning at scale dramatically increases the volume of bug reports for open-source maintainers to triage.",
       "item_ids": [
-        "e13062b5efe5e7eb506962b91450c177",
-        "65e0b2a25e0412bace4bd2175015eeb1"
+        "ada16880daddf50e0f612addee85f146",
+        "e13062b5efe5e7eb506962b91450c177"
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T21:02:01.087513Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
+      "last_shown": "2026-12-24T03:02:02.156365Z"
     },
     {
       "id": "66fe99df19647a23c4f71d1559f78920",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls due to AI hacking",
-      "summary": "Cloudflare reported a 3,000% increase in incident response calls in December as threat actors deploy agentic frameworks against non-production sites, APIs, and stolen tokens. AI-powered hacking tools are allowing attackers to accelerate campaigns and exploit security weaknesses.",
-      "why_it_matters": "The rise of automated, AI-driven attacks requires developers and security teams to rethink automated defenses and API security.",
+      "title": "Cloudflare Reports Surge in Cyberattacks Driven by AI Hacking",
+      "summary": "Cloudflare reported a 3,000% jump in cyberattack response calls in December as attackers deploy agentic frameworks and AI-powered tools. The surge reflects accelerated campaigns exploiting overlooked security weaknesses in non-production sites and APIs.",
+      "why_it_matters": "The rise of autonomous AI hacking tools forces security teams to adopt automated behavioral defenses to cope with high-frequency probing.",
       "item_ids": [
         "66fe99df19647a23c4f71d1559f78920",
         "eca1102d9322c99b82323361a44e8887"
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T18:02:00.939442Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
+      "last_shown": "2026-12-24T03:02:02.156365Z"
     },
+    {
+      "id": "1d0025bbe283ca371b86d706c0deea30",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your…",
+      "why_it_matters": "A massive wave of user backlash against Anthropic's new restrictions indicates shifting developer trust regarding AI utility and terms.",
+      "item_ids": [
+        "1d0025bbe283ca371b86d706c0deea30"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-23T22:01:58.475037Z",
+      "last_shown": "2026-12-24T03:02:02.156365Z"
+    },
+    {
+      "id": "2c34d8557999e4a7a8096d606e7d0caf",
+      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period. By Matt Saunders",
+      "why_it_matters": "Compromised HashiCorp automation accounts impacting release-signing keys pose an immediate software supply-chain threat.",
+      "item_ids": [
+        "2c34d8557999e4a7a8096d606e7d0caf"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T01:02:11.924194Z",
+      "last_shown": "2026-12-24T03:02:02.156365Z"
+    },
+    {
+      "id": "171808aa2c2f12cb8741707e42e52dbb",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": null,
+      "why_it_matters": "Changes to foundational API guarantees like JSON output reliability directly break downstream application integrations for engineers.",
+      "item_ids": [
+        "171808aa2c2f12cb8741707e42e52dbb"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-23T23:33:04.357033Z",
+      "last_shown": "2026-12-24T03:02:02.156365Z"
+    },
+    {
+      "id": "323a1f4c13f5892e22cc8861bb00ff11",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+      "why_it_matters": "The disclosure of hundreds of Linux kernel CVEs in a single day, including long-standing memory read bugs, heavily impacts patch management.",
+      "item_ids": [
+        "323a1f4c13f5892e22cc8861bb00ff11"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-22T23:01:58.776723Z",
+      "last_shown": "2026-12-24T03:02:02.156365Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "ade77ee15719b3d618a675bc5dbf544a",
       "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
@@ -34003,18 +34144,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T14:02:12.502297Z",
-      "last_shown": "2026-12-24T02:02:05.422056Z"
-    },
-    {
-      "id": "323a1f4c13f5892e22cc8861bb00ff11",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "why_it_matters": "A massive single-day CVE drop for the Linux kernel, including a 14-year-old flaw, requires immediate attention from system administrators.",
-      "item_ids": [
-        "323a1f4c13f5892e22cc8861bb00ff11"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-22T23:01:58.776723Z",
       "last_shown": "2026-12-24T02:02:05.422056Z"
     },
     {
@@ -34040,9 +34169,7 @@
       "primary_url": null,
       "first_shown": "2026-12-24T02:02:05.422056Z",
       "last_shown": "2026-12-24T02:02:05.422056Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "a98321143d9e16a0e5eac02b206beb35",
       "title": "Attackers Breach Dicker Data and Microsoft Cloud Environments via Stolen Credentials",
@@ -34054,30 +34181,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-22T12:02:25.698196Z",
-      "last_shown": "2026-12-24T01:02:11.924194Z"
-    },
-    {
-      "id": "1d0025bbe283ca371b86d706c0deea30",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your…",
-      "why_it_matters": "Highlights widespread user backlash and abandonment of Anthropic's developer ecosystem over strict policy enforcement and usage limitations.",
-      "item_ids": [
-        "1d0025bbe283ca371b86d706c0deea30"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-23T22:01:58.475037Z",
-      "last_shown": "2026-12-24T01:02:11.924194Z"
-    },
-    {
-      "id": "2c34d8557999e4a7a8096d606e7d0caf",
-      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period. By Matt Saunders",
-      "why_it_matters": "Highlights major infrastructure security fallout following a CI credential theft incident at HashiCorp.",
-      "item_ids": [
-        "2c34d8557999e4a7a8096d606e7d0caf"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T01:02:11.924194Z",
       "last_shown": "2026-12-24T01:02:11.924194Z"
     },
     {
@@ -34132,18 +34235,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T19:02:04.203125Z",
-      "last_shown": "2026-12-24T00:02:01.247559Z"
-    },
-    {
-      "id": "171808aa2c2f12cb8741707e42e52dbb",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": null,
-      "why_it_matters": "Changes to output guarantees and billing models in frontier LLMs affect how developers build reliable agentic applications.",
-      "item_ids": [
-        "171808aa2c2f12cb8741707e42e52dbb"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-23T23:33:04.357033Z",
       "last_shown": "2026-12-24T00:02:01.247559Z"
     },
     {
