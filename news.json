@@ -1,6 +1,186 @@
 {
-  "generated_at": "2026-12-24T10:01:57.509967Z",
+  "generated_at": "2026-12-24T11:02:02.983780Z",
   "items": [
+    {
+      "id": "9c1cb546793c7cb57bfcd1ccc290a158",
+      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless and event sourcing were dropped from the graph. By Rafał Gancarz, Thomas Betts, Leela Kumili, Daniel Bryant, Eran Stiller, Matt Foster",
+      "published_at": "2026-12-24T11:00:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "6d8551d8350ed0a83158402406d4a145",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "published_at": "2026-12-24T10:50:37Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "585a9b1440ef05040c35243bc82779f8",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "published_at": "2026-12-24T10:50:25Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "d78227e923241cf9b20cbe84672cdc3f",
+      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "url": "https://www.wired.com/review/klh-audio-model-four/",
+      "source_id": "wired",
+      "source_name": "Wired",
+      "category": "tech",
+      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+      "published_at": "2026-12-24T10:45:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "864d3f31d8c5b0823c2d10718ec17885",
+      "title": "How do you do isolation on desktop Linux?",
+      "url": "https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": "A month ago I unzipped a repo from an Upwork client and ran git checkout - a post-checkout hook dropped a Node.js infostealer on my machine. Should I have been more careful? Sure, but \"just be careful\" isn't a security model, these things will happen. Especially if codex decides to unzip and checkout some repo unsupervised. Instead of moving to Qubes, I built ndi on NixOS: bwrap for sandboxing, TOMOYO for interactive file/network MAC, per-project and per-program policies for CLI tools, and…",
+      "published_at": "2026-12-24T10:36:44Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": "https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "d247d774603c3e886c6f16a6a021982a",
+      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "url": "https://www.wired.com/review/pebble-index-01/",
+      "source_id": "wired",
+      "source_name": "Wired",
+      "category": "tech",
+      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+      "published_at": "2026-12-24T10:30:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "7c9779d78d4a2bdad9a67688edfefd5d",
+      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+      "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "The next in our series of festive database solutions for Christmas present delivery",
+      "published_at": "2026-12-24T10:28:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "5f36f4d261036f9608c8a9d07ddb5542",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-24T10:20:46Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51035653",
+      "points": 10,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "4a25494d52409d92f2b52fa8840ba3c7",
+      "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
+      "published_at": "2026-12-24T10:03:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "458bff1a8dedb5a4482d55ec44077a57",
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "source_id": "wired",
+      "source_name": "Wired",
+      "category": "tech",
+      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "c8a9e9119d07a489a7bebca1ff7a7d68",
       "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -16,8 +196,26 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "0ac83b4cf12a11807fdf8c8fc982dcab",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
+      "published_at": "2026-12-24T09:46:00Z",
+      "fetched_at": "2026-12-24T11:02:02.983780Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "3d5b276797ed6aeb89e9d9cb259e5c32",
@@ -34,8 +232,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "35dd9afa886de3c1a70301f74f5b83c0",
@@ -52,8 +250,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "9175e6d99cc1b601c777e1b740ff9f02",
@@ -70,8 +268,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 4
     },
     {
       "id": "3be32726f7cdfab7c205af7c1fca39ab",
@@ -88,8 +286,8 @@
       "comments": 5,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "d226cacc887c5caaac8dff9b69f2c079",
@@ -120,12 +318,12 @@
       "published_at": "2026-12-24T08:12:25Z",
       "fetched_at": "2026-12-24T10:01:57.509967Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51034783",
-      "points": 11,
-      "comments": 7,
+      "points": 39,
+      "comments": 11,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 3
     },
     {
       "id": "69514143581d109d84c40b9d220638c4",
@@ -192,8 +390,8 @@
       "published_at": "2026-12-24T07:18:00Z",
       "fetched_at": "2026-12-24T09:02:11.278900Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51034426",
-      "points": 25,
-      "comments": 6,
+      "points": 35,
+      "comments": 7,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -246,12 +444,12 @@
       "published_at": "2026-12-24T06:01:58Z",
       "fetched_at": "2026-12-24T07:02:20.186429Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51033885",
-      "points": 294,
-      "comments": 111,
+      "points": 359,
+      "comments": 163,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "6c6229863eac84ff6902d439c583dabc",
@@ -287,7 +485,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "78cecb1b226bfac820245b03850fe801",
@@ -300,7 +498,7 @@
       "published_at": "2026-12-24T05:23:39Z",
       "fetched_at": "2026-12-24T06:02:03.948318Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51033607",
-      "points": 100,
+      "points": 112,
       "comments": 41,
       "engineering": false,
       "blog": false,
@@ -318,8 +516,8 @@
       "published_at": "2026-12-24T02:13:48Z",
       "fetched_at": "2026-12-24T03:02:02.156365Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51032133",
-      "points": 376,
-      "comments": 375,
+      "points": 387,
+      "comments": 383,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -408,8 +606,8 @@
       "published_at": "2026-12-24T01:38:28Z",
       "fetched_at": "2026-12-24T03:02:02.156365Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51031812",
-      "points": 151,
-      "comments": 74,
+      "points": 162,
+      "comments": 76,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -426,8 +624,8 @@
       "published_at": "2026-12-24T00:50:46Z",
       "fetched_at": "2026-12-24T02:02:05.422056Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51031398",
-      "points": 40,
-      "comments": 7,
+      "points": 43,
+      "comments": 9,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -480,8 +678,8 @@
       "published_at": "2026-12-23T23:53:32Z",
       "fetched_at": "2026-12-24T01:02:11.924194Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51030873",
-      "points": 462,
-      "comments": 233,
+      "points": 492,
+      "comments": 244,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -498,8 +696,8 @@
       "published_at": "2026-12-23T23:51:07Z",
       "fetched_at": "2026-12-24T01:02:11.924194Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51030851",
-      "points": 341,
-      "comments": 118,
+      "points": 363,
+      "comments": 122,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -557,7 +755,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2b8d8c27723e671fb46355009d7f84b6",
@@ -642,12 +840,12 @@
       "published_at": "2026-12-23T22:12:22Z",
       "fetched_at": "2026-12-23T23:33:04.357033Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51029680",
-      "points": 129,
-      "comments": 47,
+      "points": 136,
+      "comments": 50,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3252a975158897f1e1fcc895afda58c6",
@@ -714,12 +912,12 @@
       "published_at": "2026-12-23T21:18:15Z",
       "fetched_at": "2026-12-23T23:01:56.470446Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51029028",
-      "points": 212,
-      "comments": 114,
+      "points": 217,
+      "comments": 118,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "1fc5a7b7c40f9d03d9b5210fb0907b23",
@@ -768,8 +966,8 @@
       "published_at": "2026-12-23T21:04:41Z",
       "fetched_at": "2026-12-23T22:01:58.475037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028871",
-      "points": 126,
-      "comments": 44,
+      "points": 130,
+      "comments": 47,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -863,7 +1061,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "37c32e851113b0381262ad1386fc02d3",
@@ -876,8 +1074,8 @@
       "published_at": "2026-12-23T20:45:35Z",
       "fetched_at": "2026-12-23T22:01:58.475037Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028661",
-      "points": 112,
-      "comments": 21,
+      "points": 118,
+      "comments": 23,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -966,7 +1164,7 @@
       "published_at": "2026-12-23T20:02:11Z",
       "fetched_at": "2026-12-23T21:02:01.087513Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028154",
-      "points": 176,
+      "points": 187,
       "comments": 44,
       "engineering": false,
       "blog": false,
@@ -984,8 +1182,8 @@
       "published_at": "2026-12-23T19:59:45Z",
       "fetched_at": "2026-12-23T20:01:59.239933Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028780",
-      "points": 229,
-      "comments": 17,
+      "points": 246,
+      "comments": 18,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1002,8 +1200,8 @@
       "published_at": "2026-12-23T19:56:25Z",
       "fetched_at": "2026-12-23T21:02:01.087513Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51028083",
-      "points": 170,
-      "comments": 79,
+      "points": 174,
+      "comments": 85,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1025,7 +1223,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a03473499b937abeeb7ff10d360aaa1f",
@@ -1043,7 +1241,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a56b89a2f5b5307e6a1c08a303e1bc3e",
@@ -1169,7 +1367,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "3c2adf92ebce16b10b919ab6963763d2",
@@ -1277,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3f9c5f2794e97b1922554f33959b8d27",
@@ -1326,8 +1524,8 @@
       "published_at": "2026-12-23T17:46:50Z",
       "fetched_at": "2026-12-23T19:02:04.203125Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51026332",
-      "points": 437,
-      "comments": 198,
+      "points": 447,
+      "comments": 201,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1385,7 +1583,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e09750ec7bd356133d60b27d7e5d3596",
@@ -1470,12 +1668,12 @@
       "published_at": "2026-12-23T17:13:48Z",
       "fetched_at": "2026-12-23T18:02:00.939442Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51025885",
-      "points": 908,
-      "comments": 128,
+      "points": 1146,
+      "comments": 153,
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "eb2fe2aefcfe75a2806a92a5e043649d",
@@ -1655,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "4f0b3fe44ae688659599a3f7eb3b133d",
@@ -1727,7 +1925,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "a16e747fdad4b041d0db12844889724e",
@@ -1745,7 +1943,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7bec4ce2235220aa1cbb1df9b0548494",
@@ -1961,7 +2159,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "4677804f43c5cdc291f49e3f4a963d3a",
@@ -2069,7 +2267,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c15c9b1fe6dd8c5271ea42c469270408",
@@ -2087,7 +2285,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ea3160e6f17399ac07c72a7e664a6856",
@@ -2177,7 +2375,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a71e7809ae1704789d1c28aaa1adde53",
@@ -2285,7 +2483,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "101b30713147e359a924afcf25d91bd8",
@@ -2375,7 +2573,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "8da7be824123f9ae99edc13a529517ec",
@@ -2411,7 +2609,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "64b8e926bd8edb197a590e44239237f0",
@@ -2483,7 +2681,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "323a1f4c13f5892e22cc8861bb00ff11",
@@ -2663,7 +2861,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a273a1ae0cc41cdbba876ce801547934",
@@ -3203,7 +3401,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "32265cf8155ede58ad38452842ff1e42",
@@ -3239,7 +3437,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3699c2d39daefb04bcd59a43b5cc3140",
@@ -3257,7 +3455,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "5f8a7ab065f09c8b53d9c9b4456de082",
@@ -3329,7 +3527,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "bfdc5999cd8ec59aa119472d8ece0e93",
@@ -3419,7 +3617,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "80db8bf743e799feb91af600ec25e7e2",
@@ -3509,7 +3707,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d6876f22ce70ce1137ad0cff076e68f2",
@@ -3671,7 +3869,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "eefe4e935fbf18af08e759754754e199",
@@ -3851,7 +4049,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e855072725b47c786ef725e20c2463f9",
@@ -3869,7 +4067,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d25e6982c5beaa25701361c3b2fa74f6",
@@ -21710,60 +21908,6 @@
       "importance": 2
     },
     {
-      "id": "617e4e3d8159c258379b70a64a0fdf2d",
-      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-      "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
-      "source_id": "wired",
-      "source_name": "Wired",
-      "category": "tech",
-      "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-      "published_at": "2026-12-17T11:00:00Z",
-      "fetched_at": "2026-12-17T12:01:47.412792Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 1
-    },
-    {
-      "id": "d8064bf9e42383a3065c990b0fb592d4",
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "url": "https://news.ycombinator.com/item?id=50933620",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time",
-      "published_at": "2026-12-17T10:19:50Z",
-      "fetched_at": "2026-12-17T11:01:21.922835Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50933620",
-      "points": 123,
-      "comments": 151,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "1c43f974697d23579bc971f0fb4b0dec",
-      "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
-      "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "Must have been a lot of red faces in Redmond...",
-      "published_at": "2026-12-17T10:15:00Z",
-      "fetched_at": "2026-12-17T11:01:21.922835Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "aa15b41e642ff89eb4b3f112844a013f",
       "title": "How and when to guix pull like a pro",
       "url": "https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html",
@@ -33916,36 +34060,36 @@
   ],
   "top_stories": [
     {
+      "id": "585a9b1440ef05040c35243bc82779f8",
+      "title": "Microsoft warns of unpatched Windows SMB flaw affecting signing",
+      "summary": "Microsoft has warned customers about an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol on Windows 11 and Windows Server. The vulnerability defeats SMB signing, letting attackers read, modify, or delete shared files without valid credentials.",
+      "why_it_matters": "This unpatched vulnerability directly impacts enterprise and system security by allowing unauthorized access and tampering of file-sharing traffic.",
+      "item_ids": [
+        "585a9b1440ef05040c35243bc82779f8",
+        "41727338b679db0221b251760679286b"
+      ],
+      "primary_url": "https://www.samba.org/samba/security/CVE-2026-126983.html",
+      "first_shown": "2026-12-24T08:01:58.370226Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
+    },
+    {
       "id": "9a89a3d9a39418f81eff455ca847d79a",
       "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "summary": "Tesla delivered its first two-seater robotaxi lacking a steering wheel or pedals to a private customer in Austin, Texas. The delivery occurs despite an ongoing federal investigation into whether the vehicle meets safety regulations.",
-      "why_it_matters": "This marks a major milestone in autonomous vehicle deployments and regulatory testing for driverless public transport.",
+      "summary": "Tesla delivered its first Cybercab to private customer and real estate agent Matt Holm in Austin, Texas. The delivery marks the first sale of the two-seater robotaxi that lacks a steering wheel or pedals.",
+      "why_it_matters": null,
       "item_ids": [
         "9a89a3d9a39418f81eff455ca847d79a",
         "a56b89a2f5b5307e6a1c08a303e1bc3e"
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T22:01:58.475037Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
-    },
-    {
-      "id": "629c553256e7f398d679bea7a81dd21d",
-      "title": "SpaceX details restrictions on Starlink in Ukraine",
-      "summary": "SpaceX stated that it deliberately slowed down Starlink in Ukraine to prevent misuse. The company added that the Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "why_it_matters": "It highlights the geopolitical impact and operational restrictions of satellite internet infrastructure in active conflict zones.",
-      "item_ids": [
-        "629c553256e7f398d679bea7a81dd21d",
-        "1fc54b1c193c65e9646b916b8d5263c1"
-      ],
-      "primary_url": "https://www.spacex.com/updates",
-      "first_shown": "2026-12-23T23:01:56.470446Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
+      "last_shown": "2026-12-24T11:02:02.983780Z"
     },
     {
       "id": "2cabbb52f91d7e7d96e6d3c81b1b1efd",
-      "title": "VectorWare benchmarks show ordinary Rust beating hand-tuned CUDA",
-      "summary": "VectorWare published performance benchmarks showing that ordinary Rust code beat hand-tuned CUDA by up to 18% on Nvidia GPUs. Engineers and developers discussed the implications of these performance gains.",
-      "why_it_matters": "It could change how performance-critical GPU code is written, offering a safer alternative to manual CUDA tuning.",
+      "title": "VectorWare benchmarks ordinary Rust outperforming hand-tuned CUDA",
+      "summary": "VectorWare published performance benchmarks showing that ordinary Rust code can run up to 18% faster than hand-tuned CUDA on Nvidia GPUs. The results highlight unexpected performance advantages for standard systems programming languages in GPU computing.",
+      "why_it_matters": "This gives systems and GPU engineers a new performance data point and alternative approach for high-throughput hardware acceleration.",
       "item_ids": [
         "2cabbb52f91d7e7d96e6d3c81b1b1efd",
         "cad653ed084768ec83169685aba2452c",
@@ -33953,7 +34097,33 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T23:01:56.470446Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
+      "last_shown": "2026-12-24T11:02:02.983780Z"
+    },
+    {
+      "id": "c8a9e9119d07a489a7bebca1ff7a7d68",
+      "title": "MongoDB warns of critical Ops Manager vulnerability",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that lets unauthenticated attackers reset local user accounts, including the Global Owner. The flaw enables attackers to gain full administrative privileges.",
+      "why_it_matters": "Administrators must patch this critical database infrastructure vulnerability immediately to prevent complete privilege escalation.",
+      "item_ids": [
+        "c8a9e9119d07a489a7bebca1ff7a7d68",
+        "be06581a45cb33a83522a143869bc2c1"
+      ],
+      "primary_url": "https://www.mongodb.com/resources/products/alerts",
+      "first_shown": "2026-12-24T11:02:02.983780Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
+    },
+    {
+      "id": "629c553256e7f398d679bea7a81dd21d",
+      "title": "SpaceX details deliberate restrictions on Starlink in Ukraine",
+      "summary": "SpaceX stated that it deliberately slowed down Starlink in Ukraine to prevent misuse. The company noted that the Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "why_it_matters": null,
+      "item_ids": [
+        "629c553256e7f398d679bea7a81dd21d",
+        "1fc54b1c193c65e9646b916b8d5263c1"
+      ],
+      "primary_url": "https://www.spacex.com/updates",
+      "first_shown": "2026-12-23T23:01:56.470446Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
     },
     {
       "id": "ddbe9163ac3e3957cb9790a7b315198a",
@@ -33966,20 +34136,58 @@
       ],
       "primary_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
       "first_shown": "2026-12-24T09:02:11.278900Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
+      "last_shown": "2026-12-24T11:02:02.983780Z"
     },
     {
-      "id": "41727338b679db0221b251760679286b",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "why_it_matters": "An unpatched SMB signing flaw in Windows 11 and Windows Server allows attackers to tamper with file-sharing traffic.",
+      "id": "6d8551d8350ed0a83158402406d4a145",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "why_it_matters": "OpenAI's resumed testing of experimental models under tightened restrictions provides insight into safety protocols and agent capabilities.",
       "item_ids": [
-        "41727338b679db0221b251760679286b"
+        "6d8551d8350ed0a83158402406d4a145"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-24T08:01:58.370226Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
+      "first_shown": "2026-12-24T11:02:02.983780Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
     },
+    {
+      "id": "ed70bb375adaef12105a4b1f69731af3",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "why_it_matters": "Disaggregating tokenizer and vision encoder components offers valuable architectural scaling patterns for engineers serving large multimodal models.",
+      "item_ids": [
+        "ed70bb375adaef12105a4b1f69731af3"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T04:02:00.308429Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
+    },
+    {
+      "id": "fad42b3ae0a6e18e787f0a72b9f4373e",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "why_it_matters": "Palo Alto Networks' acquisition highlights growing enterprise industry consolidation around proactive AI security threat mitigation.",
+      "item_ids": [
+        "fad42b3ae0a6e18e787f0a72b9f4373e"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T04:02:00.308429Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
+    },
+    {
+      "id": "eca1102d9322c99b82323361a44e8887",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "why_it_matters": "Cloudflare's reported data metrics reflect a dramatic surge in automated, AI-driven cyberattack responses across enterprise infrastructure.",
+      "item_ids": [
+        "eca1102d9322c99b82323361a44e8887"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-23T18:02:00.939442Z",
+      "last_shown": "2026-12-24T11:02:02.983780Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "aa1fd3299a7e0c1bafe635683920ab2c",
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -33990,18 +34198,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-24T09:02:11.278900Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
-    },
-    {
-      "id": "ed70bb375adaef12105a4b1f69731af3",
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "why_it_matters": "Outlines advanced scaling techniques for serving multimodal large language models efficiently.",
-      "item_ids": [
-        "ed70bb375adaef12105a4b1f69731af3"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T04:02:00.308429Z",
       "last_shown": "2026-12-24T10:01:57.509967Z"
     },
     {
@@ -34028,20 +34224,6 @@
       "first_shown": "2026-12-23T11:02:00.547348Z",
       "last_shown": "2026-12-24T10:01:57.509967Z"
     },
-    {
-      "id": "eca1102d9322c99b82323361a44e8887",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "why_it_matters": "Reports a massive surge in cyberattack response calls driven by AI-accelerated hacking tools.",
-      "item_ids": [
-        "eca1102d9322c99b82323361a44e8887"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-23T18:02:00.939442Z",
-      "last_shown": "2026-12-24T10:01:57.509967Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "0fef17c324135ddbdc30d5f3d35e9bc5",
       "title": "SpaceX Recovers Both Starship and Super Heavy Booster Together",
@@ -34128,42 +34310,6 @@
       "primary_url": null,
       "first_shown": "2026-12-24T06:48:06.396682Z",
       "last_shown": "2026-12-24T06:48:06.396682Z"
-    },
-    {
-      "id": "fad42b3ae0a6e18e787f0a72b9f4373e",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "why_it_matters": "Palo Alto Networks expands its security portfolio to target emerging AI threats.",
-      "item_ids": [
-        "fad42b3ae0a6e18e787f0a72b9f4373e"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T04:02:00.308429Z",
-      "last_shown": "2026-12-24T06:48:06.396682Z"
-    },
-    {
-      "id": "e09750ec7bd356133d60b27d7e5d3596",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "why_it_matters": "Impending trade tensions and potential rare earth restrictions threaten global chip manufacturing.",
-      "item_ids": [
-        "e09750ec7bd356133d60b27d7e5d3596"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T06:48:06.396682Z",
-      "last_shown": "2026-12-24T06:48:06.396682Z"
-    },
-    {
-      "id": "6de6089c60191c8ee084edc6ac29e5a0",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "why_it_matters": "ServiceNow issued urgent warnings regarding an actively exploited zero-day vulnerability in its AI Platform.",
-      "item_ids": [
-        "6de6089c60191c8ee084edc6ac29e5a0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-23T21:02:01.087513Z",
-      "last_shown": "2026-12-24T06:02:03.948318Z"
     }
   ]
 }
