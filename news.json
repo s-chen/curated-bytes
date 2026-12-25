@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-25T16:02:00.724948Z",
+  "generated_at": "2026-12-25T17:01:59.292281Z",
   "items": [
+    {
+      "id": "498e7381514d4be4b92a2ea21c6cc569",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "published_at": "2026-12-25T16:41:37Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "0ee7ae75fcdd05a6c92e32c168236689",
+      "title": "Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
+      "published_at": "2026-12-25T16:21:43Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050983",
+      "points": 19,
+      "comments": 10,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "5a6923a42b2b7a460f21f2142d2929ad",
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+      "source_id": "the-new-stack",
+      "source_name": "The New Stack",
+      "category": "tech",
+      "summary": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post Earendil, the team behind Pi, thinks coding agents are too lonely appeared first on The New Stack.",
+      "published_at": "2026-12-25T16:16:42Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "bfae15680a52a08f488e79da432aad40",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "published_at": "2026-12-25T15:53:47Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "14a0e35ac3da88f58b38302e102e215f",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-25T15:49:54Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+      "points": 28,
+      "comments": 1,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
     {
       "id": "f347a2e8f4f775b5fc0d4b61867ce6cc",
       "title": "Pelican brass band Christmas carols",
@@ -30,12 +120,12 @@
       "published_at": "2026-12-25T15:34:21Z",
       "fetched_at": "2026-12-25T16:02:00.724948Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050528",
-      "points": 19,
-      "comments": 4,
+      "points": 60,
+      "comments": 42,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "9c26dd0a284af25562efb85496a5d11d",
@@ -54,6 +144,24 @@
       "blog": false,
       "review": "kept",
       "importance": 5
+    },
+    {
+      "id": "d0e293dbd1c444d22913cbe98dfeb3d1",
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
+      "published_at": "2026-12-25T15:19:36Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050386",
+      "points": 14,
+      "comments": 9,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "a2aaf99bff084a5515a7c4203a5de37a",
@@ -84,8 +192,8 @@
       "published_at": "2026-12-25T14:59:14Z",
       "fetched_at": "2026-12-25T16:02:00.724948Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050198",
-      "points": 21,
-      "comments": 1,
+      "points": 42,
+      "comments": 8,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -102,8 +210,8 @@
       "published_at": "2026-12-25T14:59:10Z",
       "fetched_at": "2026-12-25T16:02:00.724948Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050196",
-      "points": 115,
-      "comments": 20,
+      "points": 210,
+      "comments": 77,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -120,12 +228,12 @@
       "published_at": "2026-12-25T14:24:43Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049880",
-      "points": 68,
-      "comments": 9,
+      "points": 126,
+      "comments": 18,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "779049411ec683a548b5da94139c6a97",
@@ -146,6 +254,24 @@
       "importance": 3
     },
     {
+      "id": "68223b74ce52f3e6a83dbcc48885d255",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-25T14:05:26Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049698",
+      "points": 13,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "excluded",
+      "importance": null
+    },
+    {
       "id": "1b5d2d453dbc6f3735fd9f97cbd6d0d2",
       "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
       "url": "https://github.com/cl3m/swift-native",
@@ -156,12 +282,30 @@
       "published_at": "2026-12-25T14:02:29Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049676",
-      "points": 21,
-      "comments": 5,
+      "points": 28,
+      "comments": 7,
       "engineering": false,
       "blog": false,
       "review": "excluded",
       "importance": null
+    },
+    {
+      "id": "2eedcaea011b2820597a0d431556e205",
+      "title": "Cohere and AlephAlpha Merged",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-25T14:02:10Z",
+      "fetched_at": "2026-12-25T17:01:59.292281Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049674",
+      "points": 8,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "43213f8536ae35d9600267b431df6d43",
@@ -174,8 +318,8 @@
       "published_at": "2026-12-25T14:00:12Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049653",
-      "points": 15,
-      "comments": 0,
+      "points": 30,
+      "comments": 2,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -210,8 +354,8 @@
       "published_at": "2026-12-25T13:35:44Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049398",
-      "points": 274,
-      "comments": 79,
+      "points": 347,
+      "comments": 114,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -246,8 +390,8 @@
       "published_at": "2026-12-25T12:52:34Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048999",
-      "points": 34,
-      "comments": 5,
+      "points": 62,
+      "comments": 11,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -264,8 +408,8 @@
       "published_at": "2026-12-25T12:47:03Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048950",
-      "points": 45,
-      "comments": 11,
+      "points": 76,
+      "comments": 24,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -282,8 +426,8 @@
       "published_at": "2026-12-25T12:45:18Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048937",
-      "points": 413,
-      "comments": 133,
+      "points": 527,
+      "comments": 188,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -318,8 +462,8 @@
       "published_at": "2026-12-25T12:36:02Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048870",
-      "points": 43,
-      "comments": 9,
+      "points": 52,
+      "comments": 12,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -336,12 +480,12 @@
       "published_at": "2026-12-25T12:30:48Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048822",
-      "points": 22,
-      "comments": 8,
+      "points": 30,
+      "comments": 14,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "08e2689b169a4f5fdde713d8c74a07f5",
@@ -480,8 +624,8 @@
       "published_at": "2026-12-25T11:12:12Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048325",
-      "points": 122,
-      "comments": 56,
+      "points": 150,
+      "comments": 79,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -647,7 +791,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ef7753a8caa508881441b280224e198c",
@@ -791,7 +935,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6a6dfd8fe971d0e69dad0d0b9581e799",
@@ -822,8 +966,8 @@
       "published_at": "2026-12-25T05:34:38Z",
       "fetched_at": "2026-12-25T06:01:55.739775Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51046440",
-      "points": 1151,
-      "comments": 355,
+      "points": 1222,
+      "comments": 371,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -845,7 +989,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "212185948d9244aa72330321310e72c0",
@@ -935,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e401d3194842f95fbda58e1bde76c57c",
@@ -953,7 +1097,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "469c4f5c98c173db2042f14a15ced7cf",
@@ -1025,7 +1169,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7ddb1b7571612f0f8075380da432268e",
@@ -1043,7 +1187,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "63aa0a3754abbeabc543b79ae67fe2be",
@@ -1133,7 +1277,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "51dd299cb8cefd7a619f9dadd4f55e81",
@@ -1169,7 +1313,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "45db689238ff69d29a57e5c96cb7139c",
@@ -1241,7 +1385,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "322b9c856d7e4a193f5ec69f92e1b55c",
@@ -1277,7 +1421,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "654d4bfa0c21575c78233409f51a5772",
@@ -1385,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6a8bed3950b80f3b9e89cd3247030b51",
@@ -1691,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "12eb03040ad6944c837aba2d31a6421d",
@@ -1709,7 +1853,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "905ca0e13a83bf40bca0a89ff94b5681",
@@ -1871,7 +2015,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "9f485949235e79c9c9b37a59b715bd0b",
@@ -1889,7 +2033,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "550157fe0616ca1a6e72cd41ee294973",
@@ -1943,7 +2087,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "291c71ef837473ae15e9da649a3ae80e",
@@ -1979,7 +2123,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "6bd533c3d720d12da9b1bafafde19c60",
@@ -2087,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e90ec816e27a93b10f442b52c3222d7e",
@@ -2285,7 +2429,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e1ebeff3133c30b5a7fb752b182e5c76",
@@ -2663,7 +2807,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d247d774603c3e886c6f16a6a021982a",
@@ -2825,7 +2969,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "9175e6d99cc1b601c777e1b740ff9f02",
@@ -2915,7 +3059,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "042fc0efa166adcfbc686d79c986f213",
@@ -2951,7 +3095,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "274c0882e7f8133128f89e0e344e75f4",
@@ -18488,150 +18632,6 @@
       "importance": 4
     },
     {
-      "id": "bea15ee9e59242645b1861bf3f64a7a0",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "published_at": "2026-12-18T17:00:22Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "e5d5ba361b6e424d07f3dcb68be63a37",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "published_at": "2026-12-18T17:00:17Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "a3f4d56472f706e1d6ae3e61751d9560",
-      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
-      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings The post ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI appeared first on The New Stack.",
-      "published_at": "2026-12-18T17:00:00Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "6a834fdafa07d4196a2d1251645499b4",
-      "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
-      "url": "https://thenewstack.io/tokens-trust-roi-ai/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post Tokens, trust and ROI: Business lessons from 11 tech leaders on AI appeared first on The New Stack.",
-      "published_at": "2026-12-18T17:00:00Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "b0c4d372d7fc41a747fbb056e7089fd7",
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect any licence any more?",
-      "published_at": "2026-12-18T16:59:32Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50954030",
-      "points": 135,
-      "comments": 202,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "8367e6b310cc0d89d2de00b1b35367a7",
-      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "The EFF wants to know",
-      "published_at": "2026-12-18T16:55:00Z",
-      "fetched_at": "2026-12-18T19:02:03.545921Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "cd03002969b8791c4ed3183630d03de8",
-      "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
-      "url": "https://thenewstack.io/google-gemini-helium-model/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "Google on Friday launched Gemini Helium, a new mid-tier model built for coding agents and other high-volume work. For most The post Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens appeared first on The New Stack.",
-      "published_at": "2026-12-18T16:53:08Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "d9a4231d39ad6c90d9fafa25e19407da",
-      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T16:48:29Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50953837",
-      "points": 133,
-      "comments": 100,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "69fb2de6f7ecf218ef53ed87c69ec6ce",
       "title": "Observing BGP during an RPKI outage",
       "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
@@ -18646,186 +18646,6 @@
       "comments": null,
       "engineering": true,
       "blog": true,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "97a24adbfcaf71f03ac9c68974311791",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "published_at": "2026-12-18T16:33:45Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "fa1b79744a932ffa9d14d70274ae5a27",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T16:33:12Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50953587",
-      "points": 776,
-      "comments": 630,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 5
-    },
-    {
-      "id": "b54a2648965698a22ebf710ba50814ea",
-      "title": "Ask HN: Intentional Typos on HN?",
-      "url": "https://news.ycombinator.com/item?id=50953555",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.Perhaps there are a…",
-      "published_at": "2026-12-18T16:31:04Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50953555",
-      "points": 67,
-      "comments": 135,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "4e837439e556fea39a3b9482f69e66c1",
-      "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
-      "url": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "When DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, it also stopped hosting its predecessor, DeepSeek-V4.1-Flash-1017. Because Flash is an open-weight model, The post DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost appeared first on The New Stack.",
-      "published_at": "2026-12-18T16:30:00Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "eec2d6d8a7da055bd3837c1867cc6d78",
-      "title": "Gemini Helium",
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T16:24:46Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50953462",
-      "points": 75,
-      "comments": 12,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "5e45f9ac4290ad603ce3667dfa0f9a1c",
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-      "published_at": "2026-12-18T16:23:46Z",
-      "fetched_at": "2026-12-18T19:02:03.545921Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "20bbe6700faf0a34d8fb22cb2c94d3db",
-      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source_id": "infoq",
-      "source_name": "InfoQ",
-      "category": "tech",
-      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell",
-      "published_at": "2026-12-18T16:18:00Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "f4b3f521583b22a831d285cdea7c63ea",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T16:15:01Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50953345",
-      "points": 755,
-      "comments": 418,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "d911d2a9da3edbc8552f113d9313f7db",
-      "title": "How Aiven’s heaviest AI users cut their spending by 80%",
-      "url": "https://thenewstack.io/aiven-ai-token-costs-open-weight-models/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "You might be perfectly happy to pay for a frontier model to figure out why a test failed. How much The post How Aiven’s heaviest AI users cut their spending by 80% appeared first on The New Stack.",
-      "published_at": "2026-12-18T16:11:27Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "e451cf9264914a20645dfc2f91a8a9c5",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T16:04:39Z",
-      "fetched_at": "2026-12-18T17:01:59.780509Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50953208",
-      "points": 457,
-      "comments": 204,
-      "engineering": false,
-      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -31721,35 +31541,137 @@
   "top_stories": [
     {
       "id": "1368fc9fd3abf3dc48a9a88c50ac84a1",
-      "title": "Year-Old Linux Anacron Backdoor Discovered in Debian and Ubuntu",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors elevate their privileges to root. The modification originally came from upstream and affects distributions including Debian, Ubuntu, and Kali Linux.",
-      "why_it_matters": "This critical supply-chain compromise affects widely used Linux distributions and allows local privilege escalation to root.",
+      "title": "Malicious Backdoor Discovered in Upstream Anacron Packages",
+      "summary": "Security researchers discovered a backdoor planted a year ago in Debian and Ubuntu's Anacron packages that could allow threat actors to elevate privileges to root. The modification was inserted into upstream anacron and could execute preselected payloads.",
+      "why_it_matters": "This is a critical supply chain security incident affecting Linux distributions, requiring immediate administrative attention and package updates.",
       "item_ids": [
         "1368fc9fd3abf3dc48a9a88c50ac84a1",
+        "6a6dfd8fe971d0e69dad0d0b9581e799",
         "9c26dd0a284af25562efb85496a5d11d",
-        "6a6dfd8fe971d0e69dad0d0b9581e799"
+        "e401d3194842f95fbda58e1bde76c57c"
       ],
       "primary_url": null,
       "first_shown": "2026-12-25T01:01:56.597395Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
+      "last_shown": "2026-12-25T17:01:59.292281Z"
     },
     {
       "id": "9f1062f56dec2371e33660297ae30f7a",
       "title": "Dutch Court Orders Meta to Halt Sales of Smart Glasses",
-      "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands. The judge found that Meta failed to implement safeguards to protect the privacy of other people and that internet-connected wearables violate people's privacy by not allowing opt-out of recordings.",
-      "why_it_matters": "This regulatory enforcement establishes strict compliance hurdles and privacy standards for wearable tech and recording devices in Europe.",
+      "summary": "A Dutch court ordered Meta to immediately halt sales of its smart glasses in the Netherlands. The judge found that the internet-connected wearables violate people's privacy by lacking safeguards to prevent recording individuals without their consent.",
+      "why_it_matters": "This regulatory ruling sets a significant legal precedent for wearable tech privacy compliance and restricts hardware sales in European markets.",
       "item_ids": [
         "9f1062f56dec2371e33660297ae30f7a",
         "1e1d05e11c806ab9eca58baaf0eb29b0",
-        "e1ebeff3133c30b5a7fb752b182e5c76",
         "11e00a194a1db2776c8131d53c83b409",
-        "237eb0eee5b248f040ecf3c0ae0c283d",
-        "c8d5a214312bb29e5e97f31a8290f6fd"
+        "e1ebeff3133c30b5a7fb752b182e5c76",
+        "c8d5a214312bb29e5e97f31a8290f6fd",
+        "237eb0eee5b248f040ecf3c0ae0c283d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-24T13:01:58.541452Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
+      "last_shown": "2026-12-25T17:01:59.292281Z"
     },
+    {
+      "id": "ee4a530ac11a98cef50d346c8467fef2",
+      "title": "KFC Japan Data Breach Exposes Up to 17.45 Million App Accounts",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company. The incident exposed personal information belonging to up to 17.45 million app users.",
+      "why_it_matters": "It is a major enterprise data breach involving millions of user accounts, highlighting ongoing third-party vendor risks.",
+      "item_ids": [
+        "ee4a530ac11a98cef50d346c8467fef2",
+        "550157fe0616ca1a6e72cd41ee294973"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T15:01:57.756151Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "982a86b6aceec3ca82d8da2a3d0f1c6d",
+      "title": "Ruby 4.1.0 Released with New Features and Improvements",
+      "summary": "The Ruby programming language team has released version 4.1.0, introducing new capabilities and performance enhancements compared to previous versions. Developers can now utilize updated features across their projects.",
+      "why_it_matters": "Language updates impact runtime performance, syntax, and tooling for all Ruby developers.",
+      "item_ids": [
+        "982a86b6aceec3ca82d8da2a3d0f1c6d",
+        "43213f8536ae35d9600267b431df6d43"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T15:01:57.756151Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "aa1fd3299a7e0c1bafe635683920ab2c",
+      "title": "Neutrino-2 Compressed Reasoning Model Released",
+      "summary": "Fermion Research released Neutrino-2, a compressed 26-billion-parameter reasoning model shrunk to 4.8 GB. The model allows advanced reasoning capabilities to run locally on hardware like MacBook Air.",
+      "why_it_matters": "Running high-performance frontier-class reasoning models locally on consumer hardware significantly lowers the barrier for edge AI development.",
+      "item_ids": [
+        "aa1fd3299a7e0c1bafe635683920ab2c",
+        "235b95958f2dc2807fc0559f246b52e0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T19:16:31.587942Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "d2f8676f09424cd3540237d34f287251",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "summary": null,
+      "why_it_matters": "A massive cryptocurrency exchange security breach resulting in over $80 million stolen is a critical incident for blockchain security.",
+      "item_ids": [
+        "d2f8676f09424cd3540237d34f287251"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T17:01:59.292281Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "f2bcf1bc504bc10617300d23f3bf7ced",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "summary": null,
+      "why_it_matters": "An unexpected silent data removal incident involving AI training datasets highlights critical data integrity risks in machine learning pipelines.",
+      "item_ids": [
+        "f2bcf1bc504bc10617300d23f3bf7ced"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T17:01:59.292281Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "48aa825d11383e67d49a0f87aef836f9",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": null,
+      "why_it_matters": "A zero-click exploit chain leveraging a TLS bug to compromise iOS via AirDrop demonstrates highly sophisticated attack vectors against mobile devices.",
+      "item_ids": [
+        "48aa825d11383e67d49a0f87aef836f9"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T13:01:56.373794Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "59ed3c7cc4663a8305a98fc5ac426ba0",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "why_it_matters": "A large-scale healthcare data breach affecting over a million people, potentially assisted by AI tools, underscores escalating cybersecurity threats.",
+      "item_ids": [
+        "59ed3c7cc4663a8305a98fc5ac426ba0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T01:01:56.597395Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    },
+    {
+      "id": "ac79277a2c63e2f83af1adce4b3bfd0e",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "why_it_matters": "An iOS certificate flaw allowing attackers to force file transfers without user interaction presents a severe zero-click mobile attack surface.",
+      "item_ids": [
+        "ac79277a2c63e2f83af1adce4b3bfd0e"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T13:01:56.373794Z",
+      "last_shown": "2026-12-25T17:01:59.292281Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
       "title": "PaperCut Warns of AI-Generated Attacks on Internet-Facing Servers",
@@ -31761,32 +31683,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-24T14:01:55.373955Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
-    },
-    {
-      "id": "ee4a530ac11a98cef50d346c8467fef2",
-      "title": "KFC Japan Data Breach Exposes Millions of App Accounts",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company. The incident exposed personal information belonging to up to 17.45 million KFC app users.",
-      "why_it_matters": "Third-party cloud service breaches continue to pose massive risks to enterprise customer data security.",
-      "item_ids": [
-        "ee4a530ac11a98cef50d346c8467fef2",
-        "550157fe0616ca1a6e72cd41ee294973"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T15:01:57.756151Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
-    },
-    {
-      "id": "aa1fd3299a7e0c1bafe635683920ab2c",
-      "title": "Neutrino-2 Brings Frontier 26B Reasoning Model Down to 4.8 GB",
-      "summary": "Fermion Research released Neutrino-2, a compressed version of Thinking Machines Lab's 26.4-billion-parameter reasoning model Inkling-2-Mini. The startup shrank the model down to 4.8GB so it can run locally on hardware like a MacBook Air.",
-      "why_it_matters": "Shrinking large reasoning models to run efficiently on consumer hardware broadens local AI deployment possibilities for developers.",
-      "item_ids": [
-        "aa1fd3299a7e0c1bafe635683920ab2c",
-        "235b95958f2dc2807fc0559f246b52e0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T19:16:31.587942Z",
       "last_shown": "2026-12-25T16:02:00.724948Z"
     },
     {
@@ -31803,20 +31699,6 @@
       "last_shown": "2026-12-25T16:02:00.724948Z"
     },
     {
-      "id": "982a86b6aceec3ca82d8da2a3d0f1c6d",
-      "title": "Ruby 4.1.0 Released",
-      "summary": "The Ruby project has officially released version 4.1.0, introducing a variety of improvements and updates compared to previous versions 4.0 and 3.4.",
-      "why_it_matters": "Upgrading to Ruby 4.1.0 brings new language features and performance enhancements for backend Ruby developers.",
-      "item_ids": [
-        "982a86b6aceec3ca82d8da2a3d0f1c6d",
-        "43213f8536ae35d9600267b431df6d43",
-        "043725074a454e34d71c3807d650b9a0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T15:01:57.756151Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
-    },
-    {
       "id": "fa28d86fd2be71f1067c0d36ebe6197b",
       "title": "Rust Version 1.101.0 Released",
       "summary": "The Rust project has announced version 1.101.0 of the programming language. Notable changes include new annotations to change compiler optimization settings per-function and a new SyncView wrapper.",
@@ -31828,45 +31710,6 @@
       "primary_url": null,
       "first_shown": "2026-12-24T17:02:02.717585Z",
       "last_shown": "2026-12-25T16:02:00.724948Z"
-    },
-    {
-      "id": "48aa825d11383e67d49a0f87aef836f9",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": null,
-      "why_it_matters": "Details a sophisticated zero-click attack chain exploiting a TLS bug to compromise iOS devices via AirDrop.",
-      "item_ids": [
-        "48aa825d11383e67d49a0f87aef836f9"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T13:01:56.373794Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
-    },
-    {
-      "id": "ac79277a2c63e2f83af1adce4b3bfd0e",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "why_it_matters": "An iOS certificate vulnerability allows nearby attackers to bypass user interaction prompts and force file openings over AirDrop.",
-      "item_ids": [
-        "ac79277a2c63e2f83af1adce4b3bfd0e"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T13:01:56.373794Z",
-      "last_shown": "2026-12-25T16:02:00.724948Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "59ed3c7cc4663a8305a98fc5ac426ba0",
-      "title": "Singapore Healthcare Data Breach Impacts 1.1 Million People",
-      "summary": "Singapore's NHG Health disclosed a data breach affecting approximately 1.1 million people. The health minister indicated that threat actors may have used AI tools in the attack.",
-      "why_it_matters": "Demonstrates the scale of critical infrastructure data leaks and the evolving use of automated tools by attackers.",
-      "item_ids": [
-        "59ed3c7cc4663a8305a98fc5ac426ba0",
-        "6c4d04fe0fca942e846ba74a1abc1bd8"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T01:01:56.597395Z",
-      "last_shown": "2026-12-25T15:01:57.756151Z"
     },
     {
       "id": "322b9c856d7e4a193f5ec69f92e1b55c",
@@ -31953,31 +31796,6 @@
       "primary_url": null,
       "first_shown": "2026-12-24T11:02:02.983780Z",
       "last_shown": "2026-12-25T08:01:59.938538Z"
-    },
-    {
-      "id": "df8ad0e6c9acdb7fda3a70b659c3c565",
-      "title": "The Hackintosh Is Back",
-      "summary": null,
-      "why_it_matters": "Covers the revival of Hackintosh hardware setups, capturing significant technical community interest regarding modern macOS compatibility.",
-      "item_ids": [
-        "df8ad0e6c9acdb7fda3a70b659c3c565"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T06:01:55.739775Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
-    },
-    {
-      "id": "1d377b580ed4c00dcdee119785f26cd6",
-      "title": "Australian Agencies Pause Online Services Over Holidays to Counter Cyber Threats",
-      "summary": "Several Australian federal agencies are taking online services offline over the Christmas and New Year holidays as a cybersecurity precaution. The precautionary measures aim to thwart potential automated attacks and system compromises during low-staffing windows.",
-      "why_it_matters": "Infrastructure and security teams must account for temporary holiday service shutdowns and heightened defensive postures.",
-      "item_ids": [
-        "1d377b580ed4c00dcdee119785f26cd6",
-        "489923062486fca9f4f64a8de123509c"
-      ],
-      "primary_url": "https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability",
-      "first_shown": "2026-12-24T15:02:08.256930Z",
-      "last_shown": "2026-12-25T04:02:00.109528Z"
     }
   ]
 }
