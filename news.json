@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-25T06:01:55.739775Z",
+  "generated_at": "2026-12-25T07:02:15.234015Z",
   "items": [
+    {
+      "id": "25a1a6db7c409df6fa9c7d50998124a7",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "published_at": "2026-12-25T06:09:38Z",
+      "fetched_at": "2026-12-25T07:02:15.234015Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "b4a3d08f248f03d0901bf8a9bb5a077d",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source_id": "infoq",
+      "source_name": "InfoQ",
+      "category": "tech",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+      "published_at": "2026-12-25T06:06:00Z",
+      "fetched_at": "2026-12-25T07:02:15.234015Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "6a6dfd8fe971d0e69dad0d0b9581e799",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "published_at": "2026-12-25T05:46:28Z",
+      "fetched_at": "2026-12-25T07:02:15.234015Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 5
+    },
     {
       "id": "f2bcf1bc504bc10617300d23f3bf7ced",
       "title": "Opus had silently removed full protein sequences from our mutation SFT data",
@@ -17,7 +71,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "addde1caacba7756b2ca89a498a872fd",
@@ -125,7 +179,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "469c4f5c98c173db2042f14a15ced7cf",
@@ -143,7 +197,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f9e1e6e141f7cec6961c3cdb2ccf8d0c",
@@ -179,7 +233,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3af443d4b936fe9ab3f029a31bec237a",
@@ -197,7 +251,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7ddb1b7571612f0f8075380da432268e",
@@ -215,7 +269,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "63aa0a3754abbeabc543b79ae67fe2be",
@@ -233,7 +287,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "63ead430fe6f04bbe7d803d49435d8a6",
@@ -251,7 +305,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "94c9794b95aad4ad7a334afb4f82dc15",
@@ -305,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "51dd299cb8cefd7a619f9dadd4f55e81",
@@ -341,7 +395,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "45db689238ff69d29a57e5c96cb7139c",
@@ -359,7 +413,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "24fd2971ef9230402ed66a1308814a91",
@@ -377,7 +431,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "59ed3c7cc4663a8305a98fc5ac426ba0",
@@ -449,7 +503,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "654d4bfa0c21575c78233409f51a5772",
@@ -557,7 +611,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6a8bed3950b80f3b9e89cd3247030b51",
@@ -629,7 +683,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f917ef5f8aa2d77eda08662789219a22",
@@ -737,7 +791,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
@@ -809,7 +863,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "51c7641e045bb53cb9c4b54b50a18ee9",
@@ -845,7 +899,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "df8ad0e6c9acdb7fda3a70b659c3c565",
@@ -863,7 +917,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "12eb03040ad6944c837aba2d31a6421d",
@@ -881,7 +935,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "905ca0e13a83bf40bca0a89ff94b5681",
@@ -917,7 +971,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9ee0155c34f72d43da64c3c47177ca80",
@@ -1025,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "489923062486fca9f4f64a8de123509c",
@@ -1043,7 +1097,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9f485949235e79c9c9b37a59b715bd0b",
@@ -1079,7 +1133,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "364bd6655fbea04f20c0561177c388e5",
@@ -1133,7 +1187,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6c4d04fe0fca942e846ba74a1abc1bd8",
@@ -1169,7 +1223,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "803ab12f384ec38e2ba976ec0d6ddfb1",
@@ -1187,7 +1241,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7d82d09df5c73c68ba5e903c3736ae4c",
@@ -1385,7 +1439,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "533794802d631dc68a864e0b80947bc3",
@@ -1493,7 +1547,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9f1062f56dec2371e33660297ae30f7a",
@@ -1511,7 +1565,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "3b5f3a1573a27a4ff569014ec68c5108",
@@ -1637,7 +1691,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "76299665dc22b01e595056af7547c160",
@@ -1673,7 +1727,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "664d94ed1446bbd2d24f7625eea88548",
@@ -1727,7 +1781,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6b0a78a61e5c702b8df6c034e146eda5",
@@ -1997,7 +2051,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9175e6d99cc1b601c777e1b740ff9f02",
@@ -2105,7 +2159,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "61ee473794dc8b45a2ea1e6cc12ef3bd",
@@ -2123,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "274c0882e7f8133128f89e0e344e75f4",
@@ -2231,7 +2285,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "2c33a5155588486f4a18da2a18e74f34",
@@ -2249,7 +2303,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "78cecb1b226bfac820245b03850fe801",
@@ -2285,7 +2339,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "77d701e99377f9e045635b63a408fb49",
@@ -2375,7 +2429,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "d313c2dad86cf06f6fb4ecc0c5b2d9bb",
@@ -2465,7 +2519,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ede9f52fc410e8d82e48e133e260de72",
@@ -2483,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "96f427cfc47d81ac2e27b490fcc024e3",
@@ -2627,7 +2681,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "6cf13e949dffb8d453e9d0bc4d7e90e8",
@@ -2663,7 +2717,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3252a975158897f1e1fcc895afda58c6",
@@ -2717,7 +2771,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "81af0872f72163c77d32e00a34e6c763",
@@ -2753,7 +2807,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "1fc5a7b7c40f9d03d9b5210fb0907b23",
@@ -2879,7 +2933,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a5afe4240803986adfcaffdaec6eaa21",
@@ -2987,7 +3041,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1d377b580ed4c00dcdee119785f26cd6",
@@ -3059,7 +3113,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5eac95ed2f4f950255088d5a92e142cb",
@@ -3077,7 +3131,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e13062b5efe5e7eb506962b91450c177",
@@ -3113,7 +3167,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a56b89a2f5b5307e6a1c08a303e1bc3e",
@@ -19712,42 +19766,6 @@
       "importance": 3
     },
     {
-      "id": "0783a799c95c1e8f03a1de40fcf9bd4b",
-      "title": "Three critical VMware vulns allow attackers to execute code on the host",
-      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "One’s a VM escape made possibly by a virtual SVGA device",
-      "published_at": "2026-12-18T06:11:16Z",
-      "fetched_at": "2026-12-18T07:01:58.362757Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "0d14d561361457af96e78ff8fae8557c",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "tech",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
-      "published_at": "2026-12-18T06:04:58Z",
-      "fetched_at": "2026-12-18T07:01:58.362757Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "ebca92d3eca8b62c281780b9d1d0f2ed",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -32404,41 +32422,54 @@
   ],
   "top_stories": [
     {
-      "id": "237eb0eee5b248f040ecf3c0ae0c283d",
-      "title": "Dutch court orders Meta to halt sales of smart glasses",
-      "summary": "A Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands. The judge ruled that the internet-connected wearables fail to implement necessary privacy safeguards to protect people from being recorded without opting out.",
-      "why_it_matters": "This regulatory enforcement establishes strict compliance and privacy precedents for wearable technology and smart device manufacturers operating in Europe.",
+      "id": "1368fc9fd3abf3dc48a9a88c50ac84a1",
+      "title": "Google Uncovers Linux Backdoor in Anacron Package",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that is capable of running a small, preselected payload with root privileges. The modification has been present in upstream anacron since December 2025.",
+      "why_it_matters": "This critical supply-chain compromise affects server security and integrity across systems running Debian and Ubuntu packages.",
       "item_ids": [
-        "237eb0eee5b248f040ecf3c0ae0c283d",
+        "1368fc9fd3abf3dc48a9a88c50ac84a1",
+        "6a6dfd8fe971d0e69dad0d0b9581e799",
+        "e401d3194842f95fbda58e1bde76c57c"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T01:01:56.597395Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    },
+    {
+      "id": "aa1fd3299a7e0c1bafe635683920ab2c",
+      "title": "Neutrino-2 Released: 26B Reasoning Model Compressed to 4.8GB",
+      "summary": "Fermion Research released Neutrino-2, a compressed version of Thinking Machines Lab's 26.4-billion-parameter reasoning model Inkling-2-Mini. The model shrinks the architecture down to 4.8GB so that it can run on a MacBook Air.",
+      "why_it_matters": "This allows developers to run powerful reasoning models locally on consumer hardware without relying on cloud APIs.",
+      "item_ids": [
+        "aa1fd3299a7e0c1bafe635683920ab2c",
+        "235b95958f2dc2807fc0559f246b52e0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T19:16:31.587942Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    },
+    {
+      "id": "9f1062f56dec2371e33660297ae30f7a",
+      "title": "Dutch Court Orders Meta to Halt Sales of Smart Glasses",
+      "summary": "A Dutch court ordered Meta to halt sales of its smart glasses across the Netherlands. The judge found that Meta failed to implement safeguards to protect the privacy of other people who cannot opt out of recordings.",
+      "why_it_matters": "This ruling sets a strict legal precedent regarding the privacy compliance and deployment of consumer hardware wearables in Europe.",
+      "item_ids": [
         "9f1062f56dec2371e33660297ae30f7a",
-        "1e1d05e11c806ab9eca58baaf0eb29b0",
         "11e00a194a1db2776c8131d53c83b409",
         "e1ebeff3133c30b5a7fb752b182e5c76",
-        "c8d5a214312bb29e5e97f31a8290f6fd",
-        "364bd6655fbea04f20c0561177c388e5"
+        "237eb0eee5b248f040ecf3c0ae0c283d",
+        "1e1d05e11c806ab9eca58baaf0eb29b0",
+        "c8d5a214312bb29e5e97f31a8290f6fd"
       ],
       "primary_url": null,
       "first_shown": "2026-12-24T13:01:58.541452Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
-    },
-    {
-      "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
-      "title": "PaperCut warns of AI-assisted zero-day attacks on servers",
-      "summary": "Printing software company PaperCut has issued a warning that threat actors are using artificial intelligence tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. The attacks target internet-exposed servers using sophisticated methods devised via AI.",
-      "why_it_matters": "The use of generative AI by attackers to orchestrate complex exploit chains significantly accelerates the threat landscape for enterprise server administrators.",
-      "item_ids": [
-        "fee3f48e39a2ac2faf8e7ef713dcfc92",
-        "e90ec816e27a93b10f442b52c3222d7e"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T14:01:55.373955Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
+      "last_shown": "2026-12-25T07:02:15.234015Z"
     },
     {
       "id": "6d0673e9444bae3e85430f8dab1b7035",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "summary": "Microsoft has warned customers of an unpatched flaw in the Server Message Block network file-sharing protocol and provided mitigations. The vulnerability can let attackers read, modify, or delete shared files without valid credentials and defeats signing protections in Windows 11 and Windows Server.",
-      "why_it_matters": "Administrators must implement provided mitigations immediately to protect enterprise networks from unauthorized file manipulation due to this active protocol vulnerability.",
+      "title": "Microsoft Warns of Unpatched Windows SMB Flaw",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. The vulnerability also defeats SMB signing protections in Windows 11 and Windows Server.",
+      "why_it_matters": "Administrators must apply mitigations immediately to prevent potential remote exploitation of enterprise file shares.",
       "item_ids": [
         "6d0673e9444bae3e85430f8dab1b7035",
         "585a9b1440ef05040c35243bc82779f8",
@@ -32446,20 +32477,68 @@
       ],
       "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
       "first_shown": "2026-12-24T08:01:58.370226Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
+      "last_shown": "2026-12-25T07:02:15.234015Z"
     },
     {
-      "id": "aa1fd3299a7e0c1bafe635683920ab2c",
-      "title": "Fermion Research releases Neutrino-2 compressed reasoning model",
-      "summary": "Fermion Research has released Neutrino-2, a compressed version of Thinking Machines Lab's 26.4-billion-parameter reasoning model Inkling-2-Mini. The model has been shrunk to 4.8GB, allowing it to run locally on hardware like a MacBook Air.",
-      "why_it_matters": "Model compression techniques like this enable developers to run powerful reasoning models locally on consumer hardware without relying entirely on cloud APIs.",
+      "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting NG/MF Servers",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence tools to devise sophisticated attacks against internet-exposed PaperCut NG and MF servers. The attacks exploit complex chains of vulnerabilities in the software.",
+      "why_it_matters": "Admins managing print servers must secure their instances against automated, AI-driven exploitation campaigns.",
       "item_ids": [
-        "aa1fd3299a7e0c1bafe635683920ab2c",
-        "235b95958f2dc2807fc0559f246b52e0"
+        "fee3f48e39a2ac2faf8e7ef713dcfc92",
+        "e90ec816e27a93b10f442b52c3222d7e"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-24T19:16:31.587942Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
+      "first_shown": "2026-12-24T14:01:55.373955Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    },
+    {
+      "id": "df4b07de0064e092351ceeb91a4c14bc",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": null,
+      "why_it_matters": "Signals a major strategic shift for Nvidia toward becoming a direct competitor in the frontier AI model space.",
+      "item_ids": [
+        "df4b07de0064e092351ceeb91a4c14bc"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T13:01:58.541452Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    },
+    {
+      "id": "25a1a6db7c409df6fa9c7d50998124a7",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "why_it_matters": "Highlights a supply chain security breach affecting widely used Java development kits via a compromised marketplace listing.",
+      "item_ids": [
+        "25a1a6db7c409df6fa9c7d50998124a7"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T07:02:15.234015Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    },
+    {
+      "id": "59ed3c7cc4663a8305a98fc5ac426ba0",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "why_it_matters": "Illustrates the growing scale of healthcare data breaches involving potential AI tool usage by threat actors.",
+      "item_ids": [
+        "59ed3c7cc4663a8305a98fc5ac426ba0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T01:01:56.597395Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    },
+    {
+      "id": "c8a9e9119d07a489a7bebca1ff7a7d68",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "why_it_matters": "Exposes a critical administrative vulnerability in enterprise management tools that requires urgent patching.",
+      "item_ids": [
+        "c8a9e9119d07a489a7bebca1ff7a7d68"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-24T11:02:02.983780Z",
+      "last_shown": "2026-12-25T07:02:15.234015Z"
     },
     {
       "id": "48aa825d11383e67d49a0f87aef836f9",
@@ -32471,32 +32550,10 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-25T06:01:55.739775Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
-    },
-    {
-      "id": "df4b07de0064e092351ceeb91a4c14bc",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": null,
-      "why_it_matters": "Jensen Huang's announcement shifts Nvidia's strategic positioning into a frontier AI model competitor, impacting the broader AI ecosystem.",
-      "item_ids": [
-        "df4b07de0064e092351ceeb91a4c14bc"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T13:01:58.541452Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
-    },
-    {
-      "id": "59ed3c7cc4663a8305a98fc5ac426ba0",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "why_it_matters": "Highlights a massive healthcare data breach where threat actors allegedly utilized AI tools, demonstrating emerging attack vectors on critical infrastructure.",
-      "item_ids": [
-        "59ed3c7cc4663a8305a98fc5ac426ba0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T01:01:56.597395Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
-    },
+      "last_shown": "2026-12-25T07:02:15.234015Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "44e908bd5d3ef725262e0b62cfa1a69d",
       "title": "Rust version 1.101.0 released",
@@ -32520,32 +32577,6 @@
       "primary_url": null,
       "first_shown": "2026-12-25T06:01:55.739775Z",
       "last_shown": "2026-12-25T06:01:55.739775Z"
-    },
-    {
-      "id": "c8a9e9119d07a489a7bebca1ff7a7d68",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "why_it_matters": "A critical authentication bypass vulnerability in enterprise management software requires immediate patching to prevent full administrative takeover.",
-      "item_ids": [
-        "c8a9e9119d07a489a7bebca1ff7a7d68"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T11:02:02.983780Z",
-      "last_shown": "2026-12-25T06:01:55.739775Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "1368fc9fd3abf3dc48a9a88c50ac84a1",
-      "title": "backdoor in upstream anacron since Dec 2025",
-      "summary": null,
-      "why_it_matters": "Alerts system administrators to a malicious upstream supply chain backdoor present in cron utilities since late 2025.",
-      "item_ids": [
-        "1368fc9fd3abf3dc48a9a88c50ac84a1"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T01:01:56.597395Z",
-      "last_shown": "2026-12-25T05:02:07.817706Z"
     },
     {
       "id": "12eb03040ad6944c837aba2d31a6421d",
@@ -32647,18 +32678,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-23T22:01:58.475037Z",
-      "last_shown": "2026-12-24T21:02:02.262426Z"
-    },
-    {
-      "id": "104af78168ff9a6da41828ae005a51b0",
-      "title": "OpenAI has banned composing music in Codex",
-      "summary": null,
-      "why_it_matters": "Reflects shifting policy and usage restrictions imposed by major AI labs on their coding assistants.",
-      "item_ids": [
-        "104af78168ff9a6da41828ae005a51b0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-23T23:33:04.357033Z",
       "last_shown": "2026-12-24T21:02:02.262426Z"
     }
   ]
