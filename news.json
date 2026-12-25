@@ -1,6 +1,132 @@
 {
-  "generated_at": "2026-12-25T17:01:59.292281Z",
+  "generated_at": "2026-12-25T18:02:15.135365Z",
   "items": [
+    {
+      "id": "0114de0eb0721f281d071a639d5686c5",
+      "title": "What makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-25T17:32:22Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "41bfa4fcca8e6c5c8be179989ed8ce36",
+      "title": "Ruby 4.1 released",
+      "url": "https://lwn.net/Articles/1116502/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "As is customary, the Ruby project has made its annual Christmas release. Version 4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum cryptography (PQC) support, better parallel execution, and performance improvements for ZJIT, the just-in-time compiler that was introduced in Ruby 4.0 as the next generation of YJIT. See the NEWS file for full details.",
+      "published_at": "2026-12-25T17:25:31Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "72d25f67027f44a49385b13dba57de41",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "published_at": "2026-12-25T17:19:21Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "807817a5974700554b2adac3a42bfa23",
+      "title": "Anacron backdoor discovered in Debian",
+      "url": "https://lwn.net/Articles/1116500/",
+      "source_id": "lwn",
+      "source_name": "LWN.net",
+      "category": "tech",
+      "summary": "Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix. His announcement contains details on the backdoor and a Python script to check if anacron is vulnerable. There is an updated package for Ubuntu, but no Debian Security Advisory (DSA) or updated package for Debian as of yet.",
+      "published_at": "2026-12-25T17:18:31Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "d9ba7941d744727eb026f1ff01af8c31",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source.Let…",
+      "published_at": "2026-12-25T17:15:56Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051509",
+      "points": 11,
+      "comments": 4,
+      "engineering": false,
+      "blog": false,
+      "review": "excluded",
+      "importance": null
+    },
+    {
+      "id": "cd5ba3632871caf1d0ffc444bf1a161f",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-25T17:03:56Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051388",
+      "points": 9,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "5d3508a248eb68e7f2ad879112c59903",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That…",
+      "published_at": "2026-12-25T16:49:28Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051252",
+      "points": 9,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "498e7381514d4be4b92a2ea21c6cc569",
       "title": "What are you doing this weekend?",
@@ -16,8 +142,8 @@
       "comments": null,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "0ee7ae75fcdd05a6c92e32c168236689",
@@ -30,12 +156,12 @@
       "published_at": "2026-12-25T16:21:43Z",
       "fetched_at": "2026-12-25T17:01:59.292281Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050983",
-      "points": 19,
-      "comments": 10,
+      "points": 55,
+      "comments": 21,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "5a6923a42b2b7a460f21f2142d2929ad",
@@ -54,6 +180,24 @@
       "blog": false,
       "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "b0974640494b13773a1dccdfe319da93",
+      "title": "$200 Snapdragon C (ARM) Laptop 4GB/128GB",
+      "url": "https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-25T15:56:49Z",
+      "fetched_at": "2026-12-25T18:02:15.135365Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050732",
+      "points": 10,
+      "comments": 4,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "bfae15680a52a08f488e79da432aad40",
@@ -84,8 +228,8 @@
       "published_at": "2026-12-25T15:49:54Z",
       "fetched_at": "2026-12-25T17:01:59.292281Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050669",
-      "points": 28,
-      "comments": 1,
+      "points": 80,
+      "comments": 17,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -106,8 +250,8 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "0976a014df6e677530593c95a4e1bb0a",
@@ -120,8 +264,8 @@
       "published_at": "2026-12-25T15:34:21Z",
       "fetched_at": "2026-12-25T16:02:00.724948Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050528",
-      "points": 60,
-      "comments": 42,
+      "points": 106,
+      "comments": 73,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -143,7 +287,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "d0e293dbd1c444d22913cbe98dfeb3d1",
@@ -156,8 +300,8 @@
       "published_at": "2026-12-25T15:19:36Z",
       "fetched_at": "2026-12-25T17:01:59.292281Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050386",
-      "points": 14,
-      "comments": 9,
+      "points": 33,
+      "comments": 29,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -192,12 +336,12 @@
       "published_at": "2026-12-25T14:59:14Z",
       "fetched_at": "2026-12-25T16:02:00.724948Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050198",
-      "points": 42,
-      "comments": 8,
+      "points": 54,
+      "comments": 11,
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1fdcaba9a89de35eddf9bd5c3e5d9db2",
@@ -210,8 +354,8 @@
       "published_at": "2026-12-25T14:59:10Z",
       "fetched_at": "2026-12-25T16:02:00.724948Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51050196",
-      "points": 210,
-      "comments": 77,
+      "points": 304,
+      "comments": 175,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -228,12 +372,12 @@
       "published_at": "2026-12-25T14:24:43Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049880",
-      "points": 126,
-      "comments": 18,
+      "points": 168,
+      "comments": 24,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "779049411ec683a548b5da94139c6a97",
@@ -264,8 +408,8 @@
       "published_at": "2026-12-25T14:05:26Z",
       "fetched_at": "2026-12-25T17:01:59.292281Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049698",
-      "points": 13,
-      "comments": 0,
+      "points": 40,
+      "comments": 7,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -282,8 +426,8 @@
       "published_at": "2026-12-25T14:02:29Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049676",
-      "points": 28,
-      "comments": 7,
+      "points": 33,
+      "comments": 8,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -305,7 +449,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "43213f8536ae35d9600267b431df6d43",
@@ -318,8 +462,8 @@
       "published_at": "2026-12-25T14:00:12Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049653",
-      "points": 30,
-      "comments": 2,
+      "points": 43,
+      "comments": 4,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -354,8 +498,8 @@
       "published_at": "2026-12-25T13:35:44Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51049398",
-      "points": 347,
-      "comments": 114,
+      "points": 396,
+      "comments": 133,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -390,8 +534,8 @@
       "published_at": "2026-12-25T12:52:34Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048999",
-      "points": 62,
-      "comments": 11,
+      "points": 85,
+      "comments": 21,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -408,8 +552,8 @@
       "published_at": "2026-12-25T12:47:03Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048950",
-      "points": 76,
-      "comments": 24,
+      "points": 107,
+      "comments": 38,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -426,12 +570,12 @@
       "published_at": "2026-12-25T12:45:18Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048937",
-      "points": 527,
-      "comments": 188,
+      "points": 605,
+      "comments": 242,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "36612b0c51f8d91dd846276e07b8aa7a",
@@ -462,12 +606,12 @@
       "published_at": "2026-12-25T12:36:02Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048870",
-      "points": 52,
-      "comments": 12,
+      "points": 61,
+      "comments": 21,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 1
     },
     {
       "id": "093b79210c9039bfe217b6215940616e",
@@ -480,8 +624,8 @@
       "published_at": "2026-12-25T12:30:48Z",
       "fetched_at": "2026-12-25T15:01:57.756151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51048822",
-      "points": 30,
-      "comments": 14,
+      "points": 34,
+      "comments": 18,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -935,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6a6dfd8fe971d0e69dad0d0b9581e799",
@@ -1079,7 +1223,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e401d3194842f95fbda58e1bde76c57c",
@@ -1097,7 +1241,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "469c4f5c98c173db2042f14a15ced7cf",
@@ -1115,7 +1259,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f9e1e6e141f7cec6961c3cdb2ccf8d0c",
@@ -1151,7 +1295,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "3af443d4b936fe9ab3f029a31bec237a",
@@ -1277,7 +1421,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "51dd299cb8cefd7a619f9dadd4f55e81",
@@ -1493,7 +1637,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ebc6a791c09b2ede1661f12e66c9987e",
@@ -1529,7 +1673,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6a8bed3950b80f3b9e89cd3247030b51",
@@ -1655,7 +1799,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e05f2541838e1721291722c55594c348",
@@ -1997,7 +2141,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "489923062486fca9f4f64a8de123509c",
@@ -2015,7 +2159,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9f485949235e79c9c9b37a59b715bd0b",
@@ -2087,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "291c71ef837473ae15e9da649a3ae80e",
@@ -2123,7 +2267,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "6bd533c3d720d12da9b1bafafde19c60",
@@ -2303,7 +2447,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ec34837cbf3ab4469346a10fb1b1f54d",
@@ -2393,7 +2537,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "67b3e65fb62af92e4a684b73e02e8408",
@@ -2609,7 +2753,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "76299665dc22b01e595056af7547c160",
@@ -2807,7 +2951,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d247d774603c3e886c6f16a6a021982a",
@@ -2879,7 +3023,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "458bff1a8dedb5a4482d55ec44077a57",
@@ -2969,7 +3113,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "9175e6d99cc1b601c777e1b740ff9f02",
@@ -2987,7 +3131,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "3be32726f7cdfab7c205af7c1fca39ab",
@@ -3059,7 +3203,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "042fc0efa166adcfbc686d79c986f213",
@@ -3095,7 +3239,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "274c0882e7f8133128f89e0e344e75f4",
@@ -18452,96 +18596,6 @@
       "importance": null
     },
     {
-      "id": "c970ce55f2fb75a2c2ed4190bc24129f",
-      "title": "How to choose the best coding LLM for your team",
-      "url": "https://thenewstack.io/choose-best-coding-llm/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull The post How to choose the best coding LLM for your team appeared first on The New Stack.",
-      "published_at": "2026-12-18T18:00:00Z",
-      "fetched_at": "2026-12-18T19:02:03.545921Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "ae2d955489ca5e5bf54ab9d9825f6eff",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "published_at": "2026-12-18T17:59:32Z",
-      "fetched_at": "2026-12-18T19:02:03.545921Z",
-      "discussion_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "484f7ce824cea6b91703e114af422025",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "published_at": "2026-12-18T17:45:32Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 1
-    },
-    {
-      "id": "88422f31fc6f1cb024c84a326dc10279",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "tech",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-      "published_at": "2026-12-18T17:45:31Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "e0040e1fafa6c65903ed29f569ea69a2",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "tech",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-      "published_at": "2026-12-18T17:44:35Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
       "id": "8914157b22038c0d2704f68eaea6369c",
       "title": "ijson-pyodide 3.6.0.post1",
       "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
@@ -18558,78 +18612,6 @@
       "blog": true,
       "review": "kept",
       "importance": 3
-    },
-    {
-      "id": "04e705abdab8e5567186507febefab84",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "source_id": "ars-technica",
-      "source_name": "Ars Technica",
-      "category": "tech",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "published_at": "2026-12-18T17:23:52Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/#comments",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "94716bae368d5f060ef2b1eb002047c6",
-      "title": "Git prepares for its 3.0 release",
-      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T17:15:24Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "cc9986acca5b38da90c8b33f60d79012",
-      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-18T17:14:45Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50954298",
-      "points": 63,
-      "comments": 65,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "274f20b61d3faae95f18d70cb821c1c7",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "category": "tech",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "published_at": "2026-12-18T17:04:15Z",
-      "fetched_at": "2026-12-18T18:02:12.158934Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
     },
     {
       "id": "69fb2de6f7ecf218ef53ed87c69ec6ce",
@@ -31541,62 +31523,140 @@
   "top_stories": [
     {
       "id": "1368fc9fd3abf3dc48a9a88c50ac84a1",
-      "title": "Malicious Backdoor Discovered in Upstream Anacron Packages",
-      "summary": "Security researchers discovered a backdoor planted a year ago in Debian and Ubuntu's Anacron packages that could allow threat actors to elevate privileges to root. The modification was inserted into upstream anacron and could execute preselected payloads.",
-      "why_it_matters": "This is a critical supply chain security incident affecting Linux distributions, requiring immediate administrative attention and package updates.",
+      "title": "Backdoor discovered in Debian and Ubuntu anacron packages",
+      "summary": "Security researchers discovered a backdoor planted in Debian's anacron packages affecting various versions, capable of running a small, preselected payload with root privileges. The malicious modification was introduced in December 2025 as a bug fix and also affects Ubuntu and Kali Linux distributions.",
+      "why_it_matters": "This is a critical supply chain security incident affecting major Linux distributions, potentially allowing privilege escalation.",
       "item_ids": [
         "1368fc9fd3abf3dc48a9a88c50ac84a1",
         "6a6dfd8fe971d0e69dad0d0b9581e799",
-        "9c26dd0a284af25562efb85496a5d11d",
-        "e401d3194842f95fbda58e1bde76c57c"
+        "807817a5974700554b2adac3a42bfa23",
+        "9c26dd0a284af25562efb85496a5d11d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-25T01:01:56.597395Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
+      "last_shown": "2026-12-25T18:02:15.135365Z"
     },
     {
-      "id": "9f1062f56dec2371e33660297ae30f7a",
-      "title": "Dutch Court Orders Meta to Halt Sales of Smart Glasses",
-      "summary": "A Dutch court ordered Meta to immediately halt sales of its smart glasses in the Netherlands. The judge found that the internet-connected wearables violate people's privacy by lacking safeguards to prevent recording individuals without their consent.",
-      "why_it_matters": "This regulatory ruling sets a significant legal precedent for wearable tech privacy compliance and restricts hardware sales in European markets.",
+      "id": "237eb0eee5b248f040ecf3c0ae0c283d",
+      "title": "Dutch court bans sales of Meta smart glasses in the Netherlands",
+      "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands. The judge found that Meta failed to implement safeguards that protect the privacy of other people who cannot opt-out of recordings.",
+      "why_it_matters": "This regulatory enforcement action restricts commercial availability of smart wearable devices over privacy compliance failures.",
       "item_ids": [
+        "237eb0eee5b248f040ecf3c0ae0c283d",
         "9f1062f56dec2371e33660297ae30f7a",
-        "1e1d05e11c806ab9eca58baaf0eb29b0",
+        "c8d5a214312bb29e5e97f31a8290f6fd",
+        "364bd6655fbea04f20c0561177c388e5",
         "11e00a194a1db2776c8131d53c83b409",
         "e1ebeff3133c30b5a7fb752b182e5c76",
-        "c8d5a214312bb29e5e97f31a8290f6fd",
-        "237eb0eee5b248f040ecf3c0ae0c283d"
+        "1e1d05e11c806ab9eca58baaf0eb29b0"
       ],
       "primary_url": null,
       "first_shown": "2026-12-24T13:01:58.541452Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
+      "last_shown": "2026-12-25T18:02:15.135365Z"
+    },
+    {
+      "id": "982a86b6aceec3ca82d8da2a3d0f1c6d",
+      "title": "Ruby 4.1.0 released with reduced memory usage and post-quantum cryptography",
+      "summary": "The Ruby project has made its annual Christmas release, making version 4.1.0 available with notable changes including reduced memory usage and post-quantum cryptography.",
+      "why_it_matters": "Upgrading Ruby versions impacts performance, memory profiles, and cryptographic features for application developers.",
+      "item_ids": [
+        "982a86b6aceec3ca82d8da2a3d0f1c6d",
+        "41bfa4fcca8e6c5c8be179989ed8ce36",
+        "43213f8536ae35d9600267b431df6d43",
+        "043725074a454e34d71c3807d650b9a0"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T15:01:57.756151Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
+    },
+    {
+      "id": "d2f8676f09424cd3540237d34f287251",
+      "title": "Coinbase suffers hack resulting in theft of corporate funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing to steal corporate funds. The cryptocurrency exchange described the loss as a small amount of corporate cash.",
+      "why_it_matters": "Security flaws in exchange deposit pipelines can lead to direct corporate financial losses and require immediate patching.",
+      "item_ids": [
+        "d2f8676f09424cd3540237d34f287251",
+        "72d25f67027f44a49385b13dba57de41"
+      ],
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+      "first_shown": "2026-12-25T17:01:59.292281Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
     },
     {
       "id": "ee4a530ac11a98cef50d346c8467fef2",
-      "title": "KFC Japan Data Breach Exposes Up to 17.45 Million App Accounts",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company. The incident exposed personal information belonging to up to 17.45 million app users.",
-      "why_it_matters": "It is a major enterprise data breach involving millions of user accounts, highlighting ongoing third-party vendor risks.",
+      "title": "KFC Japan data breach exposes millions of app accounts",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company. The incident exposed personal information belonging to up to 17.45 million app accounts.",
+      "why_it_matters": "Third-party cloud service breaches can leak massive amounts of customer credentials and PII.",
       "item_ids": [
         "ee4a530ac11a98cef50d346c8467fef2",
         "550157fe0616ca1a6e72cd41ee294973"
       ],
       "primary_url": null,
       "first_shown": "2026-12-25T15:01:57.756151Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
+      "last_shown": "2026-12-25T18:02:15.135365Z"
     },
     {
-      "id": "982a86b6aceec3ca82d8da2a3d0f1c6d",
-      "title": "Ruby 4.1.0 Released with New Features and Improvements",
-      "summary": "The Ruby programming language team has released version 4.1.0, introducing new capabilities and performance enhancements compared to previous versions. Developers can now utilize updated features across their projects.",
-      "why_it_matters": "Language updates impact runtime performance, syntax, and tooling for all Ruby developers.",
+      "id": "48aa825d11383e67d49a0f87aef836f9",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": null,
+      "why_it_matters": "A zero-click AirDrop chain originating from a TLS bug represents a high-severity vulnerability class impacting mobile platform security.",
       "item_ids": [
-        "982a86b6aceec3ca82d8da2a3d0f1c6d",
-        "43213f8536ae35d9600267b431df6d43"
+        "48aa825d11383e67d49a0f87aef836f9"
       ],
       "primary_url": null,
-      "first_shown": "2026-12-25T15:01:57.756151Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
+      "first_shown": "2026-12-25T13:01:56.373794Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
     },
+    {
+      "id": "f2bcf1bc504bc10617300d23f3bf7ced",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "summary": null,
+      "why_it_matters": "This engineering observation highlights unexpected silent data mutations by LLMs, carrying major implications for training data integrity.",
+      "item_ids": [
+        "f2bcf1bc504bc10617300d23f3bf7ced"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T17:01:59.292281Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
+    },
+    {
+      "id": "bfae15680a52a08f488e79da432aad40",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "why_it_matters": "An unauthenticated remote code execution flaw in database management software poses an immediate threat to web server security.",
+      "item_ids": [
+        "bfae15680a52a08f488e79da432aad40"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T18:02:15.135365Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
+    },
+    {
+      "id": "ac79277a2c63e2f83af1adce4b3bfd0e",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "why_it_matters": "An iOS certificate flaw allowing forced file opening via AirDrop bypasses explicit user confirmation prompts.",
+      "item_ids": [
+        "ac79277a2c63e2f83af1adce4b3bfd0e"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T13:01:56.373794Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
+    },
+    {
+      "id": "25a1a6db7c409df6fa9c7d50998124a7",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "why_it_matters": "A compromised signing key leading to altered download URLs for Java distribution highlights severe software supply chain risks.",
+      "item_ids": [
+        "25a1a6db7c409df6fa9c7d50998124a7"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-25T07:02:15.234015Z",
+      "last_shown": "2026-12-25T18:02:15.135365Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "aa1fd3299a7e0c1bafe635683920ab2c",
       "title": "Neutrino-2 Compressed Reasoning Model Released",
@@ -31611,42 +31671,6 @@
       "last_shown": "2026-12-25T17:01:59.292281Z"
     },
     {
-      "id": "d2f8676f09424cd3540237d34f287251",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "summary": null,
-      "why_it_matters": "A massive cryptocurrency exchange security breach resulting in over $80 million stolen is a critical incident for blockchain security.",
-      "item_ids": [
-        "d2f8676f09424cd3540237d34f287251"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T17:01:59.292281Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
-    },
-    {
-      "id": "f2bcf1bc504bc10617300d23f3bf7ced",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": null,
-      "why_it_matters": "An unexpected silent data removal incident involving AI training datasets highlights critical data integrity risks in machine learning pipelines.",
-      "item_ids": [
-        "f2bcf1bc504bc10617300d23f3bf7ced"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T17:01:59.292281Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
-    },
-    {
-      "id": "48aa825d11383e67d49a0f87aef836f9",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": null,
-      "why_it_matters": "A zero-click exploit chain leveraging a TLS bug to compromise iOS via AirDrop demonstrates highly sophisticated attack vectors against mobile devices.",
-      "item_ids": [
-        "48aa825d11383e67d49a0f87aef836f9"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T13:01:56.373794Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
-    },
-    {
       "id": "59ed3c7cc4663a8305a98fc5ac426ba0",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
@@ -31658,20 +31682,6 @@
       "first_shown": "2026-12-25T01:01:56.597395Z",
       "last_shown": "2026-12-25T17:01:59.292281Z"
     },
-    {
-      "id": "ac79277a2c63e2f83af1adce4b3bfd0e",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "why_it_matters": "An iOS certificate flaw allowing attackers to force file transfers without user interaction presents a severe zero-click mobile attack surface.",
-      "item_ids": [
-        "ac79277a2c63e2f83af1adce4b3bfd0e"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T13:01:56.373794Z",
-      "last_shown": "2026-12-25T17:01:59.292281Z"
-    }
-  ],
-  "past_top_stories": [
     {
       "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
       "title": "PaperCut Warns of AI-Generated Attacks on Internet-Facing Servers",
@@ -31737,18 +31747,6 @@
       "last_shown": "2026-12-25T14:01:58.025424Z"
     },
     {
-      "id": "25a1a6db7c409df6fa9c7d50998124a7",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "why_it_matters": "A compromised Eclipse Adoptium signing key points widespread Java development kits to unauthorized third-party download hosts, posing significant supply-chain risks.",
-      "item_ids": [
-        "25a1a6db7c409df6fa9c7d50998124a7"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-25T07:02:15.234015Z",
-      "last_shown": "2026-12-25T14:01:58.025424Z"
-    },
-    {
       "id": "df4b07de0064e092351ceeb91a4c14bc",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "summary": "Jensen Huang discussed Nvidia's new direction, stating that the company will now operate as a frontier AI model company. The move raises questions about the founder's return and leadership role at Nvidia.",
@@ -31784,18 +31782,6 @@
       "primary_url": null,
       "first_shown": "2026-12-24T19:16:31.587942Z",
       "last_shown": "2026-12-25T10:02:03.145653Z"
-    },
-    {
-      "id": "c8a9e9119d07a489a7bebca1ff7a7d68",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "why_it_matters": "Critical vulnerabilities in database management infrastructure like MongoDB Ops Manager require immediate patching to prevent privilege escalation.",
-      "item_ids": [
-        "c8a9e9119d07a489a7bebca1ff7a7d68"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-24T11:02:02.983780Z",
-      "last_shown": "2026-12-25T08:01:59.938538Z"
     }
   ]
 }
