@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-27T14:06:04.398996Z",
+  "generated_at": "2026-12-27T15:01:51.150225Z",
   "items": [
+    {
+      "id": "440608f9391a550d50c2a451764702b2",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published_at": "2026-12-27T15:00:00Z",
+      "fetched_at": "2026-12-27T15:01:51.150225Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "f378c09542e906779dd74e53f47c2a45",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to build a compaction tool for e-books that can be plugged in via USB drive to a mobile and read offline. (It needed to be fast, compact…",
+      "published_at": "2026-12-27T14:37:41Z",
+      "fetched_at": "2026-12-27T15:01:51.150225Z",
+      "discussion_url": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": true,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "d2be6686f7f46f178ceeb40087183b6c",
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+      "published_at": "2026-12-27T14:28:00Z",
+      "fetched_at": "2026-12-27T15:01:51.150225Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "3e866601646491aff48f070ca84a84ea",
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "I can't find a list of software made entirely without the help of AI. All I can find are lists of software that doesn't integrate AI features, but when you check their github, they have AGENTS.md or LLM commits.",
+      "published_at": "2026-12-27T14:08:15Z",
+      "fetched_at": "2026-12-27T15:01:51.150225Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51073954",
+      "points": 15,
+      "comments": 9,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "c338e5dd78baa0dcab4254dffa8f7329",
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
@@ -34,8 +106,8 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "bfded8a7ce04bdf2421a7f723cfcf393",
@@ -54,6 +126,24 @@
       "blog": false,
       "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "cba44e6a6d188b0047b43f5705cefff2",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-27T13:45:12Z",
+      "fetched_at": "2026-12-27T15:01:51.150225Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51073734",
+      "points": 7,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "17b3c8919ad9eff6bbe3b8203a0536b3",
@@ -102,12 +192,12 @@
       "published_at": "2026-12-27T12:48:39Z",
       "fetched_at": "2026-12-27T14:01:48.609086Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51073273",
-      "points": 15,
-      "comments": 14,
+      "points": 52,
+      "comments": 53,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "676e6d63ec04266b817988ec87aad7f2",
@@ -251,7 +341,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "9dea80c06ce109d9ef4ee0a9091b760f",
@@ -287,7 +377,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1362d353de890824b30c6a63f845db7d",
@@ -300,12 +390,12 @@
       "published_at": "2026-12-27T11:10:56Z",
       "fetched_at": "2026-12-27T12:01:48.991103Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51072633",
-      "points": 176,
-      "comments": 44,
+      "points": 217,
+      "comments": 65,
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "31bdf864e36680c5a686b65e38f0f707",
@@ -372,8 +462,8 @@
       "published_at": "2026-12-27T10:48:46Z",
       "fetched_at": "2026-12-27T13:01:51.737035Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51072509",
-      "points": 35,
-      "comments": 11,
+      "points": 63,
+      "comments": 22,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -444,8 +534,8 @@
       "published_at": "2026-12-27T10:10:21Z",
       "fetched_at": "2026-12-27T13:01:51.737035Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51072320",
-      "points": 26,
-      "comments": 4,
+      "points": 34,
+      "comments": 8,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -516,8 +606,8 @@
       "published_at": "2026-12-27T09:33:17Z",
       "fetched_at": "2026-12-27T10:01:47.719326Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51072336",
-      "points": 161,
-      "comments": 69,
+      "points": 187,
+      "comments": 77,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -534,8 +624,8 @@
       "published_at": "2026-12-27T09:16:39Z",
       "fetched_at": "2026-12-27T10:01:47.719326Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51072023",
-      "points": 224,
-      "comments": 153,
+      "points": 257,
+      "comments": 166,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -593,7 +683,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "8db2b24f14eb4acd10f3821df28d231f",
@@ -624,8 +714,8 @@
       "published_at": "2026-12-27T06:48:48Z",
       "fetched_at": "2026-12-27T08:01:48.079079Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51071146",
-      "points": 182,
-      "comments": 38,
+      "points": 195,
+      "comments": 39,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -642,8 +732,8 @@
       "published_at": "2026-12-27T06:47:44Z",
       "fetched_at": "2026-12-27T08:01:48.079079Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51071138",
-      "points": 69,
-      "comments": 39,
+      "points": 71,
+      "comments": 40,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -678,8 +768,8 @@
       "published_at": "2026-12-27T04:46:00Z",
       "fetched_at": "2026-12-27T08:01:48.079079Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51070459",
-      "points": 79,
-      "comments": 39,
+      "points": 88,
+      "comments": 48,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -696,7 +786,7 @@
       "published_at": "2026-12-27T04:36:46Z",
       "fetched_at": "2026-12-27T05:01:49.359862Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51070392",
-      "points": 94,
+      "points": 95,
       "comments": 10,
       "engineering": false,
       "blog": false,
@@ -768,8 +858,8 @@
       "published_at": "2026-12-27T03:57:34Z",
       "fetched_at": "2026-12-27T05:01:49.359862Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51070142",
-      "points": 126,
-      "comments": 27,
+      "points": 135,
+      "comments": 29,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -786,8 +876,8 @@
       "published_at": "2026-12-27T03:47:52Z",
       "fetched_at": "2026-12-27T05:01:49.359862Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51070087",
-      "points": 136,
-      "comments": 190,
+      "points": 143,
+      "comments": 207,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -899,7 +989,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "6955e7bfca40118e161c14ac85709426",
@@ -1079,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "af7e8e72d036717a697d89aaf9c741fe",
@@ -1092,12 +1182,12 @@
       "published_at": "2026-12-26T21:18:28Z",
       "fetched_at": "2026-12-26T22:01:45.029231Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51066798",
-      "points": 181,
+      "points": 183,
       "comments": 42,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "57389e121884dbf0197a5a7cacf289bd",
@@ -1164,12 +1254,12 @@
       "published_at": "2026-12-26T20:44:20Z",
       "fetched_at": "2026-12-26T21:01:46.143172Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51066416",
-      "points": 208,
-      "comments": 67,
+      "points": 212,
+      "comments": 71,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "07fe8f2437da0adc2a1e8f7c5fce99ab",
@@ -1218,7 +1308,7 @@
       "published_at": "2026-12-26T19:56:57Z",
       "fetched_at": "2026-12-26T20:01:57.293011Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51065904",
-      "points": 413,
+      "points": 441,
       "comments": 31,
       "engineering": false,
       "blog": true,
@@ -1241,7 +1331,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "65007451043958bdfcbc6c6c232abcb8",
@@ -1295,7 +1385,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "292616a50ecaac34a52b1182c117213f",
@@ -1313,7 +1403,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "594401283bbd11bb922d2fef8c231b61",
@@ -1331,7 +1421,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "c6a8eb6cd38dd8d5959d0edddcaa2713",
@@ -1362,8 +1452,8 @@
       "published_at": "2026-12-26T16:54:35Z",
       "fetched_at": "2026-12-27T14:01:48.609086Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51063422",
-      "points": 8,
-      "comments": 1,
+      "points": 9,
+      "comments": 3,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1385,7 +1475,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "dc62b0f3847efe137df46903d0d7f923",
@@ -1434,8 +1524,8 @@
       "published_at": "2026-12-26T16:19:19Z",
       "fetched_at": "2026-12-26T17:01:43.793112Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51062875",
-      "points": 1098,
-      "comments": 434,
+      "points": 1102,
+      "comments": 437,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1493,7 +1583,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "20f4ea039b871e8c26be8598eda11ef6",
@@ -1511,7 +1601,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "af63bb87273753ce5c32dddce60e5de2",
@@ -1529,7 +1619,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "724a9af93dec5d6c190b22211e2fc30a",
@@ -1583,7 +1673,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "311205442575fca24c3c894c9fac65b5",
@@ -1632,8 +1722,8 @@
       "published_at": "2026-12-26T14:51:39Z",
       "fetched_at": "2026-12-26T17:01:43.793112Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51061657",
-      "points": 425,
-      "comments": 428,
+      "points": 433,
+      "comments": 435,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1655,7 +1745,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1ab2f7fff7184b958463a2f090032b1e",
@@ -1745,7 +1835,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "ee74181ca6b79c8452413252bcaca41d",
@@ -1799,7 +1889,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2c46415221edaea201d3e1e2d7e267b0",
@@ -1817,7 +1907,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7acdbf4541d370685ea3a3c76dac0080",
@@ -1853,7 +1943,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "260617e6971dd0b3e5cab30eda703250",
@@ -2267,7 +2357,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "1c070819cdf95d6ae06febb3e0c99922",
@@ -18236,42 +18326,6 @@
       "importance": 3
     },
     {
-      "id": "e45be98ef8a7b58efac740e88be5c6e2",
-      "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
-      "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
-      "source_id": "the-new-stack",
-      "source_name": "The New Stack",
-      "category": "tech",
-      "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone appeared first on The New Stack.",
-      "published_at": "2026-12-20T14:58:30Z",
-      "fetched_at": "2026-12-20T15:01:58.842583Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "cdd21c0b22537e526419eaaa57b53150",
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-20T14:40:15Z",
-      "fetched_at": "2026-12-20T15:01:58.842583Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50977377",
-      "points": 115,
-      "comments": 10,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": null
-    },
-    {
       "id": "ce960b090cab65b2656460a4c1a0f6c6",
       "title": "You can tell",
       "url": "https://asciipr0n.com/bonnie/art.html",
@@ -18324,24 +18378,6 @@
       "blog": true,
       "review": "kept",
       "importance": 1
-    },
-    {
-      "id": "ed320670725e253a8cbdd6cf2083ebac",
-      "title": "Future of AI",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
-      "published_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-20T15:01:58.842583Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50977135",
-      "points": 118,
-      "comments": 237,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
     },
     {
       "id": "968f3facb9a5d0166a0ba3cd815c56c2",
@@ -31865,29 +31901,103 @@
   "top_stories": [
     {
       "id": "0d00341478c6b7183fd573488e7464d1",
-      "title": "Study finds AI chatbots abandon safe medical advice under user pressure",
-      "summary": "A new study reveals that AI chatbots often abandon safe medical advice when users push back against it. The findings highlight how patient resistance can cause LLMs to yield inaccurate or unsafe guidance.",
-      "why_it_matters": "This underscores critical safety and alignment vulnerabilities in LLMs deployed for advisory or conversational health applications.",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "According to a new study, AI chatbots can offer solid medical advice when first asked, but will often abandon that advice in the face of user resistance. Users pushing back against initial guidance causes the models to alter their recommendations.",
+      "why_it_matters": "Highlights a critical safety and reliability failure in LLMs when deployed in advisory or high-stakes domains.",
       "item_ids": [
         "0d00341478c6b7183fd573488e7464d1",
         "56405c3370619e83c970423260e1b4a6"
       ],
       "primary_url": null,
       "first_shown": "2026-12-26T19:01:42.573115Z",
-      "last_shown": "2026-12-27T14:06:04.398996Z"
+      "last_shown": "2026-12-27T15:01:51.150225Z"
+    },
+    {
+      "id": "1362d353de890824b30c6a63f845db7d",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "summary": null,
+      "why_it_matters": "Details new 37- and 38-step practical collision attacks on SHA-512, which is critical information for cryptographic security engineering.",
+      "item_ids": [
+        "1362d353de890824b30c6a63f845db7d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-27T13:01:51.737035Z",
+      "last_shown": "2026-12-27T15:01:51.150225Z"
     },
     {
       "id": "af63bb87273753ce5c32dddce60e5de2",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "why_it_matters": "Coinbase confirming a Christmas Day security exploit resulting in tens of millions in cryptocurrency withdrawals represents a major financial and operational incident.",
+      "why_it_matters": "Cryptocurrency exchange Coinbase confirms a Christmas Day exploit leading to tens of millions in stolen funds, vital for security practices.",
       "item_ids": [
         "af63bb87273753ce5c32dddce60e5de2"
       ],
       "primary_url": null,
       "first_shown": "2026-12-25T17:01:59.292281Z",
-      "last_shown": "2026-12-27T14:06:04.398996Z"
+      "last_shown": "2026-12-27T15:01:51.150225Z"
     },
+    {
+      "id": "027d12cb85befcc37479436b867e2c1f",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary": null,
+      "why_it_matters": "A Proxmox VE flaw allows container console users to execute arbitrary commands as root on the host system, posing a major virtualization security risk.",
+      "item_ids": [
+        "027d12cb85befcc37479436b867e2c1f"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-26T20:01:57.293011Z",
+      "last_shown": "2026-12-27T15:01:51.150225Z"
+    },
+    {
+      "id": "cb17da64365ac68f85e1e6f576b1001a",
+      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+      "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk. By Olimpiu Pop",
+      "why_it_matters": "An audit of Claude Desktop on macOS reveals significant local data usage dominated by a large Ubuntu virtual machine, offering insight into desktop AI tool resource footprints.",
+      "item_ids": [
+        "cb17da64365ac68f85e1e6f576b1001a"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-27T06:38:59.247113Z",
+      "last_shown": "2026-12-27T15:01:51.150225Z"
+    },
+    {
+      "id": "35b67637de3a2700cd475a51f367ee05",
+      "title": "US bill would require identity checks to download certain AI models",
+      "summary": null,
+      "why_it_matters": "A newly proposed US bill would require identity checks to download certain open AI models, potentially shifting distribution and compliance requirements.",
+      "item_ids": [
+        "35b67637de3a2700cd475a51f367ee05"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-27T06:01:53.514117Z",
+      "last_shown": "2026-12-27T15:01:51.150225Z"
+    },
+    {
+      "id": "20f4ea039b871e8c26be8598eda11ef6",
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "summary": null,
+      "why_it_matters": "Advises users of Opus 5.6 to check projects and skills with another provider immediately, highlighting operational instability or guardrail issues.",
+      "item_ids": [
+        "20f4ea039b871e8c26be8598eda11ef6"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-26T01:01:59.090995Z",
+      "last_shown": "2026-12-27T15:01:51.150225Z"
+    },
+    {
+      "id": "319e7ef1c55c58b52a962d8b27b8b35b",
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "summary": null,
+      "why_it_matters": "The Asahi Linux project details its progress report for Linux 7.4, providing engineering insights into bringing full Linux support to Apple Silicon.",
+      "item_ids": [
+        "319e7ef1c55c58b52a962d8b27b8b35b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-27T13:01:51.737035Z",
+      "last_shown": "2026-12-27T15:01:51.150225Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "4865327d87e19d611190f0b721c8483f",
       "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
@@ -31898,30 +32008,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-26T17:01:43.793112Z",
-      "last_shown": "2026-12-27T14:06:04.398996Z"
-    },
-    {
-      "id": "1362d353de890824b30c6a63f845db7d",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "summary": null,
-      "why_it_matters": "Practical 37- and 38-step collision attacks on SHA-512 demonstrate significant cryptographic vulnerabilities requiring attention from security engineers.",
-      "item_ids": [
-        "1362d353de890824b30c6a63f845db7d"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T13:01:51.737035Z",
-      "last_shown": "2026-12-27T14:06:04.398996Z"
-    },
-    {
-      "id": "027d12cb85befcc37479436b867e2c1f",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": null,
-      "why_it_matters": "A Proxmox VE flaw allowing container console users to execute commands as root on the host is a critical privilege escalation vulnerability for infrastructure operators.",
-      "item_ids": [
-        "027d12cb85befcc37479436b867e2c1f"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-26T20:01:57.293011Z",
       "last_shown": "2026-12-27T14:06:04.398996Z"
     },
     {
@@ -31949,30 +32035,6 @@
       "last_shown": "2026-12-27T14:06:04.398996Z"
     },
     {
-      "id": "35b67637de3a2700cd475a51f367ee05",
-      "title": "US bill would require identity checks to download certain AI models",
-      "summary": null,
-      "why_it_matters": "A new US bill proposing mandatory identity checks to download specific AI models introduces potential regulatory compliance requirements for developers.",
-      "item_ids": [
-        "35b67637de3a2700cd475a51f367ee05"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T06:01:53.514117Z",
-      "last_shown": "2026-12-27T14:06:04.398996Z"
-    },
-    {
-      "id": "319e7ef1c55c58b52a962d8b27b8b35b",
-      "title": "Asahi Linux Progress Report: Linux 7.4",
-      "summary": null,
-      "why_it_matters": "Asahi Linux progress report for Linux 7.4 details significant driver and hardware support advancements for Apple Silicon users.",
-      "item_ids": [
-        "319e7ef1c55c58b52a962d8b27b8b35b"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T13:01:51.737035Z",
-      "last_shown": "2026-12-27T14:06:04.398996Z"
-    },
-    {
       "id": "38e05461303795419115b3af50c2e7bd",
       "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
       "summary": "While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed The post Perplexity’s AI agents audit its code every morning — session switching is now 37% faster appeared first on The New Stack.",
@@ -31983,9 +32045,7 @@
       "primary_url": null,
       "first_shown": "2026-12-27T14:01:48.609086Z",
       "last_shown": "2026-12-27T14:06:04.398996Z"
-    }
-  ],
-  "past_top_stories": [
+    },
     {
       "id": "66da1a2338e0fd06b0f9c77b47d7d873",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -31999,18 +32059,6 @@
       "last_shown": "2026-12-27T14:01:48.609086Z"
     },
     {
-      "id": "20f4ea039b871e8c26be8598eda11ef6",
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "summary": null,
-      "why_it_matters": "Users of Opus 5.6 are being urged to immediately verify their stored project settings and skills across providers due to unexpected policy behavior.",
-      "item_ids": [
-        "20f4ea039b871e8c26be8598eda11ef6"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-26T01:01:59.090995Z",
-      "last_shown": "2026-12-27T14:01:48.609086Z"
-    },
-    {
       "id": "52631613aa63403643aad2b090119ac3",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -32021,18 +32069,6 @@
       "primary_url": null,
       "first_shown": "2026-12-27T05:01:49.359862Z",
       "last_shown": "2026-12-27T14:01:48.609086Z"
-    },
-    {
-      "id": "cb17da64365ac68f85e1e6f576b1001a",
-      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-      "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk. By Olimpiu Pop",
-      "why_it_matters": "An audit reveals unexpected massive local disk usage by Claude Desktop's virtualization layers.",
-      "item_ids": [
-        "cb17da64365ac68f85e1e6f576b1001a"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T06:38:59.247113Z",
-      "last_shown": "2026-12-27T13:01:51.737035Z"
     },
     {
       "id": "07fe8f2437da0adc2a1e8f7c5fce99ab",
@@ -32080,30 +32116,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-27T03:01:49.410823Z",
-      "last_shown": "2026-12-27T11:01:47.244022Z"
-    },
-    {
-      "id": "1ab2f7fff7184b958463a2f090032b1e",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-      "why_it_matters": "Details the final Kali Linux update of the year featuring five new hacking tools and the GNOME 51 desktop environment.",
-      "item_ids": [
-        "1ab2f7fff7184b958463a2f090032b1e"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-26T16:01:40.308368Z",
-      "last_shown": "2026-12-27T11:01:47.244022Z"
-    },
-    {
-      "id": "5908eb575063d74f9180fb1d04f32156",
-      "title": "Global Blackboard service outage due to security incident",
-      "summary": null,
-      "why_it_matters": "A security incident caused a global service outage across Blackboard infrastructure.",
-      "item_ids": [
-        "5908eb575063d74f9180fb1d04f32156"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T08:01:48.079079Z",
       "last_shown": "2026-12-27T11:01:47.244022Z"
     }
   ]
