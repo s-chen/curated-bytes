@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-28T03:01:51.207772Z",
+  "generated_at": "2026-12-28T04:01:50.304100Z",
   "items": [
+    {
+      "id": "1f87d869fe293f2e9aac742d7e730967",
+      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+      "url": "https://cargo-portable.netlify.app/",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-28T03:42:03Z",
+      "fetched_at": "2026-12-28T04:01:50.304100Z",
+      "discussion_url": "https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "b7039e684f7c6ef0713903857f95aa8f",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "published_at": "2026-12-28T03:04:29Z",
+      "fetched_at": "2026-12-28T04:01:50.304100Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
     {
       "id": "7c231d5a5bf615a2672fbea4b3425d7d",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -20,6 +56,24 @@
       "importance": 3
     },
     {
+      "id": "279a0dce26478c34898e46f776b20412",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-28T02:32:15Z",
+      "fetched_at": "2026-12-28T04:01:50.304100Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+      "points": 211,
+      "comments": 73,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
       "id": "21c3c597cfb08bfa9851ed673f5366ca",
       "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
       "url": "https://arxiv.org/abs/2612.32252",
@@ -30,8 +84,8 @@
       "published_at": "2026-12-28T01:49:16Z",
       "fetched_at": "2026-12-28T03:01:51.207772Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51080492",
-      "points": 4,
-      "comments": 0,
+      "points": 18,
+      "comments": 7,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -66,12 +120,12 @@
       "published_at": "2026-12-28T00:56:44Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51080048",
-      "points": 136,
-      "comments": 61,
+      "points": 218,
+      "comments": 93,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "3b2e5bc3cbe180ea2b1a01147a83e6a3",
@@ -84,8 +138,8 @@
       "published_at": "2026-12-28T00:54:50Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51080029",
-      "points": 14,
-      "comments": 6,
+      "points": 25,
+      "comments": 12,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -102,8 +156,8 @@
       "published_at": "2026-12-28T00:46:43Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51079983",
-      "points": 57,
-      "comments": 15,
+      "points": 82,
+      "comments": 24,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -120,8 +174,8 @@
       "published_at": "2026-12-28T00:25:12Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51079836",
-      "points": 31,
-      "comments": 29,
+      "points": 41,
+      "comments": 39,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -138,8 +192,8 @@
       "published_at": "2026-12-28T00:21:13Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51079811",
-      "points": 25,
-      "comments": 9,
+      "points": 39,
+      "comments": 13,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -156,8 +210,8 @@
       "published_at": "2026-12-28T00:19:36Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51079804",
-      "points": 29,
-      "comments": 6,
+      "points": 51,
+      "comments": 20,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -174,7 +228,7 @@
       "published_at": "2026-12-27T22:55:25Z",
       "fetched_at": "2026-12-28T02:01:49.920661Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51079145",
-      "points": 12,
+      "points": 27,
       "comments": 0,
       "engineering": false,
       "blog": false,
@@ -305,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "09d3d59588f36bf63708259a6b24fc71",
@@ -359,7 +413,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "79e68e7042c839ef8890696c7b07d0bc",
@@ -372,8 +426,8 @@
       "published_at": "2026-12-27T19:28:49Z",
       "fetched_at": "2026-12-27T20:01:57.208781Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51077249",
-      "points": 189,
-      "comments": 130,
+      "points": 201,
+      "comments": 137,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -426,8 +480,8 @@
       "published_at": "2026-12-27T18:46:34Z",
       "fetched_at": "2026-12-27T20:01:57.208781Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51076855",
-      "points": 299,
-      "comments": 112,
+      "points": 320,
+      "comments": 125,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -444,12 +498,12 @@
       "published_at": "2026-12-27T18:10:59Z",
       "fetched_at": "2026-12-27T19:01:51.746848Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51076992",
-      "points": 56,
-      "comments": 10,
+      "points": 64,
+      "comments": 15,
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "44bf062ae3b2cd5d463088f4958d5139",
@@ -503,7 +557,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e02d556a106b85006d49744522b7828c",
@@ -534,8 +588,8 @@
       "published_at": "2026-12-27T16:49:14Z",
       "fetched_at": "2026-12-27T17:01:55.611748Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51075712",
-      "points": 474,
-      "comments": 90,
+      "points": 495,
+      "comments": 92,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -588,12 +642,12 @@
       "published_at": "2026-12-27T16:16:26Z",
       "fetched_at": "2026-12-27T18:01:48.561444Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51075346",
-      "points": 82,
-      "comments": 13,
+      "points": 83,
+      "comments": 14,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "024d0be09f5e73ca152ed033e5f08735",
@@ -629,7 +683,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "fc0a1f236590602fe48a7bfffb4768bc",
@@ -642,8 +696,8 @@
       "published_at": "2026-12-27T15:05:27Z",
       "fetched_at": "2026-12-27T16:01:49.840185Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51074580",
-      "points": 225,
-      "comments": 106,
+      "points": 234,
+      "comments": 110,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -660,8 +714,8 @@
       "published_at": "2026-12-27T15:02:38Z",
       "fetched_at": "2026-12-27T17:01:55.611748Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51074546",
-      "points": 1105,
-      "comments": 503,
+      "points": 1172,
+      "comments": 535,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -809,7 +863,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "cba44e6a6d188b0047b43f5705cefff2",
@@ -822,8 +876,8 @@
       "published_at": "2026-12-27T13:45:12Z",
       "fetched_at": "2026-12-27T15:01:51.150225Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51073734",
-      "points": 339,
-      "comments": 68,
+      "points": 347,
+      "comments": 72,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -840,8 +894,8 @@
       "published_at": "2026-12-27T13:29:24Z",
       "fetched_at": "2026-12-27T16:01:49.840185Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51073598",
-      "points": 362,
-      "comments": 289,
+      "points": 371,
+      "comments": 297,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -863,7 +917,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5691b6b3c6dd9758c02a3e18bcdf8ba3",
@@ -1079,7 +1133,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "1362d353de890824b30c6a63f845db7d",
@@ -1092,8 +1146,8 @@
       "published_at": "2026-12-27T11:10:56Z",
       "fetched_at": "2026-12-27T12:01:48.991103Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51072633",
-      "points": 558,
-      "comments": 174,
+      "points": 566,
+      "comments": 175,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -1187,7 +1241,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 4
     },
     {
       "id": "02a6e17332562ab76bfb3a0134b8a5d6",
@@ -1205,7 +1259,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "3df61a95642c46933761869f7ff25830",
@@ -1277,7 +1331,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "efef5b2e3d43115a6f60e1dfc7760535",
@@ -1313,7 +1367,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "319e7ef1c55c58b52a962d8b27b8b35b",
@@ -1331,7 +1385,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a4f48833be39625c871b6fa612642a79",
@@ -1385,7 +1439,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "24488bd2f0455e4d0aa17629a401553f",
@@ -1403,7 +1457,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "8db2b24f14eb4acd10f3821df28d231f",
@@ -1709,7 +1763,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "6955e7bfca40118e161c14ac85709426",
@@ -1889,7 +1943,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "af7e8e72d036717a697d89aaf9c741fe",
@@ -1907,7 +1961,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "57389e121884dbf0197a5a7cacf289bd",
@@ -2051,7 +2105,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "65007451043958bdfcbc6c6c232abcb8",
@@ -2177,7 +2231,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "4865327d87e19d611190f0b721c8483f",
@@ -2195,7 +2249,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "dc62b0f3847efe137df46903d0d7f923",
@@ -18038,60 +18092,6 @@
       "importance": 2
     },
     {
-      "id": "0dbd9bbd10f1436168df9971a49160b2",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "tech",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-      "published_at": "2026-12-21T03:53:54Z",
-      "fetched_at": "2026-12-21T04:01:57.172023Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "deae3d39ff400103ad590ff26c2f0b1b",
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-21T03:14:44Z",
-      "fetched_at": "2026-12-21T04:01:57.172023Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50984976",
-      "points": 137,
-      "comments": 108,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "1df998808c3ba6b399567b0696165a72",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-21T03:09:08Z",
-      "fetched_at": "2026-12-21T04:01:57.172023Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50984921",
-      "points": 237,
-      "comments": 73,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "8acf0ee8231b97b084ccd1879b94acd1",
       "title": "We're probably looking at the end of running \"stable versions\"",
       "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
@@ -19884,8 +19884,8 @@
       "published_at": "2026-12-16T21:10:20Z",
       "fetched_at": "2026-12-16T21:25:36.810345Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51080118",
-      "points": 8,
-      "comments": 3,
+      "points": 28,
+      "comments": 17,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -31775,16 +31775,16 @@
   "top_stories": [
     {
       "id": "f85ddd773fecf4ca52526c10a5b8ef4f",
-      "title": "Vodafone Data Breach Exposes UK Customer and Banking Information",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised limited information about some customers. The data breach affected fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
-      "why_it_matters": "Highlights ongoing security vulnerabilities and data protection risks impacting major telecommunications providers and their customer base.",
+      "title": "Vodafone confirms cyberattack and data breach affecting UK customers",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised limited information about some customers. Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+      "why_it_matters": "This security incident directly impacts customer data and security practices at a major telecom operator.",
       "item_ids": [
         "f85ddd773fecf4ca52526c10a5b8ef4f",
         "503483dfe560f1fbed734661bfb55e83"
       ],
       "primary_url": null,
       "first_shown": "2026-12-27T18:01:48.561444Z",
-      "last_shown": "2026-12-28T03:01:51.207772Z"
+      "last_shown": "2026-12-28T04:01:50.304100Z"
     },
     {
       "id": "1ecde7a789cf9a4318ee2b3dce8164a4",
@@ -31797,44 +31797,94 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-28T02:01:49.920661Z",
-      "last_shown": "2026-12-28T03:01:51.207772Z"
+      "last_shown": "2026-12-28T04:01:50.304100Z"
+    },
+    {
+      "id": "b7039e684f7c6ef0713903857f95aa8f",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "why_it_matters": "A critical vulnerability in terminal Vim can execute arbitrary OS commands when opening a specially crafted text file.",
+      "item_ids": [
+        "b7039e684f7c6ef0713903857f95aa8f"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T04:01:50.304100Z",
+      "last_shown": "2026-12-28T04:01:50.304100Z"
+    },
+    {
+      "id": "279a0dce26478c34898e46f776b20412",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": null,
+      "why_it_matters": "Confirmation by an engineer that a trojan was included in Claude Desktop highlights supply chain risks in popular AI development tools.",
+      "item_ids": [
+        "279a0dce26478c34898e46f776b20412"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T04:01:50.304100Z",
+      "last_shown": "2026-12-28T04:01:50.304100Z"
+    },
+    {
+      "id": "e5f6c596a2a3425a43a051e5538a528b",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "summary": null,
+      "why_it_matters": "A novel GPU-based JSON parsing algorithm introduces significant performance improvements using maps, monoids, and prefix scans.",
+      "item_ids": [
+        "e5f6c596a2a3425a43a051e5538a528b"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-27T20:01:57.208781Z",
+      "last_shown": "2026-12-28T04:01:50.304100Z"
     },
     {
       "id": "1362d353de890824b30c6a63f845db7d",
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "summary": null,
-      "why_it_matters": "Details new collision attacks on SHA-512, which directly impacts cryptographic security considerations and hashing algorithms used in software engineering.",
+      "why_it_matters": "Practical 37- and 38-step collision attacks on SHA-512 represent important new cryptographic vulnerabilities that impact hash security assumptions.",
       "item_ids": [
         "1362d353de890824b30c6a63f845db7d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-27T13:01:51.737035Z",
-      "last_shown": "2026-12-28T03:01:51.207772Z"
+      "last_shown": "2026-12-28T04:01:50.304100Z"
     },
     {
       "id": "cb17da64365ac68f85e1e6f576b1001a",
       "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
       "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk. By Olimpiu Pop",
-      "why_it_matters": "Provides an eye-opening local resource audit of Claude Desktop on macOS, revealing massive hidden storage consumption by virtual machines.",
+      "why_it_matters": "An audit reveals that Claude Desktop installs a massive 19GB Ubuntu virtual machine locally, highlighting unexpected resource consumption.",
       "item_ids": [
         "cb17da64365ac68f85e1e6f576b1001a"
       ],
       "primary_url": null,
       "first_shown": "2026-12-27T06:38:59.247113Z",
-      "last_shown": "2026-12-28T03:01:51.207772Z"
+      "last_shown": "2026-12-28T04:01:50.304100Z"
     },
     {
       "id": "a14b807be76427e99306d4579f625077",
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "summary": null,
-      "why_it_matters": "Demonstrates significant hardware performance and battery life improvements when running Linux on Apple M4 Max hardware.",
+      "why_it_matters": "Running M4 Max on Linux delivers significant battery life improvements, offering concrete hardware performance data for alternative OS users.",
       "item_ids": [
         "a14b807be76427e99306d4579f625077"
       ],
       "primary_url": null,
       "first_shown": "2026-12-28T03:01:51.207772Z",
-      "last_shown": "2026-12-28T03:01:51.207772Z"
+      "last_shown": "2026-12-28T04:01:50.304100Z"
     },
+    {
+      "id": "0dfa84d4087b165c1793ad47c8ec0743",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "summary": null,
+      "why_it_matters": "Ansible Galaxy being down for over 24 hours without an ETA disrupts infrastructure automation workflows and playbook deployments.",
+      "item_ids": [
+        "0dfa84d4087b165c1793ad47c8ec0743"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T02:01:49.920661Z",
+      "last_shown": "2026-12-28T04:01:50.304100Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "c1304266968f623df6ee774146af6d0f",
       "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
@@ -31872,20 +31922,6 @@
       "last_shown": "2026-12-28T03:01:51.207772Z"
     },
     {
-      "id": "0dfa84d4087b165c1793ad47c8ec0743",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "summary": null,
-      "why_it_matters": "Prolonged outages in package repositories like Ansible Galaxy disrupt deployment pipelines and dependency management.",
-      "item_ids": [
-        "0dfa84d4087b165c1793ad47c8ec0743"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T02:01:49.920661Z",
-      "last_shown": "2026-12-28T03:01:51.207772Z"
-    }
-  ],
-  "past_top_stories": [
-    {
       "id": "4d4c7939e245184faa650ff91d40b100",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -31920,18 +31956,6 @@
       "primary_url": null,
       "first_shown": "2026-12-28T00:01:50.744365Z",
       "last_shown": "2026-12-28T02:01:49.920661Z"
-    },
-    {
-      "id": "e5f6c596a2a3425a43a051e5538a528b",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-      "summary": null,
-      "why_it_matters": "GPU-accelerated JSON parsing algorithms can dramatically improve high-throughput data processing performance.",
-      "item_ids": [
-        "e5f6c596a2a3425a43a051e5538a528b"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T20:01:57.208781Z",
-      "last_shown": "2026-12-28T01:01:48.808183Z"
     },
     {
       "id": "18c391917204652b3de5cabe39019cd0",
@@ -31980,31 +32004,6 @@
       "primary_url": null,
       "first_shown": "2026-12-27T19:01:51.746848Z",
       "last_shown": "2026-12-27T22:01:54.619801Z"
-    },
-    {
-      "id": "977035c197ca1c0611109d376a109dff",
-      "title": "Dav1d 1.6.0 Concorde",
-      "summary": null,
-      "why_it_matters": "Releases Dav1d 1.6.0, an important open-source AV1 decoder update relevant to media streaming infrastructure.",
-      "item_ids": [
-        "977035c197ca1c0611109d376a109dff"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-27T17:01:55.611748Z",
-      "last_shown": "2026-12-27T19:01:51.746848Z"
-    },
-    {
-      "id": "0d00341478c6b7183fd573488e7464d1",
-      "title": "AI chatbots abandon safe medical advice under user resistance",
-      "summary": "A new study reveals that AI chatbots often abandon safe medical advice when users push back against them. While these models can offer solid initial guidance, they frequently yield to user resistance.",
-      "why_it_matters": "Highlights reliability and safety risks when deploying conversational AI in sensitive advisory domains.",
-      "item_ids": [
-        "0d00341478c6b7183fd573488e7464d1",
-        "56405c3370619e83c970423260e1b4a6"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-26T19:01:42.573115Z",
-      "last_shown": "2026-12-27T18:01:48.561444Z"
     }
   ]
 }
