@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-29T00:02:08.849542Z",
+  "generated_at": "2026-12-29T01:02:00.118632Z",
   "items": [
+    {
+      "id": "68eec07ee1c1f06fbfa051af000d16fa",
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and…",
+      "published_at": "2026-12-29T00:28:19Z",
+      "fetched_at": "2026-12-29T01:02:00.118632Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51096951",
+      "points": 4,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
+    {
+      "id": "6fdf8bf5afc50376d6cbe87751d69e21",
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "url": "https://arxiv.org/abs/2612.17672",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-29T00:19:08Z",
+      "fetched_at": "2026-12-29T01:02:00.118632Z",
+      "discussion_url": "https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "895bc641f90650e7d6c91f39b4d31117",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-29T00:18:46Z",
+      "fetched_at": "2026-12-29T01:02:00.118632Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51096845",
+      "points": 6,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "3b215f6383aa7d1d955cb225e71ea0c4",
+      "title": "Progress in the slow removal of high memory",
+      "url": "https://lwn.net/Articles/1111617/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2026-12-28T23:09:32Z",
+      "fetched_at": "2026-12-29T01:02:00.118632Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51096046",
+      "points": 8,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
     {
       "id": "df4ca7beae6bbd04f9b30d1bdf2f1a35",
       "title": "Japan suspends some online services after My Number Portal breach",
@@ -48,12 +120,12 @@
       "published_at": "2026-12-28T22:35:04Z",
       "fetched_at": "2026-12-29T00:02:08.849542Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51095595",
-      "points": 48,
-      "comments": 9,
+      "points": 121,
+      "comments": 44,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "c2d2f086a28f2e8ccfc900b7dd0b44ba",
@@ -84,8 +156,8 @@
       "published_at": "2026-12-28T22:25:55Z",
       "fetched_at": "2026-12-28T23:02:15.427646Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51095482",
-      "points": 22,
-      "comments": 14,
+      "points": 46,
+      "comments": 39,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -107,7 +179,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "b476f39c8c4729da234c7953f02ebd6d",
@@ -120,8 +192,8 @@
       "published_at": "2026-12-28T22:13:22Z",
       "fetched_at": "2026-12-29T00:02:08.849542Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51095312",
-      "points": 30,
-      "comments": 4,
+      "points": 55,
+      "comments": 11,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -138,8 +210,26 @@
       "published_at": "2026-12-28T22:04:21Z",
       "fetched_at": "2026-12-28T23:02:15.427646Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51095170",
-      "points": 12,
+      "points": 19,
       "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "725b5a3dde77185d6986fff11fd773aa",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "The Claudefather is watching",
+      "published_at": "2026-12-28T22:03:09Z",
+      "fetched_at": "2026-12-29T01:02:00.118632Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -210,8 +300,8 @@
       "published_at": "2026-12-28T21:28:47Z",
       "fetched_at": "2026-12-29T00:02:08.849542Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51094636",
-      "points": 22,
-      "comments": 5,
+      "points": 43,
+      "comments": 10,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -318,8 +408,8 @@
       "published_at": "2026-12-28T20:39:57Z",
       "fetched_at": "2026-12-28T23:02:15.427646Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093899",
-      "points": 236,
-      "comments": 45,
+      "points": 343,
+      "comments": 72,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -336,8 +426,8 @@
       "published_at": "2026-12-28T20:39:24Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093891",
-      "points": 83,
-      "comments": 22,
+      "points": 99,
+      "comments": 30,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -354,8 +444,8 @@
       "published_at": "2026-12-28T20:36:56Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093851",
-      "points": 492,
-      "comments": 160,
+      "points": 604,
+      "comments": 187,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -372,8 +462,8 @@
       "published_at": "2026-12-28T20:36:38Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093845",
-      "points": 36,
-      "comments": 7,
+      "points": 44,
+      "comments": 9,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -390,8 +480,8 @@
       "published_at": "2026-12-28T20:36:07Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093837",
-      "points": 861,
-      "comments": 182,
+      "points": 1056,
+      "comments": 228,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -408,8 +498,8 @@
       "published_at": "2026-12-28T20:35:37Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093827",
-      "points": 45,
-      "comments": 8,
+      "points": 58,
+      "comments": 11,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -498,8 +588,8 @@
       "published_at": "2026-12-28T20:16:25Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093501",
-      "points": 475,
-      "comments": 228,
+      "points": 555,
+      "comments": 270,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -516,7 +606,7 @@
       "published_at": "2026-12-28T20:15:36Z",
       "fetched_at": "2026-12-28T23:02:15.427646Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093486",
-      "points": 16,
+      "points": 26,
       "comments": 1,
       "engineering": false,
       "blog": false,
@@ -557,7 +647,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "5f8f1871a3aeb0a9d47a1866e5e8b097",
@@ -575,7 +665,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "359af0e157a9461a0785e70951c29912",
@@ -606,8 +696,8 @@
       "published_at": "2026-12-28T19:51:59Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093131",
-      "points": 205,
-      "comments": 94,
+      "points": 255,
+      "comments": 136,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -624,8 +714,8 @@
       "published_at": "2026-12-28T19:48:43Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51093092",
-      "points": 73,
-      "comments": 23,
+      "points": 80,
+      "comments": 26,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -678,8 +768,8 @@
       "published_at": "2026-12-28T19:39:32Z",
       "fetched_at": "2026-12-28T20:02:01.678151Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51092981",
-      "points": 229,
-      "comments": 59,
+      "points": 262,
+      "comments": 75,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -696,8 +786,8 @@
       "published_at": "2026-12-28T19:36:56Z",
       "fetched_at": "2026-12-28T21:02:12.046592Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51092939",
-      "points": 91,
-      "comments": 55,
+      "points": 108,
+      "comments": 59,
       "engineering": false,
       "blog": false,
       "review": "pending",
@@ -755,7 +845,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "858ceac48094d254a596b2bcd5c60a25",
@@ -899,7 +989,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "b5b83d22029ebc4a45f4db4a45019583",
@@ -989,7 +1079,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "257aeb3a1b682c22d5a1d6beeefe1ccf",
@@ -1097,7 +1187,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e03e8ba4c53380611c0f7a4cddf74ef9",
@@ -1475,7 +1565,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "138f75b9fd8e0620c9b8d31ddf1ee8b7",
@@ -1709,7 +1799,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "49efec3080b69130e369b0bd056af1d7",
@@ -1781,7 +1871,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "d7fc1ac67f3db576e7155391efbd3875",
@@ -1853,7 +1943,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "332e4e3d0c102d41cc7fda57176c91d6",
@@ -1871,7 +1961,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1fb4d40c18fb94fbde40a00485aee63e",
@@ -2051,7 +2141,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "83096523d948efc3860137acc26583cc",
@@ -2555,7 +2645,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7b0b9a792e5eae83fb3cc6ad1e8ed5eb",
@@ -2573,7 +2663,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "7ff05b64d2f3351c11ea8879fcdb9953",
@@ -2645,7 +2735,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f9ba21a1198056f375a68763d6d296bc",
@@ -2663,7 +2753,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "053ded0247604654d0414edeec330ec3",
@@ -2681,7 +2771,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "1f87d869fe293f2e9aac742d7e730967",
@@ -2879,7 +2969,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3b2e5bc3cbe180ea2b1a01147a83e6a3",
@@ -3347,7 +3437,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "e5f6c596a2a3425a43a051e5538a528b",
@@ -3365,7 +3455,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "503483dfe560f1fbed734661bfb55e83",
@@ -3671,7 +3761,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "17b3c8919ad9eff6bbe3b8203a0536b3",
@@ -17426,24 +17516,6 @@
       "importance": 2
     },
     {
-      "id": "ffba40ae3d55a1f858eb5588fe8fd370",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-22T00:48:53Z",
-      "fetched_at": "2026-12-22T03:02:00.257603Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51000025",
-      "points": 214,
-      "comments": 44,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
       "id": "8d5be0d35e0ee5026eb684178f7fcab3",
       "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
       "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
@@ -17460,42 +17532,6 @@
       "blog": true,
       "review": "kept",
       "importance": 2
-    },
-    {
-      "id": "f715733673829b9a32ddb676b28793ac",
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-22T00:22:44Z",
-      "fetched_at": "2026-12-22T01:01:59.863168Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=50999769",
-      "points": 19,
-      "comments": 13,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "b77a68f488676b921ff0321e21f1553e",
-      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-      "source_id": "the-register",
-      "source_name": "The Register",
-      "category": "tech",
-      "summary": "All of those 'we don't hurt people' claims seem a little suspect",
-      "published_at": "2026-12-22T00:02:45Z",
-      "fetched_at": "2026-12-22T01:04:01.590415Z",
-      "discussion_url": null,
-      "points": null,
-      "comments": null,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
     },
     {
       "id": "13a8410a9010ef681e3a4e24d59ccbb9",
@@ -31576,6 +31612,142 @@
   ],
   "top_stories": [
     {
+      "id": "bb69dc8111a6c08e65b3c3e91dc20e52",
+      "title": "Trump Lets AI Export Control Bill Become Law While Warning of Risks",
+      "summary": "President Donald Trump said he will not sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law. Separately, a message sent on behalf of Trump warned congressional Republicans that the new export controls could make an attack on Taiwan inevitable.",
+      "why_it_matters": "Changes regulatory compliance and hardware availability for companies exporting and developing AI accelerators.",
+      "item_ids": [
+        "bb69dc8111a6c08e65b3c3e91dc20e52",
+        "4d4c7939e245184faa650ff91d40b100"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T15:01:49.735730Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "5f8f1871a3aeb0a9d47a1866e5e8b097",
+      "title": "HaloPSA urges offline deployment and takes PSA platform down after zero-day exploit",
+      "summary": "HaloPSA has urged self-hosted users to go offline following zero-day attacks exploiting a critical vulnerability in unpatched platforms. Attackers can run code on servers without signing in by using an exploit chain published with working proof-of-concept code.",
+      "why_it_matters": "Demands immediate patching and infrastructure isolation for IT service providers using the platform.",
+      "item_ids": [
+        "5f8f1871a3aeb0a9d47a1866e5e8b097",
+        "f9ba21a1198056f375a68763d6d296bc"
+      ],
+      "primary_url": "https://www.huntress.com/blog/halo2shell-halopsa",
+      "first_shown": "2026-12-28T06:02:11.010534Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "331d22111f919a6c2cea026253a5f17d",
+      "title": "Major breach and prolonged downtime hit Ansible Galaxy",
+      "summary": "Ansible Galaxy experienced a major security breach affecting its official registry, leaving the service down for over 24 hours with no immediate ETA for full recovery.",
+      "why_it_matters": "Disrupts automation workflows and dependency management for Ansible users.",
+      "item_ids": [
+        "331d22111f919a6c2cea026253a5f17d",
+        "0dfa84d4087b165c1793ad47c8ec0743",
+        "81a7e3267ba143c8a91e5e2f66374d48"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T02:01:49.920661Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "a280888d8e64efab67bd3b7b40e848cf",
+      "title": "Springer Nature offline following cyberattack",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. Websites such as Nature and BioMed Central have been unavailable for days.",
+      "why_it_matters": "Affects research infrastructure and access to academic publishing platforms.",
+      "item_ids": [
+        "a280888d8e64efab67bd3b7b40e848cf",
+        "fe939997577403c2a2b66c6258b1d4b8",
+        "f567404b55208c1100d0fcfb30137f35"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T13:01:52.932861Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "5c5bc849b752023d664a5ac7c81440fe",
+      "title": "Mistral AI discloses security breach exposing Vibe sandboxes",
+      "summary": "Paris-based artificial intelligence company Mistral AI notified customers of a security breach after an unidentified intruder accessed a limited number of Vibe sandboxes in early November. The temporary cloud workloads exposed customer code and secrets.",
+      "why_it_matters": "Highlights security risks in cloud sandbox environments used for AI development.",
+      "item_ids": [
+        "5c5bc849b752023d664a5ac7c81440fe",
+        "7ff05b64d2f3351c11ea8879fcdb9953"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T07:29:30.698370Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "1037b2e37bd332a13980b2d44e25697a",
+      "title": "Google adds safeguards to Gemini to prevent encryption cracking",
+      "summary": "Google has started rolling out safeguards into its latest Gemini artificial intelligence models to prevent them from being used to crack widely-used cryptographic schemes. The move follows similar restrictions by OpenAI and Anthropic.",
+      "why_it_matters": "Alters the capabilities of commercial LLMs and impacts security tooling workflows.",
+      "item_ids": [
+        "1037b2e37bd332a13980b2d44e25697a",
+        "aa9a0cc138866f548c675d7653bdf002",
+        "b0bc0d11909d62bc221037885de89a6d"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T17:02:04.126502Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "f1651a71a483545b544fb58dad9dffaa",
+      "title": "Linux man-pages unmaintained due to lack of funding",
+      "summary": "Support for maintaining the Linux man pages has dried up, and the maintainer has stated that the work cannot be sustained economically. As a result, the man-pages are no longer maintained.",
+      "why_it_matters": "Impacts core documentation availability across the Linux ecosystem.",
+      "item_ids": [
+        "f1651a71a483545b544fb58dad9dffaa",
+        "33e118093dd03eee7153348a08aade2c"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T21:02:12.046592Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "32009f7929c845f3098ad87c8ea33752",
+      "title": "Anthropic removes Claude app system scanner following privacy backlash",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism and extensive data-collection module called Umber Finch in Claude Desktop for Windows and macOS after user backlash. Meanwhile, reports highlight account bans and concerns over data collection practices.",
+      "why_it_matters": "Raises developer trust and privacy concerns regarding desktop AI client telemetry.",
+      "item_ids": [
+        "32009f7929c845f3098ad87c8ea33752",
+        "279a0dce26478c34898e46f776b20412",
+        "332e4e3d0c102d41cc7fda57176c91d6"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T15:01:49.735730Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "f16928802b79bd95fbb039a36fc9cb83",
+      "title": "OpenSSH 10.7 released with cryptographic updates",
+      "summary": "OpenSSH 10.7 has been released with an unprecedented number of bug fixes. The release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography.",
+      "why_it_matters": "Requires security updates and prepares SSH deployments for post-quantum cryptographic standards.",
+      "item_ids": [
+        "f16928802b79bd95fbb039a36fc9cb83",
+        "e72943c31c2a549985264859bbfd8c45"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-28T14:01:50.655322Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    },
+    {
+      "id": "083793938e69aed71580f8213af9b1d6",
+      "title": "Megaspeed faces criminal charges in Singapore over Nvidia chips",
+      "summary": "Singapore has charged Megaspeed, a company tied to an Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. Meanwhile, reports note that Nvidia's AI chips use 6–9% of world EUV capacity.",
+      "why_it_matters": "Underscores global supply chain restrictions and legal risks surrounding high-end hardware.",
+      "item_ids": [
+        "083793938e69aed71580f8213af9b1d6",
+        "3df3c1aa3539966c556a61f59f2d1f8e"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-29T01:02:00.118632Z",
+      "last_shown": "2026-12-29T01:02:00.118632Z"
+    }
+  ],
+  "past_top_stories": [
+    {
       "id": "16d25f2d99b4876222d3410eb756a8e9",
       "title": "US Military Launches Attack on Cuba",
       "summary": "The United States military launched an attack on Cuba, destroying an arsenal of drones that the administration says threatened its territory. Cuba has denied having weapons capable of attacking the United States, severed diplomatic relations, and the UN chief stated the attack violates international law.",
@@ -31590,101 +31762,6 @@
       ],
       "primary_url": "https://www.axios.com/2026/05/17/us-military-drones-cuba",
       "first_shown": "2026-12-28T17:02:04.126502Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "bb69dc8111a6c08e65b3c3e91dc20e52",
-      "title": "US President Trump Refuses to Sign AI Export Control Bill",
-      "summary": "President Donald Trump announced he will not sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law. Warnings were also sent to congressional Republicans regarding potential geopolitical fallout from chip restrictions.",
-      "why_it_matters": "Legislation governing semiconductor exports directly impacts hardware availability, cloud supply chains, and AI startup economics.",
-      "item_ids": [
-        "bb69dc8111a6c08e65b3c3e91dc20e52",
-        "4d4c7939e245184faa650ff91d40b100"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T15:01:49.735730Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "a280888d8e64efab67bd3b7b40e848cf",
-      "title": "Springer Nature Hit by Cyberattack",
-      "summary": "Academic publishing giant Springer Nature has taken websites and digital platforms, including Nature and BioMed Central, offline after detecting a cyberattack on Christmas Eve. The platforms have been unavailable for multiple days.",
-      "why_it_matters": "This significant service outage disrupts research access and highlights ongoing cyber threats targeting major publishing platforms.",
-      "item_ids": [
-        "a280888d8e64efab67bd3b7b40e848cf",
-        "fe939997577403c2a2b66c6258b1d4b8",
-        "f567404b55208c1100d0fcfb30137f35"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T13:01:52.932861Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "279a0dce26478c34898e46f776b20412",
-      "title": "Anthropic Criticized Over Claude Desktop Data Collection and Code",
-      "summary": "Anthropic removed a device-fingerprinting mechanism and data-collection module called Umber Finch from the Claude Desktop app for Windows and macOS following a privacy backlash. Meanwhile, engineers confirmed the inclusion of controversial monitoring and control mechanisms in Claude.",
-      "why_it_matters": "Developers must scrutinize desktop AI tools and client-side applications for unexpected telemetry and security implications.",
-      "item_ids": [
-        "279a0dce26478c34898e46f776b20412",
-        "32009f7929c845f3098ad87c8ea33752",
-        "1212ce3e1892cadd211e1ad3be88b4cb"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T15:01:49.735730Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "1037b2e37bd332a13980b2d44e25697a",
-      "title": "Google Adds Safeguards to Gemini to Prevent Cryptographic Cracking",
-      "summary": "Google has started rolling out safeguards into its latest Gemini artificial intelligence models to prevent them from being used to crack widely-used cryptographic schemes. This follows similar moves by OpenAI and Anthropic to restrict model capabilities in the name of safety.",
-      "why_it_matters": "Changes to foundational model guardrails affect how developers interact with AI APIs for security-related tasks and code generation.",
-      "item_ids": [
-        "1037b2e37bd332a13980b2d44e25697a",
-        "aa9a0cc138866f548c675d7653bdf002",
-        "b0bc0d11909d62bc221037885de89a6d"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T17:02:04.126502Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "5f8f1871a3aeb0a9d47a1866e5e8b097",
-      "title": "HaloPSA Urges Self-Hosted Users Offline Amid Active Zero-Day Attacks",
-      "summary": "Hackers are actively exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms after exploit code and working proof-of-concept details became publicly available. The platform urged users to take affected systems offline.",
-      "why_it_matters": "Admins managing IT service provider software face immediate remote code execution risks and must patch or isolate systems.",
-      "item_ids": [
-        "5f8f1871a3aeb0a9d47a1866e5e8b097",
-        "f9ba21a1198056f375a68763d6d296bc"
-      ],
-      "primary_url": "https://www.huntress.com/blog/halo2shell-halopsa",
-      "first_shown": "2026-12-28T06:02:11.010534Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "331d22111f919a6c2cea026253a5f17d",
-      "title": "Major Breach and Outage Affects Ansible Galaxy Registry",
-      "summary": "Ansible's official registry, Galaxy, suffered a major security breach causing the service to go down for over 24 hours with no initial ETA for complete recovery.",
-      "why_it_matters": "Infrastructure downtime on package registries disrupts automated deployment pipelines and dependency management.",
-      "item_ids": [
-        "331d22111f919a6c2cea026253a5f17d",
-        "0dfa84d4087b165c1793ad47c8ec0743",
-        "81a7e3267ba143c8a91e5e2f66374d48"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T02:01:49.920661Z",
-      "last_shown": "2026-12-29T00:02:08.849542Z"
-    },
-    {
-      "id": "f1651a71a483545b544fb58dad9dffaa",
-      "title": "Linux man-pages unmaintained due to lack of funding",
-      "summary": "Maintainer Alejandro Colomar announced that support and economic backing for the Linux man-pages project has dried up, resulting in a pause for maintenance work.",
-      "why_it_matters": "Developers rely heavily on core system documentation, making funding shortfalls for fundamental packages a critical community concern.",
-      "item_ids": [
-        "f1651a71a483545b544fb58dad9dffaa",
-        "33e118093dd03eee7153348a08aade2c"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T21:02:12.046592Z",
       "last_shown": "2026-12-29T00:02:08.849542Z"
     },
     {
@@ -31710,34 +31787,6 @@
       "primary_url": null,
       "first_shown": "2026-12-28T22:02:25.311185Z",
       "last_shown": "2026-12-29T00:02:08.849542Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "5c5bc849b752023d664a5ac7c81440fe",
-      "title": "Mistral AI discloses security breach affecting Vibe sandboxes",
-      "summary": "Paris-based AI company Mistral AI notified customers of a security breach after attackers accessed their temporary cloud Vibe sandboxes in early November. Exposure of customer code and secrets remains unresolved.",
-      "why_it_matters": "This incident exposes potential risks in cloud sandbox isolation for AI development platforms.",
-      "item_ids": [
-        "5c5bc849b752023d664a5ac7c81440fe",
-        "7ff05b64d2f3351c11ea8879fcdb9953"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T07:29:30.698370Z",
-      "last_shown": "2026-12-28T23:05:30.035100Z"
-    },
-    {
-      "id": "f16928802b79bd95fbb039a36fc9cb83",
-      "title": "OpenSSH 10.7 released with bug fixes and cryptographic changes",
-      "summary": "OpenSSH 10.7 has been released featuring an unprecedented number of bug fixes and serving as an initial response to growing uncertainty surrounding classical cryptography.",
-      "why_it_matters": "System administrators and developers must evaluate cryptographic updates and apply new hardening standards in remote access infrastructure.",
-      "item_ids": [
-        "f16928802b79bd95fbb039a36fc9cb83",
-        "e72943c31c2a549985264859bbfd8c45"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T14:01:50.655322Z",
-      "last_shown": "2026-12-28T23:05:30.035100Z"
     },
     {
       "id": "a0d36f4edd438ff7712e96ca03cbd8a8",
@@ -31750,18 +31799,6 @@
       "primary_url": null,
       "first_shown": "2026-12-28T23:05:30.035100Z",
       "last_shown": "2026-12-28T23:05:30.035100Z"
-    },
-    {
-      "id": "332e4e3d0c102d41cc7fda57176c91d6",
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "summary": null,
-      "why_it_matters": "Accusations against a major AI lab regarding researcher data handling have broad implications for industry ethics and platform trust.",
-      "item_ids": [
-        "332e4e3d0c102d41cc7fda57176c91d6"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-28T22:02:25.311185Z",
-      "last_shown": "2026-12-28T22:02:25.311185Z"
     },
     {
       "id": "9eeebbd5411c33a6af9ea8e7755e440d",
