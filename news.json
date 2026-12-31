@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-31T08:01:21.575288Z",
+  "generated_at": "2026-12-31T09:01:27.081136Z",
   "items": [
+    {
+      "id": "e1752da851304b0608a2ecf50f58e96f",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "published_at": "2026-12-31T08:51:31Z",
+      "fetched_at": "2026-12-31T09:01:27.081136Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
+    {
+      "id": "d7f0660afa5e04521e77ff56d1387160",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "published_at": "2026-12-31T08:48:35Z",
+      "fetched_at": "2026-12-31T09:01:27.081136Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "9cf17894e4145e6314afdc341dcbbea7",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "tech",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "published_at": "2026-12-31T08:34:19Z",
+      "fetched_at": "2026-12-31T09:01:27.081136Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "433501f096be86fddeb9ab5ac707d943",
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "source_id": "the-register",
+      "source_name": "The Register",
+      "category": "tech",
+      "summary": "Be wary when someone asks you to download an update over Telegram",
+      "published_at": "2026-12-31T08:30:00Z",
+      "fetched_at": "2026-12-31T09:01:27.081136Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 2
+    },
+    {
+      "id": "844530465aac49e89b92186715c546fe",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "tech",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "published_at": "2026-12-31T08:15:23Z",
+      "fetched_at": "2026-12-31T09:01:27.081136Z",
+      "discussion_url": null,
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 4
+    },
     {
       "id": "4798e6a33a6cbfae6eb3f0c31aeaf0b3",
       "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
@@ -34,8 +124,8 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "ae3c7894682a4111f72882b64364c83d",
@@ -53,7 +143,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "d84e2b4330ca757374a6b127b29fe8c9",
@@ -89,7 +179,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e2fd059707c3d254b80b13970d6b59a6",
@@ -106,8 +196,8 @@
       "comments": 46,
       "engineering": false,
       "blog": false,
-      "review": "pending",
-      "importance": null
+      "review": "kept",
+      "importance": 2
     },
     {
       "id": "fd96c1f289709bc02751c87a626c927a",
@@ -125,7 +215,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d9be0f30907e32595eb49727decb1652",
@@ -215,7 +305,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ab6a2764843fed9a16f3b8151bf9ef65",
@@ -233,7 +323,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "5134ccda29c2d344ee4d0b66c6175d94",
@@ -251,7 +341,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "ab6b0fe310b2a103c9fd2b1d420cf0bf",
@@ -305,7 +395,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "955dd1ae5ee9b702f2b2a5aff8372264",
@@ -323,7 +413,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "cfcbbb77da7a0d67ec1148171fe83d99",
@@ -359,7 +449,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f1ec8ac3ac5a76cda7138b3ad05f2ed1",
@@ -449,7 +539,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ba691206c2b277d2fc24318f14091df1",
@@ -485,7 +575,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "506b1178d2e0112c1bde0f3f9ecb2a87",
@@ -557,7 +647,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "7a2a04e219f36b49a534abd1583fc05b",
@@ -629,7 +719,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "4269cdc1110d35088053f6fcf0fc6e7f",
@@ -917,7 +1007,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "03ef0c75b9453193045c61d701c78acd",
@@ -935,7 +1025,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "551d94e5156eb747a55a038ac8fe4a0d",
@@ -1277,7 +1367,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "fdd594329222da8812327b698c422a96",
@@ -1349,7 +1439,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "97b37e127919ff9106f7ddccd88f5f0e",
@@ -1421,7 +1511,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c98586984796aac2b9dba00834d744ec",
@@ -1439,7 +1529,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "607c8b9a6c3e385cbb0e32e756748ea4",
@@ -1457,7 +1547,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "a83aa433c5523b697f45ce98e2d36df3",
@@ -1475,7 +1565,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f2b3a83bc2ad033d90136f5d19ce2117",
@@ -1493,7 +1583,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "f516b37d55fff2c9f26be76c8457047d",
@@ -1529,7 +1619,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "fb0b3f55155c75f4958141a3d8987a7f",
@@ -1583,7 +1673,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "cf7d877df05942f284465482fe3052c0",
@@ -1601,7 +1691,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "64aa5d49dac1fa60703518fe3e8df72d",
@@ -1673,7 +1763,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "d14b799cb76b0c78ca18d6e0f4957ff5",
@@ -1799,7 +1889,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "d304132308cc8efab6ef77ef79d20ba9",
@@ -1835,7 +1925,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "030c254cdb4bf8dc173b94f5c861d938",
@@ -1889,7 +1979,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2801703e3292f843a1392dca93c467a4",
@@ -1925,7 +2015,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "0f0077993c890076b03d1356e12a4b86",
@@ -1943,7 +2033,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a1ff05dbf6961db54b758b5950a16fb9",
@@ -1961,7 +2051,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "34da00c901e6ab7b8a43f504aba0f7b7",
@@ -2015,7 +2105,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "f781905914e437568b3cc602376b49bf",
@@ -2123,7 +2213,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "336b186b3d2345020ab1e574210e0a28",
@@ -2177,7 +2267,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7a1009b60cb3020cc3f89e0367496ee4",
@@ -2249,7 +2339,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "86f6d2c6d7daeddd9c7c3b261288b7cb",
@@ -2267,7 +2357,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "3ec746a2d3ec0c97940abba5f2411aab",
@@ -2483,7 +2573,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 3
     },
     {
       "id": "79577bb3204fcfc2aaa6afecea0e144b",
@@ -2573,7 +2663,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "86519908427bd0b5d396f9c15392927f",
@@ -2609,7 +2699,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "e71254ce6b4376825d8a48f36104a8dc",
@@ -2735,7 +2825,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "a03790c3e1dbf02b41d511069264110e",
@@ -2771,7 +2861,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "b51314343470ccdc90b125c71d62313d",
@@ -2807,7 +2897,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "80d99bdaddf9a4f0424e44944119f2cd",
@@ -2825,7 +2915,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6448e5727ad7c0d5a5db853f68ebe62f",
@@ -2861,7 +2951,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "5fc6fb6e606eb0166cfb1486431fd73a",
@@ -2897,7 +2987,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 5
+      "importance": 4
     },
     {
       "id": "19fd118ef37cea92bc781976c751af76",
@@ -2951,7 +3041,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "3f7f658f4486fc26cfce4936175878a3",
@@ -2969,7 +3059,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "a5a92ecde38079943bae1565d67cc62a",
@@ -15968,24 +16058,6 @@
       "importance": 4
     },
     {
-      "id": "3be32726f7cdfab7c205af7c1fca39ab",
-      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
-      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-24T08:26:30Z",
-      "fetched_at": "2026-12-24T10:01:57.509967Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51034855",
-      "points": 47,
-      "comments": 5,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
       "id": "d226cacc887c5caaac8dff9b69f2c079",
       "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
       "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
@@ -16000,24 +16072,6 @@
       "comments": null,
       "engineering": false,
       "blog": true,
-      "review": "kept",
-      "importance": 3
-    },
-    {
-      "id": "434dc6ddb15d77032eba22786ed7df41",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-24T08:12:25Z",
-      "fetched_at": "2026-12-24T10:01:57.509967Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51034783",
-      "points": 215,
-      "comments": 76,
-      "engineering": false,
-      "blog": false,
       "review": "kept",
       "importance": 3
     },
@@ -30965,24 +31019,24 @@
   "top_stories": [
     {
       "id": "447842e9c31ce66710b0f184941165bd",
-      "title": "NIST and NSA Issue Warnings on Cryptographic Algorithms After AI Discoveries",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, disallowing their use for new digital signatures. The U.S. government warned that mathematical discoveries made by AI labs put widely used encryption algorithms at risk.",
-      "why_it_matters": "This requires engineers to transition away from deprecated cryptographic algorithms to secure their systems against emerging threats.",
+      "title": "US Agencies Deprecate Key Cryptographic Systems Over AI Findings",
+      "summary": "The National Institute of Standards and Technology and other US agencies have deprecated widely used algorithms including P-256, Ed25519, ECC, DSA, and Diffie-Hellman. The guidance warns that recent mathematical discoveries by AI research labs pose risks to these encryption and digital signature systems.",
+      "why_it_matters": "Software engineers must audit their cryptographic implementations and prepare migrations away from P-256 and Ed25519 to post-quantum alternatives.",
       "item_ids": [
         "447842e9c31ce66710b0f184941165bd",
         "49c1761fc65471c8fdc125eb8b833db8",
-        "b2709515cc14bd5ba5db917dbac1ba9e",
-        "e5876d72c986c36986e1e5a44047f584"
+        "e5876d72c986c36986e1e5a44047f584",
+        "b2709515cc14bd5ba5db917dbac1ba9e"
       ],
       "primary_url": null,
       "first_shown": "2026-12-31T02:01:21.011108Z",
-      "last_shown": "2026-12-31T08:01:21.575288Z"
+      "last_shown": "2026-12-31T09:01:27.081136Z"
     },
     {
       "id": "faf6d908292ab3e389def097edcf9ca6",
-      "title": "FBI Investigates Cyberattack on Google Involving Gemini AI Code",
-      "summary": "The FBI is investigating a cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Google stated that the Gemini code was stolen but has not specified whether model weights were compromised.",
-      "why_it_matters": "This security breach highlights potential vulnerabilities in proprietary AI infrastructure and asset protection.",
+      "title": "FBI Probes Cyberattack and Code Theft Targeting Google Gemini AI",
+      "summary": "Google disclosed that an attacker stole code from two recently released Gemini AI models during a cyberattack. The FBI is investigating the breach, while Google has not clarified whether the underlying model weights were also compromised.",
+      "why_it_matters": "The incident demonstrates active threats against frontier AI developers and raises security concerns regarding proprietary model code theft.",
       "item_ids": [
         "faf6d908292ab3e389def097edcf9ca6",
         "bf88307c8f8caa44e78e5af8409f3dc6",
@@ -30990,34 +31044,107 @@
       ],
       "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
       "first_shown": "2026-12-29T17:01:37.831634Z",
-      "last_shown": "2026-12-31T08:01:21.575288Z"
+      "last_shown": "2026-12-31T09:01:27.081136Z"
     },
     {
-      "id": "c9b34351c5439b20efced6c28c792cd6",
-      "title": "26-Year-Old GNU C Library Flaw Grants Unprivileged Root Access",
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library allows unprivileged local attackers to gain root access on default installations of major Linux distributions. The security bug affects default configurations widely.",
-      "why_it_matters": "Systems administrators and engineers must immediately patch glibc to prevent local attackers from acquiring root privileges.",
+      "id": "e71254ce6b4376825d8a48f36104a8dc",
+      "title": "Apache Software Foundation Discloses Breach via Demo Instance",
+      "summary": "The Apache Software Foundation disclosed that attackers breached its internal systems and backups during an early December security incident. The intruders gained access and exposed stored credentials through a public Syncope demonstration environment.",
+      "why_it_matters": "Developers and organizations using ASF infrastructure should review potential credential exposures and watch for security advisories.",
       "item_ids": [
-        "c9b34351c5439b20efced6c28c792cd6",
+        "e71254ce6b4376825d8a48f36104a8dc",
+        "129c32d6237f3e361d163b8153161dd3"
+      ],
+      "primary_url": "https://infra.apache.org/blog/security-notice-2026.html",
+      "first_shown": "2026-12-30T04:01:53.249714Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
+    },
+    {
+      "id": "1bfc70b1489ed96c6f550dad4fd5fd2c",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "why_it_matters": "Engineers and system administrators must patch glibc immediately to prevent local users from escalating privileges to root on Linux distributions.",
+      "item_ids": [
         "1bfc70b1489ed96c6f550dad4fd5fd2c"
       ],
       "primary_url": null,
       "first_shown": "2026-12-29T23:01:34.985797Z",
-      "last_shown": "2026-12-31T08:01:21.575288Z"
+      "last_shown": "2026-12-31T09:01:27.081136Z"
     },
     {
-      "id": "129c32d6237f3e361d163b8153161dd3",
-      "title": "Apache Software Foundation Discloses Security Breach and Credential Access",
-      "summary": "The Apache Software Foundation disclosed a security breach after attackers gained access to internal systems, backups, and credentials in early December. An intruder gained access via a public Syncope demo.",
-      "why_it_matters": "Engineers relying on Apache infrastructure must rotate compromised credentials and review security controls.",
+      "id": "f4edbecd427593d3d1e6935b372352a2",
+      "title": "Ladybird is now available for Windows",
+      "summary": null,
+      "why_it_matters": "Developers testing alternative web rendering engines now have native access to Ladybird on Windows.",
       "item_ids": [
-        "129c32d6237f3e361d163b8153161dd3",
-        "e71254ce6b4376825d8a48f36104a8dc"
+        "f4edbecd427593d3d1e6935b372352a2"
       ],
-      "primary_url": "https://infra.apache.org/blog/security-notice-2026.html",
-      "first_shown": "2026-12-30T04:01:53.249714Z",
-      "last_shown": "2026-12-31T08:01:21.575288Z"
+      "primary_url": null,
+      "first_shown": "2026-12-30T19:01:34.814289Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
     },
+    {
+      "id": "844530465aac49e89b92186715c546fe",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "why_it_matters": "Developers using Vim must update their installations to avoid arbitrary command execution triggered by opening crafted text files.",
+      "item_ids": [
+        "844530465aac49e89b92186715c546fe"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-31T09:01:27.081136Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
+    },
+    {
+      "id": "6e43c63986d24f1f1ee5b38fdb6de25f",
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "summary": null,
+      "why_it_matters": "Software engineers relying on IBM employment visa sponsorships face sudden deadlines to relocate or leave the company.",
+      "item_ids": [
+        "6e43c63986d24f1f1ee5b38fdb6de25f"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-30T23:01:23.570131Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
+    },
+    {
+      "id": "e1752da851304b0608a2ecf50f58e96f",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "why_it_matters": "Indicates active, coordinated threat campaigns targeting the internal environments of frontier AI labs like Anthropic.",
+      "item_ids": [
+        "e1752da851304b0608a2ecf50f58e96f"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-31T09:01:27.081136Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
+    },
+    {
+      "id": "f2b3a83bc2ad033d90136f5d19ce2117",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "why_it_matters": "Network administrators must patch UniFi OS hardware to block critical authentication bypass flaws.",
+      "item_ids": [
+        "f2b3a83bc2ad033d90136f5d19ce2117"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-30T18:01:24.646912Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
+    },
+    {
+      "id": "d7f0660afa5e04521e77ff56d1387160",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "why_it_matters": "Security engineers must prioritize remediation for active exploits against Trellix HX, VMware vCenter, and PaperCut.",
+      "item_ids": [
+        "d7f0660afa5e04521e77ff56d1387160"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-31T09:01:27.081136Z",
+      "last_shown": "2026-12-31T09:01:27.081136Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "ae3c7894682a4111f72882b64364c83d",
       "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
@@ -31067,18 +31194,6 @@
       "last_shown": "2026-12-31T08:01:21.575288Z"
     },
     {
-      "id": "f4edbecd427593d3d1e6935b372352a2",
-      "title": "Ladybird is now available for Windows",
-      "summary": null,
-      "why_it_matters": "The independent browser project Ladybird has expanded platform support to Windows.",
-      "item_ids": [
-        "f4edbecd427593d3d1e6935b372352a2"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-30T19:01:34.814289Z",
-      "last_shown": "2026-12-31T08:01:21.575288Z"
-    },
-    {
       "id": "c98586984796aac2b9dba00834d744ec",
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
       "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
@@ -31089,20 +31204,6 @@
       "primary_url": null,
       "first_shown": "2026-12-30T19:56:19.604402Z",
       "last_shown": "2026-12-31T08:01:21.575288Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "6e43c63986d24f1f1ee5b38fdb6de25f",
-      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-      "summary": null,
-      "why_it_matters": "Significant workforce changes at a major enterprise tech company impact relocation policies and employment terms.",
-      "item_ids": [
-        "6e43c63986d24f1f1ee5b38fdb6de25f"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-30T23:01:23.570131Z",
-      "last_shown": "2026-12-31T07:27:53.870172Z"
     },
     {
       "id": "eb2224f2029c6dcb530b1932987b81af",
@@ -31114,18 +31215,6 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-31T07:27:53.870172Z",
-      "last_shown": "2026-12-31T07:27:53.870172Z"
-    },
-    {
-      "id": "f2b3a83bc2ad033d90136f5d19ce2117",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
-      "why_it_matters": "Critical authentication bypass flaws in networking hardware require urgent firmware updates to prevent exposure.",
-      "item_ids": [
-        "f2b3a83bc2ad033d90136f5d19ce2117"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-30T18:01:24.646912Z",
       "last_shown": "2026-12-31T07:27:53.870172Z"
     },
     {
@@ -31175,42 +31264,6 @@
       "primary_url": null,
       "first_shown": "2026-12-31T06:01:20.596939Z",
       "last_shown": "2026-12-31T06:01:20.596939Z"
-    },
-    {
-      "id": "2295aee48a443507d6647a597715d392",
-      "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
-      "summary": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features are removed or missing. A December benchmark showed mixed results. By Daniel Curtis",
-      "why_it_matters": "Parcel 3 alpha brings a complete Rust rewrite as a native binary, offering drastic performance improvements for frontend web builds.",
-      "item_ids": [
-        "2295aee48a443507d6647a597715d392"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-30T09:01:25.242476Z",
-      "last_shown": "2026-12-31T06:01:20.596939Z"
-    },
-    {
-      "id": "bf741f88f304a7c4ad81a10965c76dab",
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "summary": null,
-      "why_it_matters": "Withings reversed its decision to ban GrapheneOS following public and user pressure, marking a win for privacy-focused mobile device users.",
-      "item_ids": [
-        "bf741f88f304a7c4ad81a10965c76dab"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-30T23:01:23.570131Z",
-      "last_shown": "2026-12-31T06:01:20.596939Z"
-    },
-    {
-      "id": "607c8b9a6c3e385cbb0e32e756748ea4",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "why_it_matters": "Mass exploitation of a critical Citrix NetScaler authentication bypass vulnerability highlights active threats against enterprise endpoints.",
-      "item_ids": [
-        "607c8b9a6c3e385cbb0e32e756748ea4"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-30T18:01:24.646912Z",
-      "last_shown": "2026-12-31T05:01:22.896198Z"
     }
   ]
 }
