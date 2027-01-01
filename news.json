@@ -1,6 +1,42 @@
 {
-  "generated_at": "2027-01-01T19:01:36.968963Z",
+  "generated_at": "2027-01-01T20:01:35.616156Z",
   "items": [
+    {
+      "id": "5802b7cd957a129c239291590a8a7e85",
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "url": "https://news.ycombinator.com/item?id=51150910",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": "I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a…",
+      "published_at": "2027-01-01T19:22:16Z",
+      "fetched_at": "2027-01-01T20:01:35.616156Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51150910",
+      "points": 23,
+      "comments": 2,
+      "engineering": false,
+      "blog": false,
+      "review": "kept",
+      "importance": 3
+    },
+    {
+      "id": "d644cbbce81135f8dab0d4a950ce263c",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source_id": "ars-technica",
+      "source_name": "Ars Technica",
+      "category": "tech",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "published_at": "2027-01-01T19:01:50Z",
+      "fetched_at": "2027-01-01T20:01:35.616156Z",
+      "discussion_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/#comments",
+      "points": null,
+      "comments": null,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
+    },
     {
       "id": "ddcea6084cefb1093fa5ae640f010792",
       "title": "Lisp interpreter in SQL",
@@ -30,12 +66,12 @@
       "published_at": "2027-01-01T18:48:35Z",
       "fetched_at": "2027-01-01T19:01:36.968963Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51150413",
-      "points": 10,
-      "comments": 1,
+      "points": 91,
+      "comments": 20,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "9b210abefe04103de56c02a9270172c0",
@@ -48,12 +84,12 @@
       "published_at": "2027-01-01T18:32:25Z",
       "fetched_at": "2027-01-01T19:01:36.968963Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51150192",
-      "points": 11,
-      "comments": 0,
+      "points": 140,
+      "comments": 26,
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "e2403cbdddc757e771dbe0539cc8b394",
@@ -138,8 +174,8 @@
       "published_at": "2027-01-01T17:37:41Z",
       "fetched_at": "2027-01-01T19:01:36.968963Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51149357",
-      "points": 28,
-      "comments": 6,
+      "points": 103,
+      "comments": 23,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -174,8 +210,8 @@
       "published_at": "2027-01-01T17:06:58Z",
       "fetched_at": "2027-01-01T18:01:35.635260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51148915",
-      "points": 207,
-      "comments": 71,
+      "points": 310,
+      "comments": 108,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -192,8 +228,8 @@
       "published_at": "2027-01-01T17:06:39Z",
       "fetched_at": "2027-01-01T18:01:35.635260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51148908",
-      "points": 27,
-      "comments": 17,
+      "points": 42,
+      "comments": 23,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -282,8 +318,8 @@
       "published_at": "2027-01-01T16:38:30Z",
       "fetched_at": "2027-01-01T18:01:35.635260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51148557",
-      "points": 91,
-      "comments": 25,
+      "points": 138,
+      "comments": 39,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -300,8 +336,8 @@
       "published_at": "2027-01-01T16:32:13Z",
       "fetched_at": "2027-01-01T17:01:35.653815Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51148479",
-      "points": 93,
-      "comments": 19,
+      "points": 132,
+      "comments": 23,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -323,7 +359,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "6a69f8717ea70e739e60e7f6ff55c495",
@@ -354,8 +390,8 @@
       "published_at": "2027-01-01T16:24:32Z",
       "fetched_at": "2027-01-01T18:01:35.635260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51148392",
-      "points": 41,
-      "comments": 18,
+      "points": 68,
+      "comments": 77,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -426,8 +462,8 @@
       "published_at": "2027-01-01T15:43:02Z",
       "fetched_at": "2027-01-01T17:01:35.653815Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51147917",
-      "points": 156,
-      "comments": 166,
+      "points": 221,
+      "comments": 241,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -444,12 +480,30 @@
       "published_at": "2027-01-01T15:42:20Z",
       "fetched_at": "2027-01-01T17:01:35.653815Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51147905",
-      "points": 166,
-      "comments": 117,
+      "points": 186,
+      "comments": 127,
       "engineering": false,
       "blog": false,
       "review": "kept",
       "importance": 3
+    },
+    {
+      "id": "3e777e2d49f13f0690694e80f05ac205",
+      "title": "Italian Radio 1983: A Technical Discussion",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "source_id": "hacker-news",
+      "source_name": "Hacker News",
+      "category": "tech",
+      "summary": null,
+      "published_at": "2027-01-01T15:42:15Z",
+      "fetched_at": "2027-01-01T20:01:35.616156Z",
+      "discussion_url": "https://news.ycombinator.com/item?id=51147904",
+      "points": 8,
+      "comments": 0,
+      "engineering": false,
+      "blog": false,
+      "review": "pending",
+      "importance": null
     },
     {
       "id": "a350f581b0464518d0de92a1806927cc",
@@ -462,8 +516,8 @@
       "published_at": "2027-01-01T15:29:57Z",
       "fetched_at": "2027-01-01T18:01:35.635260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51147777",
-      "points": 43,
-      "comments": 4,
+      "points": 63,
+      "comments": 5,
       "engineering": false,
       "blog": false,
       "review": "excluded",
@@ -485,7 +539,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "ad257bb239b761a52fdc785d2bbad9ad",
@@ -503,7 +557,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c810805a4bf13a5fde28e17931e2c865",
@@ -516,8 +570,8 @@
       "published_at": "2027-01-01T15:09:29Z",
       "fetched_at": "2027-01-01T16:01:35.109761Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51147592",
-      "points": 106,
-      "comments": 24,
+      "points": 132,
+      "comments": 26,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -534,8 +588,8 @@
       "published_at": "2027-01-01T15:04:49Z",
       "fetched_at": "2027-01-01T16:01:35.109761Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51147543",
-      "points": 335,
-      "comments": 262,
+      "points": 366,
+      "comments": 308,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -570,8 +624,8 @@
       "published_at": "2027-01-01T14:13:39Z",
       "fetched_at": "2027-01-01T15:01:35.595793Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51148099",
-      "points": 63,
-      "comments": 28,
+      "points": 73,
+      "comments": 38,
       "engineering": false,
       "blog": true,
       "review": "kept",
@@ -647,7 +701,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 1
+      "importance": 2
     },
     {
       "id": "1704c5dab4228c878cc249a422d40f21",
@@ -678,8 +732,8 @@
       "published_at": "2027-01-01T13:04:49Z",
       "fetched_at": "2027-01-01T18:01:35.635260Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51146328",
-      "points": 126,
-      "comments": 268,
+      "points": 186,
+      "comments": 422,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -768,8 +822,8 @@
       "published_at": "2027-01-01T12:46:10Z",
       "fetched_at": "2027-01-01T14:01:34.249091Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51146184",
-      "points": 638,
-      "comments": 136,
+      "points": 703,
+      "comments": 147,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -786,8 +840,8 @@
       "published_at": "2027-01-01T12:23:28Z",
       "fetched_at": "2027-01-01T14:01:34.249091Z",
       "discussion_url": "https://news.ycombinator.com/item?id=51146010",
-      "points": 100,
-      "comments": 21,
+      "points": 103,
+      "comments": 22,
       "engineering": false,
       "blog": false,
       "review": "kept",
@@ -1061,7 +1115,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "fe27b8b7f6c419c9ce7d8441f1a52d8d",
@@ -1115,7 +1169,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "e25e053c7e2649a14f0956f7c2ddd604",
@@ -1835,7 +1889,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "76ed2d665627c217a06cfbd3fb3418cf",
@@ -1997,7 +2051,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "d1e01d9ca8a0de48725f81a0dcefa38b",
@@ -2087,7 +2141,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "efb3cc5a396d7352c8d6b4abfc3ff2a1",
@@ -2123,7 +2177,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "94962e2bcfa5a39e92ea99c6f5578c91",
@@ -2231,7 +2285,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "551d4a77ffc9bdc509db6dc661aa1fed",
@@ -2339,7 +2393,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 4
+      "importance": 5
     },
     {
       "id": "6e51d9fcc6d137b7f86097651094a273",
@@ -2357,7 +2411,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "cd61f6b8d733790144ece0039959618c",
@@ -2519,7 +2573,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "f2d6a67bfb54a5834ccd5ea2de2c8f03",
@@ -2987,7 +3041,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "61e240073990ba40bef04a1bbe33f4e7",
@@ -3077,7 +3131,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "627e6df04c4d339e358fd19e5de8a2de",
@@ -3311,7 +3365,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "dd2e91bfae1e41703a7fac29837706cd",
@@ -3365,7 +3419,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "b05aabba259c6a56e6cf1fe53e920172",
@@ -3383,7 +3437,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "82dc1506448f77f3189151beb079f254",
@@ -3419,7 +3473,7 @@
       "engineering": false,
       "blog": true,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "644c4c3116cb7c53c20dd902e2a55d06",
@@ -3527,7 +3581,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 3
+      "importance": 4
     },
     {
       "id": "c2bb472e8c0b924b7a9938992f55d319",
@@ -3563,7 +3617,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "22095313f7dff763bc7567b46e2259d6",
@@ -3905,7 +3959,7 @@
       "engineering": false,
       "blog": false,
       "review": "kept",
-      "importance": 2
+      "importance": 3
     },
     {
       "id": "2e12336b25f2268e98ff3bbaad90cb8c",
@@ -16775,96 +16829,6 @@
       "engineering": false,
       "blog": false,
       "review": "excluded",
-      "importance": 3
-    },
-    {
-      "id": "84cdf85efc9ef0190898464ce0b8d828",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-25T19:58:31Z",
-      "fetched_at": "2026-12-25T21:01:56.027314Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51053188",
-      "points": 412,
-      "comments": 263,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 4
-    },
-    {
-      "id": "9e287977d9137956bf14482ef975c12b",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel…",
-      "published_at": "2026-12-25T19:53:20Z",
-      "fetched_at": "2026-12-25T23:01:59.613242Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51053147",
-      "points": 514,
-      "comments": 759,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "615f7ee875e6718561d83db459f791d8",
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-25T19:50:33Z",
-      "fetched_at": "2026-12-25T21:01:56.027314Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51053113",
-      "points": 162,
-      "comments": 43,
-      "engineering": false,
-      "blog": false,
-      "review": "excluded",
-      "importance": null
-    },
-    {
-      "id": "4da8fce1a8786a4e07694fec8c7b2b91",
-      "title": "Dune: The Worm Turns",
-      "url": "https://www.oreilly.com/tim/herbert/ch07.html",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-25T19:43:09Z",
-      "fetched_at": "2026-12-25T21:01:56.027314Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51053047",
-      "points": 11,
-      "comments": 1,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
-      "importance": 2
-    },
-    {
-      "id": "8cad476332069326b480c02b81a9271b",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "source_id": "hacker-news",
-      "source_name": "Hacker News",
-      "category": "tech",
-      "summary": null,
-      "published_at": "2026-12-25T19:15:02Z",
-      "fetched_at": "2026-12-25T21:01:56.027314Z",
-      "discussion_url": "https://news.ycombinator.com/item?id=51052794",
-      "points": 143,
-      "comments": 78,
-      "engineering": false,
-      "blog": false,
-      "review": "kept",
       "importance": 3
     },
     {
@@ -32224,10 +32188,24 @@
   ],
   "top_stories": [
     {
+      "id": "5298cbdfe27d4b96679bb4dc9feadb86",
+      "title": "New AI Models Released: Grok 5 and River-1-Base",
+      "summary": "SpaceX and River AI have released new large-scale models, including Grok 5 and the 2.66T-parameter open-weight model River-1-Base. Both labs rushed out their releases at the end of the year.",
+      "why_it_matters": "These major model releases shift available capabilities for developers working with large language models and foundational AI infrastructure.",
+      "item_ids": [
+        "5298cbdfe27d4b96679bb4dc9feadb86",
+        "d1e01d9ca8a0de48725f81a0dcefa38b",
+        "dffbcd69ed014293aa7db3f14ddaf52a"
+      ],
+      "primary_url": null,
+      "first_shown": "2027-01-01T03:01:37.274333Z",
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    },
+    {
       "id": "437c1285432ed38edb0ff9583404fb29",
-      "title": "Anthropic admits sending Claude chat titles to Sift",
-      "summary": "Anthropic confirmed that it unintentionally transmitted chat, project, and artifact titles to the fraud prevention platform Sift for over two years. The data transmission occurred prior to the removal of a fingerprinting module.",
-      "why_it_matters": "This incident highlights a major privacy lapse where user conversations and project metadata were shared with a third party without explicit user awareness.",
+      "title": "Anthropic Unintentionally Shared Claude Chat Titles with Sift",
+      "summary": "Anthropic has confirmed that it unintentionally transmitted chat, project, and artifact titles to the third-party fraud prevention platform Sift for more than two years. The data transmission occurred prior to the removal of a fingerprinting module.",
+      "why_it_matters": "This privacy incident exposes user data sharing practices with third-party tracking services, raising security and compliance concerns for developers relying on the platform.",
       "item_ids": [
         "437c1285432ed38edb0ff9583404fb29",
         "521b6952a348880edc38a9d84888993e",
@@ -32235,70 +32213,108 @@
       ],
       "primary_url": null,
       "first_shown": "2026-12-31T19:01:21.692371Z",
-      "last_shown": "2027-01-01T19:01:36.968963Z"
+      "last_shown": "2027-01-01T20:01:35.616156Z"
     },
     {
-      "id": "729038860a2558d82e10c06591b8c0df",
-      "title": "Google doubles Gemini Flash API pricing",
-      "summary": "Google is doubling the API prices for Gemini 3.8 Flash and 3.6 Flash starting January 1. Input token prices will increase from $0.75 to $1.50.",
-      "why_it_matters": "Higher API costs directly impact the operational overhead of software applications relying on these models for backend inference.",
+      "id": "db686679e2f98fa86885014f075aa98b",
+      "title": "OpenAI's Codex Desktop App Mistakenly Collected Local Code",
+      "summary": "OpenAI has started deleting over six months' worth of local code changes that its Codex desktop application mistakenly collected. The issue drew user scrutiny after local code was uploaded even with training and analytics disabled.",
+      "why_it_matters": "Accidental local code collection poses severe intellectual property and privacy risks for engineers using AI desktop tools.",
       "item_ids": [
-        "729038860a2558d82e10c06591b8c0df",
-        "d51c8e8242003e6529b8c214cc3b14b0"
-      ],
-      "primary_url": null,
-      "first_shown": "2026-12-31T15:01:35.550659Z",
-      "last_shown": "2027-01-01T19:01:36.968963Z"
-    },
-    {
-      "id": "dffbcd69ed014293aa7db3f14ddaf52a",
-      "title": "River-1-Base 2.66T-parameter open-weight model released",
-      "summary": "River AI has released River-1-Base, a new 2.66-trillion-parameter open-weight model. The release comes alongside other year-end model deployments from major labs.",
-      "why_it_matters": "The availability of massive open-weight models gives developers new options for local and self-hosted AI deployments.",
-      "item_ids": [
-        "dffbcd69ed014293aa7db3f14ddaf52a",
-        "d1e01d9ca8a0de48725f81a0dcefa38b"
-      ],
-      "primary_url": null,
-      "first_shown": "2027-01-01T03:01:37.274333Z",
-      "last_shown": "2027-01-01T19:01:36.968963Z"
-    },
-    {
-      "id": "8bc68fbdb22f0129aae22cb7dcc40f82",
-      "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
-      "summary": "OpenAI has started to delete over six months’ worth of local code changes that its Codex desktop application mistakenly collected The post A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer appeared first on The New Stack.",
-      "why_it_matters": "Highlights a critical security flaw where an AI coding assistant desktop application mistakenly collected and exfiltrated local code changes.",
-      "item_ids": [
+        "db686679e2f98fa86885014f075aa98b",
         "8bc68fbdb22f0129aae22cb7dcc40f82"
       ],
       "primary_url": null,
       "first_shown": "2027-01-01T19:01:36.968963Z",
-      "last_shown": "2027-01-01T19:01:36.968963Z"
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    },
+    {
+      "id": "d51c8e8242003e6529b8c214cc3b14b0",
+      "title": "Google Doubles Paid API Prices for Gemini Flash Models",
+      "summary": "Google has doubled API prices for Gemini 3.8 Flash and 3.6 Flash starting January 1st. Paid token input prices have increased from $0.75 to $1.50.",
+      "why_it_matters": "Higher API pricing directly increases operational costs for applications and automated systems built on top of Google's Flash models.",
+      "item_ids": [
+        "d51c8e8242003e6529b8c214cc3b14b0",
+        "729038860a2558d82e10c06591b8c0df"
+      ],
+      "primary_url": null,
+      "first_shown": "2026-12-31T15:01:35.550659Z",
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    },
+    {
+      "id": "3d08cc4c581fc8f3f56d57263bc9cbd4",
+      "title": "Travis CI shutting down by July 2027",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.The Travis CI online platform will no longer be available after June 30, 2027.…",
+      "why_it_matters": "The planned shutdown of Travis CI affects long-standing build and integration workflows for numerous software projects.",
+      "item_ids": [
+        "3d08cc4c581fc8f3f56d57263bc9cbd4"
+      ],
+      "primary_url": null,
+      "first_shown": "2027-01-01T20:01:35.616156Z",
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    },
+    {
+      "id": "d8ceb4ae267285cde3e44f29bfaad736",
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+      "why_it_matters": "An emerging agent-first programming language gaining traction highlights shifting paradigms in software development tooling.",
+      "item_ids": [
+        "d8ceb4ae267285cde3e44f29bfaad736"
+      ],
+      "primary_url": null,
+      "first_shown": "2027-01-01T20:01:35.616156Z",
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    },
+    {
+      "id": "1704c5dab4228c878cc249a422d40f21",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "why_it_matters": "A newly deployed iOS exploit kit actively targets session cookies to hijack online accounts, presenting an immediate mobile security risk.",
+      "item_ids": [
+        "1704c5dab4228c878cc249a422d40f21"
+      ],
+      "primary_url": null,
+      "first_shown": "2027-01-01T14:01:34.249091Z",
+      "last_shown": "2027-01-01T20:01:35.616156Z"
     },
     {
       "id": "619ac23cc23d63440260622bfe9dadd8",
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
       "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
-      "why_it_matters": "Demonstrates the risks of autonomous AI agents in development pipelines when they inadvertently commit malicious or vulnerable code templates.",
+      "why_it_matters": "Supply chain poisoning via AI coding agents pushing malicious code into vulnerability scanner templates warns of unique automated security risks.",
       "item_ids": [
         "619ac23cc23d63440260622bfe9dadd8"
       ],
       "primary_url": null,
       "first_shown": "2027-01-01T12:01:32.692690Z",
-      "last_shown": "2027-01-01T19:01:36.968963Z"
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    },
+    {
+      "id": "e25e053c7e2649a14f0956f7c2ddd604",
+      "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain. Users should check skill folders and rotate credentials. By Olimpiu Pop",
+      "why_it_matters": "Campaigns targeting package indexing to manipulate coding agent rankings show emerging manipulation vectors in AI developer tooling.",
+      "item_ids": [
+        "e25e053c7e2649a14f0956f7c2ddd604"
+      ],
+      "primary_url": null,
+      "first_shown": "2027-01-01T09:01:34.657344Z",
+      "last_shown": "2027-01-01T20:01:35.616156Z"
     },
     {
       "id": "35eaa951a6a57c2ec0328fa700e6860d",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
-      "why_it_matters": "Alerts administrators to an active compromise of the Foxit Admin Console affecting SSO authentication applications.",
+      "why_it_matters": "A credential breach in an enterprise administration console impacts authentication and SSO security for users.",
       "item_ids": [
         "35eaa951a6a57c2ec0328fa700e6860d"
       ],
       "primary_url": null,
       "first_shown": "2026-12-31T04:01:18.996519Z",
-      "last_shown": "2027-01-01T19:01:36.968963Z"
-    },
+      "last_shown": "2027-01-01T20:01:35.616156Z"
+    }
+  ],
+  "past_top_stories": [
     {
       "id": "7c5e345f717926a78343fcc88be69c7b",
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -32322,20 +32338,6 @@
       "primary_url": null,
       "first_shown": "2027-01-01T10:01:35.450972Z",
       "last_shown": "2027-01-01T19:01:36.968963Z"
-    }
-  ],
-  "past_top_stories": [
-    {
-      "id": "5298cbdfe27d4b96679bb4dc9feadb86",
-      "title": "Grok 5",
-      "summary": null,
-      "why_it_matters": "The release of Grok 5 marks a major milestone for xAI's frontier model lineup, driving substantial industry discussion.",
-      "item_ids": [
-        "5298cbdfe27d4b96679bb4dc9feadb86"
-      ],
-      "primary_url": null,
-      "first_shown": "2027-01-01T03:01:37.274333Z",
-      "last_shown": "2027-01-01T18:01:35.635260Z"
     },
     {
       "id": "ce96ce70e155d1dc08e28e1c83dee690",
@@ -32350,18 +32352,6 @@
       "last_shown": "2027-01-01T18:01:35.635260Z"
     },
     {
-      "id": "e25e053c7e2649a14f0956f7c2ddd604",
-      "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
-      "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain. Users should check skill folders and rotate credentials. By Olimpiu Pop",
-      "why_it_matters": "The LeaderboardCoup campaign injected 10,000 malicious agent skills into skills.sh, presenting immediate supply chain risks for AI coding agents.",
-      "item_ids": [
-        "e25e053c7e2649a14f0956f7c2ddd604"
-      ],
-      "primary_url": null,
-      "first_shown": "2027-01-01T09:01:34.657344Z",
-      "last_shown": "2027-01-01T18:01:35.635260Z"
-    },
-    {
       "id": "897d368645ec7dc60f8096374bc53634",
       "title": "Most frontier labs are tracking you, and you cannot stop them",
       "summary": null,
@@ -32371,18 +32361,6 @@
       ],
       "primary_url": null,
       "first_shown": "2027-01-01T17:01:35.653815Z",
-      "last_shown": "2027-01-01T17:01:35.653815Z"
-    },
-    {
-      "id": "1704c5dab4228c878cc249a422d40f21",
-      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
-      "why_it_matters": "A new iOS exploit kit dubbed d0wnp0ur targets vulnerable iPhones via hacked websites to steal session cookies and hijack online accounts.",
-      "item_ids": [
-        "1704c5dab4228c878cc249a422d40f21"
-      ],
-      "primary_url": null,
-      "first_shown": "2027-01-01T14:01:34.249091Z",
       "last_shown": "2027-01-01T17:01:35.653815Z"
     },
     {
